@@ -68,7 +68,7 @@ Venta a distancia de medicamentos veterinarios
 Medicamentos veterinarios ilegales
 Legislación sobre medicamentos veterinarios
 Farmacovigilancia de medicamentos veterinarios
-Prescripción de medicamentos veterinarios
+Condiciones de prescripción y administración de medicamentos veterinarios
 Medicamentos a base de alérgenos
 Productos sanitarios
 Productos sanitarios
@@ -166,6 +166,8 @@ Valencià
 English
 -->
 Agencia Española de Medicamentos y Productos Sanitarios
+Encuesta bienal de la Agencia para conocer la satisfacción con nuestros servicios
+Ir a la encuesta
 Cambios en formatos de antibióticos
 Consulta esta actualización importante
 La AEMPS y el Ministerio de Sanidad lanzan la campaña “Remedios siempre con evidencia científica”
@@ -175,21 +177,21 @@ Problemas de suministro
 ¿Quiénes somos?
 Conócenos
 Última información
-Productos sanitarios
-23/11/2026
-La AEMPS informa de la retirada de determinadas pastas Esenta Stomahesive debido a la posibilidad de contaminación con material extraño
-AEMPS
-23/11/2026
-La AEMPS lanza su encuesta bienal para conocer la satisfacción con sus servicios
-AEMPS
-23/11/2026
-“¡Corre Sin Resistencias!” reafirma su éxito con miles de participantes en toda España
-Productos sanitarios
-20/11/2026
-La AEMPS informa sobre la detección de un certificado de marcado CE falsificado de la empresa Nanjing Bestview Laser S&#038;T Co., Ltd.
 Medicamentos de uso humano
-19/11/2026
-La AEMPS informa sobre la actualización de las recomendaciones anticonceptivas durante el tratamiento con tirzepatida
+30/11/2026
+La AEMPS retira todas las fórmulas magistrales estériles elaboradas por una oficina de farmacia en Valencia
+Medicamentos de uso humano
+30/11/2026
+La AEMPS informa sobre un posible riesgo de complicaciones neurológicas graves con sevoflurano en pacientes con ascendencia venezolana por línea materna
+Boletines de Farmacovigilancia
+27/11/2026
+Boletín sobre Seguridad de Medicamentos de Uso Humano. Octubre de 2026
+Productos sanitarios
+27/11/2026
+La AEMPS informa de la finalización del periodo transitorio para realizar las comunicaciones de comercialización en RECOPS y actualiza la información para los agentes económicos
+Medicamentos veterinarios
+27/11/2026
+La AEMPS publica el Informe Anual del CODI-VET sobre Vacíos Terapéuticos
 AEMPS
 25/10/2023
 La AEMPS publica la Memoria 2022, un año marcado por el impulso a la autonomía estratégica

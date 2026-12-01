@@ -93,7 +93,17 @@ ESC
 Kapat
 Dünya Antimikrobiyal Direnç Farkındalık Haftası
 Tarayıcınız video oynatmayı desteklemiyor.
-Detaylı Bilgi İçin Tıklayınız
+Detaylı Bilgi İçin Tıklayınız...
+Afişe Dön
+T.C. Sağlık Bakanlığı
+Türkiye İlaç ve Tıbbi Cihaz Kurumu (TİTCK)
+Dış Bağlantı ve Resmi Hizmet Bilgilendirmesi
+Değerli Ziyaretçimiz, ilgili resmi işlem/bilgi sayfasına yönlendiriliyorsunuz. Hedef adrese güvenle devam etmek için lütfen onaylayınız.
+Hedef Bağlantı:
+https://akilciilac.titck.gov.tr/
+Vazgeç / Sayfada Kal
+Sayfaya Devam Et
+Bağlantı yeni bir sekmede açılacaktır. Popup 1 hafta boyunca size tekrar gösterilmeyecektir.
 T.C. Sağlık Bakanlığı Türkiye İlaç ve Tıbbi Cihaz Kurumu (TİTCK)
 T.C. Sağlık Bakanlığı Türkiye İlaç ve Tıbbi Cihaz Kurumu (TİTCK) Resmî Web Portalı. İlaç, tıbbi cihaz, kozmetik ve biyosidal ürünlerin ruhsatlandırma, piyasa gözetimi ve denetimi, klinik araştırmalar, mevzuat kütüphanesi, güncel duyurular, İlaç Takip Sistemi (İTS), Ürün Takip Sistemi (ÜTS) ve Elektronik Başvuru Sistemi (EBS) e-hizmetler merkezi.
 İlaç Denetiminin Geleceğine Türkiye İmzası!
@@ -145,14 +155,14 @@ Duyurular
 /
 Önemli
 Tümü &raquo;
-23.11.2026 - Denetim Hizmetleri Başkan Yardımcılığı
+30.11.2026 - İlaç Ruhsatlandırma Daire Başkanlığı
+İLAÇ FİRMALARININ DİKKATİNE
+RD/2026/11/2 BEŞERİ TIBBİ ÜRÜNLERİN RUHSAT BAŞVURU...
+25.11.2026 - Kozmetik Ürünler Dairesi Başkanlığı
+Kozmetik Ürün Güvenlilik Değerlendiricisi Eğitimi ve Belgelendirmesi Hakkında
+Duyuru
+25.11.2026 - Denetim Hizmetleri Başkan Yardımcılığı
 Kamuoyunun Dikkatine
-DUYURU
-20.11.2026 - Bilgi Sistemleri Dairesi Başkanlığı
-EBS-ESY Sisteminde Firma Bilgilerinin MERSİS Üzerinden Güncellenmesi
-Hakkında Duyuru
-20.11.2026 - Ekonomik Değerlendirmeler ve İlaç Tedarik Yönetimi Dairesi Başkanlığı
-FİRMALARIN DİKKATİNE
 Duyuru
 01.09.2026 - KURUM BAŞKANI
 KAMUOYUNUN DİKKATİNE
@@ -165,13 +175,13 @@ Ecza Ticarethanesi Haricinde Yapılacak İhracat Koşullarına İlişkin Kılavu
 Hakkında Duyuru
 Geri Çekmeler
 Tümü &raquo;
+25.11.2026 - Denetim Hizmetleri Başkan Yardımcılığı
+Kamuoyunun Dikkatine
+Duyuru
 23.11.2026 - Denetim Hizmetleri Başkan Yardımcılığı
 Kamuoyunun Dikkatine
 DUYURU
 12.11.2026 - Denetim Hizmetleri Başkan Yardımcılığı
-Kamuoyunun Dikkatine
-DUYURU
-03.11.2026 - Denetim Hizmetleri Başkan Yardımcılığı
 Kamuoyunun Dikkatine
 DUYURU
 TİTCK DİJİTAL SİSTEMLER
@@ -276,7 +286,6 @@ Küb / Kt Listesi
 Ruhsat İptal Listesi
 Etkin Madde Listesi
 Takvimlendirme listesi
-Araç uyarı üçgenleri ATC kodları seviye listesi
 Tıbbi Cihaz
 Yetkili Kalite Uygunluk Kuruluşları
 Yetkili Test, Kontrol ve Kalibrasyon Kuruluşları

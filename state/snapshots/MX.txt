@@ -24,6 +24,7 @@ Paciente
 Profesional de la salud
 MedSafetyWeek 2026
 Campaña MedSafetyWeek 2026
+-->
 ¿Qué regulamos?
 Medicamentos y vacunas
 Moléculas nuevas
@@ -217,7 +218,8 @@ site:gob.mx/cofepris
 Buscar
 Verificaci&oacute;n de Admisibilidad:
 Gu&iacute;as y Listas
-Consulta las gu&iacute;as de tr&aacute;mites y listas de verificaci&oacute;n documental previa para agilizar el ingreso y resoluci&oacute;n de tus solicitudes ante COFEPRIS.
+Consulta las gu&iacute;as de tr&aacute;mites y listas de verificaci&oacute;n documental previa para agilizar
+el ingreso y resoluci&oacute;n de tus solicitudes ante COFEPRIS.
 Consultar Gu&iacute;as
 Estamos renovando nuestra plataforma para brindarte informaci&oacute;n m&aacute;s
 clara
@@ -287,39 +289,46 @@ Volver a Ejes de Vigilancia
 Presiona Esc para regresar
 COOPERACIÓN GLOBAL
 Participación en foros y organismos internacionales
-COFEPRIS consolida su liderazgo en foros globales para fortalecer las capacidades
+COFEPRIS consolida su liderazgo en foros globales para fortalecer las
+capacidades
 regulatorias, homologar criterios científicos y adoptar las mejores prácticas internacionales en protección
 a la salud.
 Consultar Foros Internacionales
 CERTEZA JURÍDICA
 Listado de resoluciones regulatorias disponibles
-Consulta pública de resoluciones emitidas por la autoridad sanitaria. Acceso inmediato y
+Consulta pública de resoluciones emitidas por la autoridad sanitaria.
+Acceso inmediato y
 transparente a acuerdos, dictámenes y decisiones regulatorias que protegen a la población.
 Consultar Resoluciones
 VIGILANCIA SANITARIA
 Padrón de verificadoras y verificadores sanitarios activos
-Verifica la autenticidad e identidad del personal de inspección en campo. Consulta con
+Verifica la autenticidad e identidad del personal de inspección en
+campo. Consulta con
 clave o nombre a los profesionales certificados para garantizar inspecciones confiables y sin
 intermediarios.
 Verificar Personal Activo
 ÓRGANO CONSULTIVO
 Consejo Científico de la COFEPRIS
-Órgano interdisciplinario de expertos de alto nivel que brinda asesoría técnica y
+Órgano interdisciplinario de expertos de alto nivel que brinda asesoría
+técnica y
 científica de vanguardia para la toma de decisiones regulatorias y la evaluación de riesgos emergentes.
 Conocer Consejo Científico
 AMPLIACIÓN TERAPÉUTICA
 Avances en la Autorización de Registros y Ensayos Clínicos (AARSEC)
-Estrategia transparente para agilizar el acceso oportuno a medicamentos innovadores,
+Estrategia transparente para agilizar el acceso oportuno a medicamentos
+innovadores,
 dispositivos médicos y terapias seguras, eficaces y de calidad para las familias mexicanas.
 Ver Reporte AARSEC
 RESOLUCIÓN INMEDIATA
 Ventanilla de resolución inmediata y orientación
-Módulo especializado para resolver dudas técnicas y trámites prioritarios de manera
+Módulo especializado para resolver dudas técnicas y trámites
+prioritarios de manera
 directa, reduciendo tiempos de espera y erradicando prácticas de gestoría desleal.
 Acceder a Ventanilla Inmediata
 ÓRGANO INTERNO DE CONTROL
 Denuncia ciudadana ante presuntas faltas administrativas
-Canal seguro, anónimo y confidencial para reportar irregularidades o actos de corrupción
+Canal seguro, anónimo y confidencial para reportar irregularidades o
+actos de corrupción
 de personas servidoras públicas y particulares vinculados a trámites sanitarios.
 Presentar Denuncia Formal
 Comunicación Social

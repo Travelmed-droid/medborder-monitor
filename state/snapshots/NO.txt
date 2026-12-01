@@ -6,7 +6,6 @@ MENY
 Godkjenning av legemidler
 Slik utvikles og godkjennes legemidler
 Hvilke statuser kan et legemiddel ha?
-Generisk legemiddel og parallellimportert legemiddel
 Klinisk utpr&#xF8;ving av legemidler til mennesker
 Regelverk og veiledninger
 Hva er EUs Biotech Act
@@ -715,13 +714,16 @@ Produksjon og salg av enkelte insulinprodukter avsluttes i hele Europa. Bruker d
 Les v&#xE5;re r&#xE5;d
 Nyheter
 Se alle nyheter
+Nytt om legemidler nr. 14 2026
+Publisert:
+24.11.2026
 Forh&#xE5;ndsgodkjent refusjon for kvinner med overgangsplager
 Publisert:
 30.10.2026
 |
 Oppdatert:
 23.11.2026
-Kosmetiske klinikker m&#xE5; ta ansvar for &#xE5; bruke lovlige og trygge produkter
+Kosmetiske klinikkers ansvar
 Publisert:
 18.11.2026
 18. november: Den europeiske antibiotikadagen
@@ -733,12 +735,6 @@ Publisert:
 Utvikler du KI eller programvare som medisinsk utstyr?
 Publisert:
 11.11.2026
-Regulatorisk informasjonsm&#xF8;te 15. desember
-Publisert:
-28.09.2026
-|
-Oppdatert:
-10.11.2026
 Abonner p&#xE5; nyhetsbrev
 Abonner p&#xE5; e-postvarsel
 Facebook
@@ -746,14 +742,14 @@ LinkedIn
 Medisinske produkter til det beste for fellesskapet
 Direktoratet for medisinske produkter (DMP) skal s&oslash;rge for rask og likeverdig tilgang til effektive legemidler og medisinsk utstyr. Vi f&oslash;lger opp sikkerheten og bidrar til riktig bruk av produktene. Videre bidrar vi til forskning og innovasjon. Vi har ansvar for nasjonal forsyningssikkerhet og beredskap for medisinske produkter.
 Arrangementer og presentasjoner
+Distribusjon av legemiddeldata
 H&#xF8;ringer
 Kontakt oss
 Ledige stillinger
 Organisasjon og oppgaver
 Strategi for DMP
-&#xC5;rsrapporter og styringsdokumenter
-Distribusjon av legemiddeldata
 Veiledning og r&#xE5;d til bedrifter og akademia
+&#xC5;rsrapporter og styringsdokumenter
 Kontakt
 Ledige stillinger
 Presse

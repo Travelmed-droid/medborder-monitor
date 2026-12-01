@@ -75,40 +75,50 @@ Schliessen
 Visible
 Aktuelles
 Alle Updates anzeigen
-19.11.2026
-Korrektur der Angaben zur Grundlage der Pilotphase 1
-In der Aufschaltung zur Einf&uuml;hrung von eCTD v4.0 und der Anmeldung an der Pilotphase war eine falsche Angabe zur Grundlage der Pilotphase 1 angegeben. Korrekt muss es heissen, dass die Phase 1 basierend auf dem Implementation Guide v1.1, ver&ouml;ffentlicht am 01.07.2026, durchgef&uuml;hrt wird. Der Text wurde entsprechend korrigiert
-17.11.2026
-Regulatory & Beyond 2026
-Pr&auml;sentationen jetzt verf&uuml;gbar
-13.11.2026
-HPC &ndash; Credelio ad us. vet., Kautabletten f&uuml;r Katzen
-Sehr seltene F&auml;lle von Krampfanf&auml;llen bei Katzen
-12.11.2026
-Nachfrist zur Publikation beh&ouml;rdlich angeordneter Informationsmaterialien auf der elektronischen Publikationsplattform
-Swissmedic hat festgestellt, dass die Publikationspflicht f&uuml;r beh&ouml;rdlich angeordnete Informationsmaterialien nicht vollst&auml;ndig umgesetzt wurde. Die noch ausstehenden Publikationen sind bis sp&auml;testens 31.12.2026 nachzuholen
-12.11.2026
-Vaccinovigilance - Jahresbericht 2025
-Zusammenfassung zu den in der Schweiz gemeldeten unerw&uuml;nschten Ereignissen nach Impfungen im Jahr 2025
-10.11.2026
-Designerdrogen: EDI stellt weitere psychoaktive Stoffe unter Kontrolle
-Neue synthetische Drogen k&ouml;nnen erhebliche Gesundheitsgefahren bergen
-10.11.2026
-Chargenr&uuml;ckruf &ndash; Ologynelle, Filmtabletten
-R&uuml;ckzug der Chargen 260513 und 260514 bis auf Stufe Detailhandel
-09.11.2026
-NAD+-Pr&auml;parate: Wenn Lifestyle-Angebote strafrechtliche Folgen haben
-Gesundheitstrends im Spannungsfeld von Vermarktung und Regulierung
+30.11.2026
+Out-of-Stock &ndash; Syntocinon, Konzentrat zur Herstellung einer Injektions-/Infusionsl&ouml;sung
+Befristete Bewilligung zum Vertrieb in finnischer Aufmachung
+30.11.2026
+Die neue Swissmedic Internetplattform geht online
+Am 1. Dezember 2026 geht die neue Website von Swissmedic online. Erfahren Sie, was sich &auml;ndert und was bei der Umstellung zu beachten ist
+30.11.2026
+Chargenr&uuml;ckruf &ndash; Tavneos, Hartkapseln
+R&uuml;ckzug der Chargen NAD85701, NAC02702, NAC88601 und NAC93301 bis auf Stufe Detailhandel
+27.11.2026
+Out-of-Stock &ndash; Kinpeygo 4mg, Hartkapseln mit ver&auml;nderter Wirkstofffreisetzung
+Befristete Bewilligung zum Vertrieb in deutscher Aufmachung
+26.11.2026
+Introduction to ElViS 2.0: Submitting Individual Case Reports to Swissmedic
+Swissmedic is offering an online training course on two dates in December
+25.11.2026
+Bundesrat genehmigt strategische Ziele 2027&ndash;2030 von Swissmedic und legt den Bundesbeitrag fest
+Medienmitteilung des Bundesrats
+24.11.2026
+Out-of-Stock &ndash; Varitect CP, L&ouml;sung zur intraven&ouml;sen Injektion
+Befristete Bewilligung zum Vertrieb in deutscher Aufmachung
+24.11.2026
+Out-of-Stock &ndash; Inbrija, Hartkapsel mit Pulver zur Inhalation
+Befristete Bewilligung zum Vertrieb in Benelux-Aufmachung
 Im Fokus
+Kontaktformulare vorübergehend nicht verfügbar
+Aufgrund von technischen Problemen werden Meldungen und Anfragen über die Kontaktformulare auf der Swissmedic-Website seit dem 13. November 2026 nicht zuverlässig übermittelt. Die Kontaktformulare wurden deshalb vorübergehend deaktiviert.
+Bitte reichen Sie Ihre Meldungen und Anfragen bis auf Weiteres per E-Mail ein. Falls Sie seit dem 13. November 2026 eine Meldung oder Anfrage über ein Kontaktformular eingereicht haben, bitten wir Sie, diese im Zweifelsfall nochmals per E-Mail zu übermitteln.
+Qualitätsmängel:
+market.surveillance@swissmedic.ch
+Illegaler Arzneimittelhandel (Medicrime):
+medicrime@swissmedic.ch
+Allgemeine Auskünfte:
+anfragen@swissmedic.ch
+eGov-Services:
+it@swissmedic.ch
+An der Behebung des Problems wird mit hoher Priorität gearbeitet. Wir entschuldigen uns für die Unannehmlichkeiten und danken Ihnen für Ihr Verständnis.
 Fillerbehandlungen
 Das Video zeigt die Risiken von unsachgemässen Filler-Behandlungen auf und macht deutlich, wie diese reduziert werden können.
 Kontakt für Bürgerinnen und Bürger
 Haben Sie eine Frage zu einem bestimmten Medikament oder eine allgemeine Frage zu Swissmedic? Wir helfen Ihnen gerne weiter!
 Schicken Sie uns dafür eine E-Mail an
 anfragen@swissmedic.ch
-oder nutzen Sie unser
-Kontaktformular
-. Vielen Dank.
+.
 Direkt zu
 Mitteilungen zur Heilmittelsicherheit
 Bitte auswählen…

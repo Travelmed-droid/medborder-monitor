@@ -21,22 +21,28 @@ DATABÁZE LÉKŮ
 EN
 CS
 Změna jazyka
+Změna otevírací doby
+podatelny
+a
+pokladny
+. Více informací naleznete na stránce
+Informace o provozu podatelny a pokladny
+.
 Státní ústav pro kontrolu léčiv
 Veřejnost
 Zdravotničtí pracovníci
 Průmysl a organizace
 Důležité informace
 Zobrazit vše
-23. 11. 2026
-Bezpečnostní upozornění – padělaný zdravotnický prostředek NITHYA 70 mg
-SÚKL informuje o možném výskytu padělaného zdravotnického prostředku NITHYA 70 mg.
-20. 11. 2026
-Informace o spuštění systému ASTERx
-Státní ústav pro kontrolu léčiv spustil informační systém ASTERx v rozšířeném rozsahu pro agendu cenové a úhradové regulace. V návaznosti na předchozí oznámení se mění způsob vyhledávání správních…
-20. 11. 2026
-Upozornění na stahování vybraných šarží kondomů PREVENTIVO
-Společnost ROSSMANN informovala o stahování vybraných šarží kondomů PREVENTIVO FEELINGS 24 KS a PREVENTIVO MIX 24 KS z důvodu možného snížení bezpečnosti a funkčnosti výrobků.
-Laboratorní zkoušky…
+30. 11. 2026
+Léčivé přípravky povolené dle § 13 odst. 2 písm. m) zákona o léčivech
+Léčivé přípravky, kterým byla umožněna distribuce, výdej, uvádění do oběhu a používání při poskytování zdravotních služeb v případě závady v jakosti, která nepředstavuje ohrožení života nebo zdraví…
+30. 11. 2026
+Nutramin VLI – ukončení dodávek
+Upozornění ohledně ukončení dodávek léčivého přípravku NUTRAMIN VLI INF SOL 10X500ML (kód SÚKL 0058629).
+28. 11. 2026
+Informace o výskytu padělku léčivého přípravku Imbruvica v zahraničí
+SÚKL upozorňuje na výskyt padělku léčivého přípravku Imbruvica v zahraničí. Výskyt dotčené šarže v ČR nebyl zjištěn.
 Rychlé odkazy a informace
 Podezření na nežádoucí účinek LP
 Podezření na závažnou nežádoucí příhodu ZP
@@ -53,28 +59,24 @@ Konzultace
 Lékopis
 Nejnovější články
 Zobrazit vše
-20. 11. 2026
-Informace o spuštění systému ASTERx
-Státní ústav pro kontrolu léčiv spustil informační systém ASTERx v rozšířeném rozsahu pro agendu cenové a úhradové regulace. V návaznosti na předchozí oznámení se mění způsob vyhledávání správních…
-20. 11. 2026
-Věstník 11/2026
-Obsah
-Důležitá upozornění týkající se léčivých přípravků a zdravotnických prostředků
-Závady v jakosti, padělky a odcizené přípravky
-Dostupnost léčivých přípravků
-…
-19. 11. 2026
-Rok 2025
-Hemovigilance ČR – Výroční zpráva SÚKL za rok 2025 (oznamovací období 1. 1. 2025 – 31. 12. 2025)
-16. 11. 2026
-Přípravek Gazyvaro nově i k léčbě systémového lupus erythematodes
-Agentura EMA doporučila rozšíření používání přípravku Gazyvaro (obinutuzumab) v Evropské unii v nové indikaci.
-16. 11. 2026
-Seminář č. 23 – Sekce registrací / Odbor klinického hodnocení léčivých…
-TÉMA: Seminář sekce registrací / Odbor klinického hodnocení LP | Datum konání: 7. 12. 2026 12:30–16:00 | on-line
-10. 11. 2026
-Návrh Seznamu cen a úhrad PZLÚ k 10. 11. 2026
-Seznam uvádí úplný výčet kategorizovaných a nekategorizovaných potravin pro zvláštní lékařské účely (PZLÚ) hrazených z veřejného zdravotního pojištění, včetně jejich oznámených cen výrobce či…
+30. 11. 2026
+Seminář č. 19 – Nová legislativa v dostupnosti LP
+Program a prezentace k dispozici | TÉMA: Nová legislativa v dostupnosti LP | Datum konání: 1. 12. 2026 9:00–14:00 | prezenčně a on-line
+30. 11. 2026
+Používání neregistrovaného léčivého přípravku IZONIAZIDĂ ATB
+Ministerstvo zdravotnictví dočasně povoluje distribuci, výdej a používání neregistrovaného isoniazidu. Použití není nutné hlásit.
+30. 11. 2026
+Používání neregistrovaných léčivých přípravků CLINDAMYCIN ABR
+Ministerstvo zdravotnictví dočasně povoluje distribuci, výdej a používání neregistrovaného klindamycinu. Použití není nutné hlásit.
+27. 11. 2026
+Rozhodnutí EK/Dohoda CMDh k výsledkům PSUSA &#8211; 2026
+Státní ústav pro kontrolu léčiv informuje držitele rozhodnutí o registraci o vydání nového prováděcího rozhodnutí Evropské komise/nové dohody CMDh k výsledkům jednotného hodnocení PSUR (PSUSA), jež…
+27. 11. 2026
+Doporučení PRAC k farmakovigilančním signálům – 2026
+Státní ústav pro kontrolu léčiv informuje držitele rozhodnutí o registraci o zveřejnění nového doporučení PRAC ke zhodnoceným farmakovigilančním signálům, z jehož závěrů vyplývají požadavky na…
+25. 11. 2026
+Seznam cen a úhrad PZLÚ k 1. 12. 2026
+Státní ústav pro kontrolu léčiv v souladu s ustanovením § 39zb odst. 1 zákona č. 48/1997 Sb. o veřejném zdravotním pojištění a o změně a doplnění některých souvisejících zákonů (dále jen „zákon“)…
 Databáze
 Databáze léků
 Dostupnost léků

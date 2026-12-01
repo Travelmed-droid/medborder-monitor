@@ -103,15 +103,6 @@ Fees&#160;
 Useful links&#160;
 Legislation&#160;
 National Committee
-Medical devices
-Overview
-Health institutions and healthcare professionals
-Manufacturers and authorised representatives
-Importers and distributors
-System and procedure pack producers
-Manufacturing facilities
-Sponsors of clinical investigations and performance studies&#160;
-Notified bodies
 Cosmetics
 Overview
 Cosmetics regulation
@@ -270,6 +261,10 @@ Learn more
 Safety notices
 View all
 Medicines for human use
+Pharmacovigilance risk assessment committee (PRAC)
+PRAC meeting highlights 23-26 November 2026
+27/11/26
+Medicines for human use
 Safety update
 Drug Safety Newsletter - Edition 124 - 23 November 2026
 23/11/26
@@ -277,10 +272,6 @@ Cosmetics
 Safety update
 Cosmetic Safety Gate alerts impacting the Irish market - October 2026
 19/11/26
-Medical devices
-Summary of field safety notices (FSN)
-Summary of Field Safety Notices October 2026
-13/11/26
 News
 View all
 Public health update

@@ -211,6 +211,9 @@ PRESS RELEASE
 DIRECTIVES & CIRCULARS
 SAFETY ALERTS
 CALENDAR ACTIVITIES
+01
+Dec
+MOPI: QA and GMP Training Program 2027
 19
 Nov
 NPRA–INDUSTRY FORUM 2026: Strengthening Pharmacovigilance in Malaysia
@@ -226,9 +229,6 @@ Implementation of the new PIC/S Guide to Good Manufacturing Practice for Medicin
 09
 Sep
 Latihan Sangkutan di NPRA bagi Latihan Liberalisasi Ahli Farmasi Provisional (PRP) di bawah Bahagian Lembaga Farmasi Malaysia (BLFM): Industri Farmaseutikal Mengilang / Industri Farmaseutikal Tidak Mengilang (Sesi 02/2026)
-07
-Jul
-New Login Method for QUEST3+ System – MyTrustID
 View All Announcements
 Pekeliling Berkenaan Peluasan Skop Permohonan Pertukaran Tapak Pengilang/Change of Manufacturing Site (COS) Bagi Kategori Produk Suplemen Kesihatan dan Semula Jadi
 published on 2026-11-20
@@ -241,15 +241,15 @@ published on 2026-11-11
 New Products Approved
 published on 2026-11-11
 More Recent Updates
+24
+Nov
+Kenyataan Media KKM 23 November 2026- Makluman Kosmetik yang Dikesan Mengandungi Racun Berjadual
 02
 Nov
 Kenyataan Media KKM 31 Oktober 2026- Makluman Kosmetik yang Dikesan Mengandungi Racun Berjadual
 05
 Oct
 Kenyataan Media KKM 1 Oktober 2026- Makluman Kosmetik yang Dikesan Mengandungi Racun Berjadual
-26
-Aug
-Kenyataan Media KKM 24 Ogos 2026- Makluman Kosmetik yang Dikesan Mengandungi Racun Berjadual
 View All Press Release
 20
 Nov
@@ -294,7 +294,7 @@ DISCLAIMER
 The Government of Malaysia and the National Pharmaceutical Regulatory Agency are not responsible for any loss or damage caused by the usage of any information obtained from this website.
 Daily PopUp By YannickTanguy.com
 Site Last Modified
-Last Modified: Friday 20 November 2026, 10:48:49.
+Last Modified: Sunday 29 November 2026, 18:51:44.
 Online Services
 QUEST3+ System
 NPRA Support System
@@ -440,4 +440,4 @@ Choose Your Language
 Bahasa Melayu
 English (UK)
 Home
-Tuesday, 24 Nov 2026
+Tuesday, 1 Dec 2026

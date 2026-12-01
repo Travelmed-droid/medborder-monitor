@@ -151,71 +151,71 @@ Contraception à base de désogestrel et risque de méningiome : questions-répo
 A la une
 Tensions en furosémide 20 et 40 mg : l’ANSM met en place de nouvelles mesures pour permettre la continuité de traitement des patients
 Dernières actualités
-Publié le 14/11/2025
-- Mis à jour le 19/11/2026
-Défaut qualité lénalidomide : les mesures de réduction des risques doivent être strictement respectées
-Surveillance
-Pharmacovigilance
-Publié le 10/11/2026
-Une collaboration renforcée entre l’ARS Hauts-de-France et l’ANSM
+Publié le 15/07/2026
+- Mis à jour le 30/11/2026
+Renouvellement du comité d’interface avec les associations de patients
 Vie de l’Agence
 Instances
-Publié le 30/04/2025
-- Mis à jour le 10/11/2026
-Point de situation sur les approvisionnements des produits de contraste
+Publié le 27/11/2026
+Tamiflu 6 mg/ml, suspension buvable : réservez temporairement la prescription aux plus jeunes enfants
 Disponibilité des produits de santé
 Médicaments
+Publié le 25/11/2026
+Médicaments et traitements : attention, les conseils d’une IA peuvent être dangereux
+Bon usage
+Alertes
 Plus d&#039;actualités
 Informations de sécurité
-23/11/2026
+30/11/2026
 RAPPEL DE PRODUIT
 Dispositifs médicaux
-Préservatifs Amor Thin 12pc et Vibratissimo Mix 100pc – Amor Gummiwaren GmbH
-23/11/2026
+Vis Idys Alif ZP 3 DTi (20 mm) – Clariance
+30/11/2026
+RAPPEL DE PRODUIT
+Dispositifs médicaux
+Plaque d&#039;ostéosynthèse (orthopédie) – Plaques de reconstruction de radius Recos – KLS Martin SE & Co.KG
+30/11/2026
+INFORMATION AUX UTILISATEURS
+Dispositifs médicaux de diagnostic in vitro
+Automates DxC 500 AU Clinical Chemistry Analyzers, DxC 500i Clinical Analyzer – Beckman Coulter
+30/11/2026
+RAPPEL DE PRODUIT
+Dispositifs médicaux
+Sonde d’intubation endotrachéale – Zarys International Group
+22/07/2026
+- MIS À JOUR LE 30/11/2026
 INFORMATION AUX UTILISATEURS
 Dispositifs médicaux
-Logiciel – Functional MR V1.0 – Olea Medical
-23/11/2026
-INFORMATION AUX UTILISATEURS
-Dispositifs médicaux
-PACS – InteleShare – Intelerad Holdings USA Ltd.
-23/11/2026
-RAPPEL DE PRODUIT
-Dispositifs médicaux
-Materiel ancillaire (rachis) – Broche de Kirschner en nitinol, mousse du système rachidien ES2 – Stryker Spine, Inc.
-18/05/2026
-- MIS À JOUR LE 23/11/2026
-RAPPEL DE PRODUIT
-Dispositifs médicaux
-Système de détachement (utilisé avec les coils détachables neurovasculaire) InZone – Stryker Neurovascular
-20/11/2026
+Seringue - BAL Flush Syringe SS, 10 ml – Jiaxing Tianhe Pharmaceutical CO LTD - distribuée par la société Balmung Medical Handel GmbH
+27/11/2026
 RAPPEL DE PRODUIT
 Dispositifs médicaux de diagnostic in vitro
-Biochimie – Réactif LPa Calibrator – Randox Laboratories
-20/11/2026
+Biochimie – Réactif Infinity Ammonia Standard Set – Fisher Diagnostics
+17/11/2026
+- MIS À JOUR LE 27/11/2026
 INFORMATION AUX UTILISATEURS
-Dispositifs médicaux
-Chaise de douche/toilette mobile Raz – Raz Design Inc.
-19/11/2026
-INFORMATION AUX UTILISATEURS
-Dispositifs médicaux
-Lève-personne fixe au plafond (rail) – Système Likorall de lève-personne plafonnier sur rail – Liko AB
-19/11/2026
-RAPPEL DE PRODUIT
-Dispositifs médicaux
-Endoprothèses thoraciques Relay Plus et Relay Pro et endoprothèse abdominale Treo – Terumo Aortic
-19/11/2026
-INFORMATION AUX UTILISATEURS
-Dispositifs médicaux
-Console de contre-pulsion intra-aortique Cardiosave Hybrid et Cardiosave Rescue - Getinge
-19/11/2026
-RAPPEL DE PRODUIT
 Dispositifs médicaux de diagnostic in vitro
-Bactériologie – Test rapide Xpert MRSA/SA SSTI – Cepheid
-18/11/2026
+Hématologie – Réactif Coulter DxH Diluent – Beckman Coulter
+26/11/2026
+RAPPEL DE PRODUIT
+Médicaments
+Humexlib Etat Grippal paracetamol/vitamine C/pheniramine 500 mg/200 mg/25 mg, poudre pour solution buvable en sachet – Laboratoires Urgo Healthcare
+26/11/2026
+RAPPEL DE PRODUIT
+Dispositifs médicaux
+Réchauffeur de sang Warrior Lite Base Unit – Quality In Flow Ltd
+26/11/2026
 INFORMATION AUX UTILISATEURS
 Dispositifs médicaux
-Logiciel de radiothérapie – RayStation v 4.7 0 V2026 – RaySearch Laboratories AB
+Ventilateur de réanimation Hamilton C6 – Hamilton Medical
+26/11/2026
+INFORMATION AUX UTILISATEURS
+Dispositifs médicaux
+Mammographe – RX – 3Dimensions and Selenia Dimensions Systems – Hologic, Inc.
+26/11/2026
+INFORMATION AUX UTILISATEURS
+Dispositifs médicaux de diagnostic in vitro
+Biologie moléculaire – Logiciel SeqOne Platform - Seqone
 Toutes les informations de sécurité
 Accès rapides
 Faire une demande d’accès dérogatoire
@@ -224,24 +224,24 @@ Déclarer un effet indésirable
 Base de données publique des médicaments
 data.ansm
 Évènements
+1 déc. 2026
+Comité Reproduction, grossesse et allaitement - Formation « Pharmacologie et Clinique »
+Comités scientifiques permanents (CSP)
+1 déc. 2026
+Comité de Contrôle de qualité des dispositifs médicaux - Groupe de travail relatif au contrôle de qualité des scanners - tomodensitomètres
+Comités scientifiques permanents (CSP)
+26 nov. 2026
+Comité d&#039;interface avec les représentants des industries du médicament - Groupe de travail prescription médicale facultative
+Comités d&#039;interfaces
+25 nov. 2026
+Comité d&#039;interface avec les représentants des industries du médicament - Groupe de travail Publicité
+Comités d&#039;interfaces
 24 nov. 2026
 Comité Reproduction, grossesse et allaitement - Formation « Analyses pharmaco-épidémiologiques »
 Comités scientifiques permanents (CSP)
 20 nov. 2026
 Comité d&#039;interface avec les représentants des industries du médicament - Transition écologique et durabilité des produits de santé
 Comités d&#039;interfaces
-17 nov. 2026
-Comité de Contrôle de qualité des dispositifs médicaux - Séance plénière
-Comités scientifiques permanents (CSP)
-17 nov. 2026
-Comité scientifique permanent Pharmaco-surveillance et bon usage - Formation restreinte signal
-Comités scientifiques permanents (CSP)
-12 nov. 2026
-Séance du Conseil scientifique
-Autres événements
-10 nov. 2026
-Comité Interface avec le réseau de toxicovigilance
-Comités scientifiques permanents (CSP)
 Plus d&#039;évènements
 Vidéo à la une
 2 min 30
