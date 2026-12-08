@@ -1,9 +1,5 @@
 Frontpage - Danish Medicines Agency
-X
-This page contains elements that are not optimised for mobile viewing. Click the link below to view the page in desktop mode.
-Desktop mode
 Licensing and supervision
-Brexit
 Licensing of medicines
 Authorisation procedures
 Company authorisations and registrations
@@ -23,7 +19,7 @@ Relationships with and financial support from companies
 Medicinal Products Committee
 Publications
 Side effects and product information
-Side effects of medicines
+Side effects of medicines for human use
 Side effects of veterinary medicines
 Additional monitoring
 News on pharmacovigilance
@@ -144,7 +140,6 @@ Publications
 Cookies
 Licensing and supervision
 Licensing and supervision
-Brexit
 Licensing of medicines
 Authorisation procedures
 Company authorisations and registrations
@@ -165,7 +160,7 @@ Medicinal Products Committee
 Publications
 Side effects and product information
 Side effects and product information
-Side effects of medicines
+Side effects of medicines for human use
 Side effects of veterinary medicines
 Additional monitoring
 News on pharmacovigilance
@@ -258,15 +253,14 @@ Inspections
 Jobs
 0
 News
+Danish Medicines Agency closed over Christmas and New Year
+03 December 2026
+Interdisciplinary programme to ensure effective implementation of the new pharma legislation in Denmark
+07 December 2026
 Over-the-counter hair loss medicines for human use can cause a range of serious adverse reactions in cats and dogs
 27 November 2026
-Over-the-counter hair loss medicines containing the active substance ‘minoxidil’ can affect the heart and circulatory system in cats and dogs.
 Are you going to apply for a clinical trial with an advanced therapy (ATMP)?
 26 November 2026
-Generational differences clearly emerge in population survey
-26 November 2026
-Denmark to play a central role in EU cooperation on medicines
-19 November 2026
 See all news items
 Subscribe
 Latest updated content

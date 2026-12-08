@@ -221,10 +221,12 @@ Gu&iacute;as y Listas
 Consulta las gu&iacute;as de tr&aacute;mites y listas de verificaci&oacute;n documental previa para agilizar
 el ingreso y resoluci&oacute;n de tus solicitudes ante COFEPRIS.
 Consultar Gu&iacute;as
-Estamos renovando nuestra plataforma para brindarte informaci&oacute;n m&aacute;s
-clara
-y accesible
-. Agradecemos tu paciencia.
+VUT
+Nuevos Tr&aacute;mites Digitales (VUT)
+Consulta y descarga los manuales para el ingreso de los nuevos tr&aacute;mites
+digitales.
+Manuales SEASS
+Manuales SELS
 Formatos Vigentes
 Consulta y descarga los formatos actualizados para tus tr&aacute;mites.
 Consultar Formatos
@@ -565,9 +567,9 @@ Oficinas Centrales y Centro Integral de Servicios (CIS)
 Oklahoma 14, Col. Nápoles, Alcaldía Benito Juárez, C.P. 03810, Ciudad de México,
 CDMX
 Lunes a viernes, 9:00 a 18:00 h
-Buzón de Atención y Orientación
-Recepción de dudas, comentarios y solicitudes de orientación
-contactociudadano@cofepris.gob.mx
+Atención y Orientación
+Consulta los mecanismos de vinculación con la COFEPRIS.
+Ver canales
 Centro de contacto
 Línea directa de orientación y asesoría telefónica
 ¿Tienes dudas sobre algún trámite y/o servicio regulado por la COFEPRIS?
@@ -584,6 +586,12 @@ Ubicación
 Abrir en Maps
 Oklahoma 14, Col. Nápoles, Alcaldía Benito Juárez, 03810 Ciudad de México, CDMX
 Cómo llegar
+Interruptor de Navegación
+cintillo
+Prensa
+Datos Personales
+Transparencia
+Este contenido será modificado temporalmente en atención a las disposiciones legales y normativas en materia electoral, con motivo del inicio de periodo de campaña
 Enlaces
 Participa
 -->

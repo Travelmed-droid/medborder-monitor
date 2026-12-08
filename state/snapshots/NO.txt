@@ -187,6 +187,7 @@ Legemiddelsamstemming og legemiddelgjennomgang
 Nytt om legemidler (NYL)
 Desinfeksjonsmidler
 Plantebaserte legemiddel
+Hormonbehandling p&#xE5; bl&#xE5; resept
 Interaksjonsdata fra DMP
 St&#xF8;tteinformasjon i interaksjonene
 Prinsipper for s&#xF8;k i interaksjonsdatabasen
@@ -218,7 +219,6 @@ Godkjenningsfritak
 For leger og tannleger
 Rutine for godkjenningsfritak ved sykehus
 Legemidler det ofte er sp&#xF8;rsm&#xE5;l om ved godkjenningsfritak
-Bruk av markedsf&#xF8;rte Melatonin-produkter
 Prosedyre for behandling med cannabis innenfor dagens regelverk
 Medisinske gasser
 S&#xF8;knadskjema, innsending og saksbehandlingstid

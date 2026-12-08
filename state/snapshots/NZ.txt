@@ -60,10 +60,12 @@ History
 Archive
 Contact Us
 What's New
-Survey on suspected adverse drug reaction reporting for healthcare professionals and consumers
-Medsafe invites healthcare professionals and consumers to participate in our online survey to better understand your knowledge and experiences relating to reporting of suspected adverse drug reactions (side effects).
-Survey closes 15 January 2027.
-Take part in the survey
+Prescriber Update 47(4) December 2026
+We've published the
+latest issue of
+Prescriber Update
+This issue contains important safety information about amiodarone, patients accessing prescription medicines online, avoiding metformin use in patients with mitochondrial disease, and more. You can also test your knowledge with the Prescriber Update quiz.
+Prescriber Update 47(4) December 2026
 Consumers
 Consumer Medicine
 Information
@@ -111,6 +113,9 @@ Title
 6/1/2027
 Notices
 Notice of Medsafe Office Closure Christmas/New Year 2026/2027
+3/12/2026
+Publications
+Prescriber Update 47(4) December 2026
 4/11/2026
 Alert Communication
 The risks of unapproved peptide products

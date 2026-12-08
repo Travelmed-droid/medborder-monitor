@@ -99,6 +99,30 @@ Olvasási útmutató
 Szöveg beszéddé
 Beszéd szöveggé
 -->
+&times;
+Tájékoztatás szervezeti átalakulásról
+Felhívjuk tisztelt Ügyfeleink szíves figyelmét, hogy az Országos Gyógyszerészeti Intézetről szóló 324/2026. (X. 29.) Korm. rendelet (a továbbiakban: Korm. rendelet) értelmében az Országos Gyógyszerészeti Intézet (a továbbiakban: OGYI) 2026. november 1-jén a Nemzeti Népegészségügyi és Gyógyszerészeti Központból (a továbbiakban: NNGYK) történő kiválás útján létrejött.
+A továbbiakban az újonnan felállításra került OGYI látja el a gyógyszerészeti államigazgatási feladatokat, valamint egyes feladatok tekintetében egészségügyi államigazgatási szervként is kijelölésre került.
+Név:
+Országos Gyógyszerészeti Intézet
+Székhely:
+1135 Budapest, Szabolcs utca 33.
+Képviseletre jogosult:
+Dr. Szepezdi Zsuzsanna, főigazgató
+Adószám:
+15855796-2-41
+Közösségi adószám:
+HU15855796
+Fizetési számlaszám:
+10032000-00010159-06010012
+IBAN:
+HU74 1003 2000 0001 0159 0601 0012
+BIC (SWIFT) kód:
+HUSTHUHB
+Elektronikus úton kiállított számlát a továbbiakban is az alábbi e-mail címen fogadjuk:
+elektronikus.szamla@ogyei.gov.hu
+Az Országos Gyógyszerészeti Intézet (OGYI) új honlapja jelenleg fejlesztés alatt áll. Az esetleges fennakadásokért szíves elnézésüket kérjük, megértésüket és türelmüket köszönjük!
+Bezárás
 A weboldalunk sütiket használ!
 Tájékoztatjuk, hogy honlapunkon a felhasználói élmény fokozásának érdekében sütiket alkalmazunk, a tartalom és weboldal forgalmunk elemzéséhez, illetve marketing célokból.
 A weboldalunkon való böngészés folytatásával, és az Elfogadom gombra kattintással, Ön hozzájárul a sütik használatához.

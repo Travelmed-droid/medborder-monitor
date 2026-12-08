@@ -136,20 +136,14 @@ Venta a distancia de medicamentos veterinarios
 Farmacopea y formulación magistral
 Incidencias de calidad de medicamentos y productos sanitarios
 Ciudadanía
-CIMA: Centro de Información online de Medicamentos de la AEMPS
-Medicamentos sujetos a seguimiento adicional
-Medicamentos y conducción
-Problemas de suministro de medicamentos
-Publicaciones de la AEMPS
-Folletos divulgativos
-Medicamentos ilegales
 Información y atención a la ciudadanía
-Carta de servicios de la AEMPS
-Notificaciones de reacciones adversas
 Participación pública en proyectos normativos
-Medicamentos y calor
 Diccionario panhispánico de términos médicos
 Comunicación clara y accesible
+Publicaciones de la AEMPS
+Problemas de suministro de medicamentos
+Notificaciones de reacciones adversas
+Recomendaciones sobre medicamentos
 CNCps
 Castellano
 Català
@@ -177,21 +171,21 @@ Problemas de suministro
 ¿Quiénes somos?
 Conócenos
 Última información
+AEMPS
+04/12/2026
+Abierto el plazo de participación en las acciones conjuntas de EU4Health correspondientes a su plan de trabajo 2026
+AEMPS
+03/12/2026
+La AEMPS informa de la entrada en vigor de la nueva legislación farmacéutica de la UE, que moderniza el marco regulador de los medicamentos
+AEMPS
+03/12/2026
+La AEMPS avanza en la aplicación del Reglamento europeo de Evaluación de Tecnologías Sanitarias
 Medicamentos de uso humano
 30/11/2026
 La AEMPS retira todas las fórmulas magistrales estériles elaboradas por una oficina de farmacia en Valencia
 Medicamentos de uso humano
 30/11/2026
 La AEMPS informa sobre un posible riesgo de complicaciones neurológicas graves con sevoflurano en pacientes con ascendencia venezolana por línea materna
-Boletines de Farmacovigilancia
-27/11/2026
-Boletín sobre Seguridad de Medicamentos de Uso Humano. Octubre de 2026
-Productos sanitarios
-27/11/2026
-La AEMPS informa de la finalización del periodo transitorio para realizar las comunicaciones de comercialización en RECOPS y actualiza la información para los agentes económicos
-Medicamentos veterinarios
-27/11/2026
-La AEMPS publica el Informe Anual del CODI-VET sobre Vacíos Terapéuticos
 AEMPS
 25/10/2023
 La AEMPS publica la Memoria 2022, un año marcado por el impulso a la autonomía estratégica

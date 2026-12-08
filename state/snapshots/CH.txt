@@ -1,195 +1,432 @@
-Homepage
-body{display:none !important;}
-Homepage
-Main navigation
-Content area
-Sitemap
-Search
-Direktnavigation News, Rechtsgrundlagen, Kontakt
-News & Updates
-Allgemeine Mitteilungen
-Swissmedic Journal
-Arzneimittel > Chargenrückrufe
-Arzneimittel > Out-of-Stock (Lieferengpässe)
-Neu auf der Website
-Aktualisierte Vorgabedokumente
-Recht  |  Normen
-Allgemeine Rechtsgrundlagen
-Strafrecht – Strafverfolgung
-Pharmakopöe
-Kontakt  | Support & Hilfe
-Allgemeine Anfragen
-Fragen Medizinprodukte
-Medienanfragen
-Zugang amtliche Dokumente
-Feedback-Formular
-PDF Rechnung per E-Mail
-Support eGov Services
-Standorte - Situationspläne
-Homepage
-Sprachwahl
+Swissmedic – Swiss Agency for Therapeutic Products
+eGov portal (applications)
+Swissmedic portal
+ElViS login
+Media
+Job vacancies
+Contact
 DE
 FR
 IT
 EN
-Service navigation
-Kontakt
-Medien
-Stellenangebote
-eGov-Portal (Fachanwendungen)
-ElViS
-Schweizerisches Heilmittelinstitut
-Institut suisse des produits th&eacute;rapeutiques
-Istituto svizzero per gli agenti terapeutici
-Swiss Agency for Therapeutic Products
-Standard-Suche
-Eingabefenster für die Suche
-Eingabefenster für die Suche
-Hauptnavigation
-Swissmedic
-Aktuell
+Search
+Menu
+Close menu
+Therapeutic product safety
+Reporting, safety information, market surveillance and inspections
+Market access
+Developing, manufacturing and placing therapeutic products on the market
+Therapeutic product data & registers
+Authorised medicinal products, new authorisations, medical device data and registers
+Services & forms
+Portals, submissions, guidance documents and forms
+News & regulatory framework
+News, events, legislation and pharmacopoeia
+About Swissmedic
+Responsibilities, organisation, cooperation, careers and publications
+Therapeutic product safety
+Reporting, safety information, market surveillance and inspections
+Market access
+Developing, manufacturing and placing therapeutic products on the market
+Therapeutic product data & registers
+Authorised medicinal products, new authorisations, medical device data and registers
+Services & forms
+Portals, submissions, guidance documents and forms
+News & regulatory framework
+News, events, legislation and pharmacopoeia
+About Swissmedic
+Responsibilities, organisation, cooperation, careers and publications
+Therapeutic product safety
+Report a problem
+Adverse reactions, quality defects, medical device incidents
+Risk mitigation measures
+Risk Management
+Market surveillance of medicinal products
+Haemovigilance
+Market Surveillance of Medicinal Products
+Market surveillance of medical devices
+Inspections
+Illegal trade & imports
+Medicrime
+Narcotics
+Licences, imports, exports and control of narcotics
+Report a problem
+Report adverse reactions
+Report quality defects and out-of-stock situations
+Reporting incidents & FSCAs (vigilance)
+Nicht konforme Werbung melden
+Anzeige erstatten
+Risk mitigation measures
+RMP summaries
+Questions and answers – Risk management
+Safety Update – product information updates
+Identification of blue safety information
+Market surveillance of medicinal products
+(Direct) Healthcare Professional Communications
+Aktuelle Fälle aus der Pharmacovigilance
+Vigilance News
+Vaccinovigilance
+Haemovigilance
+The Swiss Haemovigilance reporting system
+Publications, Forms, Information sheets
+Market Surveillance of Medicinal Products
+Quality Defects & Recalls – Human Medicines
+Out-of-Stock – Human Medicines
+Advertising of medicinal products
+Market control of veterinary medicinal products
+Market surveillance of medical devices
+List of Field Safety Corrective Actions (FSCAs)
+Market surveillance of medical devices
+Mitteilungen zu Medizinprodukte-Sicherheit
+Focus campaigns
+Inspections
+Betriebsinspektionen
+Foreign inspections
+Medical device inspections
+Hospital inspections
+Illegal trade & imports
+Informationen
+Statistical data
+Guideline on medicines and the Internet
+Report regarding suspected illegal trading in medicinal products
+Warning about supposedly herbal products
+Narcotics
+Legal basis and lists
+Licences
+Imports / Exports
+Domestic Trade (former MESA): National trade register for controlled substances
+Cannabis for medical purposes
+NDS-WEB (National Drug Control System)
+HealthReg
+Annual statement
+Controlled Substances Company Meetings
+Traveling with narcotic-containing medicines
+Fees
+Rezeptsperrung / Carnets à souches pour stupéfiants bloqués
+Licences according to Art. 21 TPA
+Market access
+Clinical trials
+Clinical trials with medicinal products, clinical investigations with medical devices and performance studies
+Licences and authorisations
+Establishment licences, certificates and microbiology laboratories
+Medicinal product authorisation
+Marketing authorisation procedures, regulatory requirements and scientific principles
+Veterinary medicinal products
+Specific marketing authorisation procedures and regulatory requirements
+Complementary and herbal medicinal products
+Marketing authorisation and notification procedures and specific regulatory requirements
+Arzneimittel für neuartige Therapien (ATMP)
+Medical device regulation
+Regulatory requirements, conformity assessment and registration
+Clinical trials
+Submission of applications
+Clinical trials on medicinal products
+Klinische Versuche mit Medizinprodukten
+Good Clinical Practice (GCP) and Good Pharmacovigilance Practices (GVP) inspections
+Licences and authorisations
+Establishment licences
+Ein und Ausfuhr-Bewilligungen
+Sonderbewilligungen
+Microbiological Laboratories
+Inspectorates
+Certificates
+Scientific GMDP Meetings
+SwissGMDP
+Medicinal product authorisation
+Framework conditions for the use of AI in medicinal product development and the regulatory process
+Swissmedic Medicines Expert Committees
+Expert Commission for Radiopharmaceuticals (ECRP)
+Information for healthcare professionals/Patient information
+Blood and blood components
+Medicines for children
+Informationen aus dem Bereich Zulassung
+Zulassungen
+Special authorization
+Combination products
+Veterinary medicinal products
+Neuzulassungen Tierarzneimittel
+Simultaneous review of applications for authorisation of veterinary medicinal products by Swissmedic and the UK Veterinary Medicines Directorate (VMD)
+Marktüberwachung Tierarzneimittel
+Complementary and herbal medicinal products
+Zulassung Komplementärarzneimittel
+Homeopathic and anthroposophic medicinal products
+Asian medicinal products
+Cough and throat lozenges and pastilles in the notification procedure
+Other alternative treatments
+Herbal medicinal products
+Other authorisation procedures
+Frequently asked questions about herbal and complementary medicines – FAQ CHM
+New authorisations of complementary and herbal medicines
+Arzneimittel für neuartige Therapien (ATMP)
+Informationen
+Betriebsbewilligungen TpP, GT, GVO
+Regelung von Transplantaten (Organen, Gewebe und Zellen)
+Publikationen
+Gesetze, Verordnungen
+FAQ
+Medical device regulation
+Forschung und Entwicklung
+Economic operators: roles, obligations and registration
+Swiss authorised representative (CH-REP)
+Products: Registration, UDI and Notifications
+Exceptions and transitional provisions
+Exceptions, special cases and transitional provisions
+Information on specific medical devices
+Placing on the market
+EU IVDR amendment: Equivalence with EU Regulation on Medical Devices ensured
+Regulatory framework
+Frequently Asked Questions on medical devices
+Questions frequently asked by patients about medical devices
+Therapeutic product data & registers
+Lists and directories
+Neuzulassungen
+inkl. Neuzulassungen, Zulassungsentscheide
+Swissmedic Journal
+Änderung von Zulassungen und Regulatorischen Rahmenbedingungen
+swissdamed
+Lists and directories
+1. Human medicines
+2. Authorisation for complementary medicinal products without indication in the notification procedure
+3. Veterinary medicines
+4. Narcotics and precursors
+5. Vaccines, blood products and other immunological medicinal products for human use
+6. SwissPAR
+7. Authorised procedures and active substances
+8. Document protection
+9. Bewilligungsinhaber
+10. Addresses
+11. Zuteilung IT-Gruppen / ATC-Codes
+12. Swissmedic publiziert öffentliche Daten über das OGD-Portal der Schweizer Behörden
+13. Swissmedic procurement from CHF 50,000 for 2025
+Neuzulassungen
+Authorised human medicines
+Komplementärarzneimittel (KPA)
+Swissmedic Journal
+Swissmedic Journal 2026
+Swissmedic Journal 2021 - 2025
+Swissmedic Journal 2016 - 2020
+Swissmedic Journal 2011 - 2015
+Swissmedic Journal 2006-2010
+Swissmedic Journal 2002 - 2005
+swissdamed
+swissdamed – swiss database on medical devices
+Registering economic operators (CHRN)
+Device registration
+Unique Device Identifiers (UDI)
+Playground
+Support
+Technical documentation
+Registration fee
+Importers
+Questions and answers
+Release notes
+Services & forms
+Portals & eGov Services
+Online applications, login and support
+Submissions
+Submission formats, technical requirements and support
+Documents & Forms
+Guidance documents, forms and templates
+Questions on delimitation
+Medicinal product information
+Portals & eGov Services
+eGov Portal – access and user administration
+eGov Service eSubmissions
+eGov Service safety communication
+eGov Service eMessage
+eGov Service CPP (Certificate of a Pharmaceutical Product)
+eGov Service GMP/GDP - Good manufacturing practice / Good distribution practice
+ElViS – Electronic Vigilance System
+B2B gateway for pharmacovigilance reports
+NDS-WEB (National Drug Control System)
+eGov Service OCABR (Official Control Authority Batch Release)
+Swissmedic Portal
+Submissions
+Support
+Applications for clinical trials for medicinal products
+Formal requirements
+eCTD v3.2.2
+eCTD v4.0
+eDok
+Applications on paper
+Submission of accompanying documentation for applications for authorisation and variation for human medicinal products
+Identification of Medicinal Products (IDMP)
+ICH call for vendor participation now open
+Documents & Forms
 Humanarzneimittel
-Tierarzneimittel
-Komplementär- und Phytoarzneimittel
-Medizinprodukte
-Services und Listen
-Über uns
-Visible
-Standard-Suche
-Eingabefenster für die Suche
-Eingabefenster für die Suche
-Aktuell
-Schliessen
-Humanarzneimittel
-Schliessen
-Tierarzneimittel
-Schliessen
-Komplementär- und Phytoarzneimittel
-Schliessen
-Medizinprodukte
-Schliessen
-Services und Listen
-Schliessen
-Über uns
-Schliessen
-Visible
-Aktuelles
-Alle Updates anzeigen
+Veterinary medicinal product
+Complementary medicinal product
+Phytoarzneimittel
+Advanced Therapy Medicinal Products, transplants and procedures
+Behördliche Chargenfreigabe
+Authorizations / Certificates
+Narcotics
+Blood, blood products and immunological medicinal products
+Klinische Versuche
+Market surveillance
+Mikrobiologische Laboratorien
+Produktzertifikate (CPP)
+Frequently Asked Questions Fees Ordinance
+Questions on delimitation
+Human health
+Questions on delimitation in veterinary health
+Focus on parenterals
+Informationsplattform Abgrenzungsfragen Humanbereich
+Medicinal product information
+News & regulatory framework
+Latest news
+Medical device news
+Sicherheitsmeldungen, Aktualisierung von Dokumenten, Swissmedic internes
+Legal basis
+Pharmakopöe
+Arzneibuch
+Latest news
+Medical device news
+Legal basis
+Current law
+Rechtsgrundlagen für Heilmittel in der Schweiz, Staatsverträge, Wegleitungen
+Guidance document
+Penal Law
+Verwaltung-Strafverfahren
+Pharmakopöe
+Wichtige Informationen
+Implementation dates
+Supply source
+Legislation
+Elaboration of the Pharmacopoeia
+Anforderung an die Erarbeitung von Texten der Ph.Helv.
+Pharmacopoea Helvetica
+Pharmakopöegremien
+Reference chemicals
+FAQ
+About Swissmedic
+Tasks and responsibilities
+Jobs
+Careers, Vacancies, Apprenticeships
+Publications
+Visible: a look behind the scenes at Swissmedic, Annual reports, Videos
+National collaboration
+International collaboration
+Zusammenarbeit mit Partnerbehörden und internationalen Organisationen, Regulatory Systems Strengthening
+Development Cooperation
+Tasks and responsibilities
+Leitbild
+Ziele
+Organisation
+Institutsrat, Geschäftsleitung
+Jobs
+Job vacancies
+Apprenticeship
+Lehrberufe
+Publications
+Annual Report
+Swissmedic videos
+Swissmedic Magazin Visible
+Blick hinter die Kulissen von Swissmedic
+Scientific publications
+Courses, presentations and other speaking engagements
+National collaboration
+Collaboration with patient and consumer organisations
+Roundtable Regulatory Affairs
+Joint projects and collaboration between the FOPH and Swissmedic
+Expert Panel for Delimitation Questions
+Title en
+Roundtable on Medical Technology (RTMT)
+Roundtable on GMP/GDP Inspectorates and Licences
+Round Table on Complementary and Herbal Medicines (CHM)
+Roundtable VMP
+Archive: Summary of the working group meetings 2014–2019
+International collaboration
+Collaboration with partner authorities
+Zusammenarbeit mit internationalen Organisationen
+Regulatory Systems Strengthening
+International Medical Device Regulators Forum (IMDRF)
+Multilateral co-operation with international organisations / initiatives
+International authorisation procedures
+Development Cooperation
+Support for global regulatory harmonisation and system-strengthening programmes
+Swissmedic Marketing Authorisation Procedure for Global Health Products (MAGHP)
+Swissmedic training courses
+eGov portal (applications)
+Swissmedic portal
+ElViS login
+Media
+Job vacancies
+Contact
+DE
+FR
+IT
+EN
+Swissmedic –
+for therapeutic products you can trust
+What are you looking for?
+01.12.2026
+DHPC/HPC
+DHPC – Desogestrel- und Etonogestrel-haltige Arzneimittel
+Risiko eines Meningeoms und Massnahmen zur Risikominimierung
+07.12.2026
+Veterinary medicines
+Supply of medicinal products from Wholesalers: Self-declaration for veterinarians without a retail license under Art. 30 TPA
+Self-declaration form and authorization for the procurement of veterinary medicinal products in the context of professional practice
+07.12.2026
+Human medicines
+Market surveillance
+Out-of-Stock
+Extencilline, 2 400 000 UI und 1 200 000 Ul, Pulver Lösungsmittel zur Herstellung einer Injektionssuspension
+Befristete Bewilligung zum Vertrieb in französischer Aufmachung
+02.12.2026
+Job vacancies
+Software Engineer Java / Spring Boot (80-100%)
+01.12.2026
+Job vacancies
+Juristin/Juristen (60 – 80 %)
+Einheit Rechtsdienst Medizinprodukte
+01.12.2026
+The new Swissmedic website goes live
+Find out what you need to know during the relaunch
 30.11.2026
-Out-of-Stock &ndash; Syntocinon, Konzentrat zur Herstellung einer Injektions-/Infusionsl&ouml;sung
-Befristete Bewilligung zum Vertrieb in finnischer Aufmachung
-30.11.2026
-Die neue Swissmedic Internetplattform geht online
-Am 1. Dezember 2026 geht die neue Website von Swissmedic online. Erfahren Sie, was sich &auml;ndert und was bei der Umstellung zu beachten ist
-30.11.2026
-Chargenr&uuml;ckruf &ndash; Tavneos, Hartkapseln
-R&uuml;ckzug der Chargen NAD85701, NAC02702, NAC88601 und NAC93301 bis auf Stufe Detailhandel
+Batch recalls
+Batch recall – Tavneos, Hartkapseln
+Rückzug der Chargen NAD85701, NAC02702, NAC88601 und NAC93301 bis auf Stufe Detailhandel
 27.11.2026
-Out-of-Stock &ndash; Kinpeygo 4mg, Hartkapseln mit ver&auml;nderter Wirkstofffreisetzung
-Befristete Bewilligung zum Vertrieb in deutscher Aufmachung
+Human medicines
+Market surveillance
+Out-of-Stock
+Out-of-Stock –
+Befristete Bewilligung in ausländischer Aufmachung
+27.11.2026
+Human medicines
+Market surveillance
+Out-of-Stock
+Out-of-Stock –
+Befristete Bewilligung in ausländischer Aufmachung
 26.11.2026
 Introduction to ElViS 2.0: Submitting Individual Case Reports to Swissmedic
-Swissmedic is offering an online training course on two dates in December
+Swissmedic is offering an online training course on two dates in December 2026
 25.11.2026
-Bundesrat genehmigt strategische Ziele 2027&ndash;2030 von Swissmedic und legt den Bundesbeitrag fest
-Medienmitteilung des Bundesrats
+Federal Council approves Swissmedic&#039;s strategic objectives for 2027–2030 and determines the federal contribution
 24.11.2026
-Out-of-Stock &ndash; Varitect CP, L&ouml;sung zur intraven&ouml;sen Injektion
+Human medicines
+Market surveillance
+Out-of-Stock
+Out-of-Stock – Inbrija, Hartkapsel mit Pulver zur Inhalation
 Befristete Bewilligung zum Vertrieb in deutscher Aufmachung
 24.11.2026
-Out-of-Stock &ndash; Inbrija, Hartkapsel mit Pulver zur Inhalation
-Befristete Bewilligung zum Vertrieb in Benelux-Aufmachung
-Im Fokus
-Kontaktformulare vorübergehend nicht verfügbar
-Aufgrund von technischen Problemen werden Meldungen und Anfragen über die Kontaktformulare auf der Swissmedic-Website seit dem 13. November 2026 nicht zuverlässig übermittelt. Die Kontaktformulare wurden deshalb vorübergehend deaktiviert.
-Bitte reichen Sie Ihre Meldungen und Anfragen bis auf Weiteres per E-Mail ein. Falls Sie seit dem 13. November 2026 eine Meldung oder Anfrage über ein Kontaktformular eingereicht haben, bitten wir Sie, diese im Zweifelsfall nochmals per E-Mail zu übermitteln.
-Qualitätsmängel:
-market.surveillance@swissmedic.ch
-Illegaler Arzneimittelhandel (Medicrime):
-medicrime@swissmedic.ch
-Allgemeine Auskünfte:
-anfragen@swissmedic.ch
-eGov-Services:
-it@swissmedic.ch
-An der Behebung des Problems wird mit hoher Priorität gearbeitet. Wir entschuldigen uns für die Unannehmlichkeiten und danken Ihnen für Ihr Verständnis.
-Fillerbehandlungen
-Das Video zeigt die Risiken von unsachgemässen Filler-Behandlungen auf und macht deutlich, wie diese reduziert werden können.
-Kontakt für Bürgerinnen und Bürger
-Haben Sie eine Frage zu einem bestimmten Medikament oder eine allgemeine Frage zu Swissmedic? Wir helfen Ihnen gerne weiter!
-Schicken Sie uns dafür eine E-Mail an
-anfragen@swissmedic.ch
-.
-Direkt zu
-Mitteilungen zur Heilmittelsicherheit
-Bitte auswählen…
-HPC/DHPC
-Liste FSCA
-Produktbereiche, Services
-Bitte auswählen…
-Betäubungsmittel
-Betriebsbewilligungen
-Strafrecht
-Zertifikate
-Recht und Normen
-Informiert bleiben
-Bleiben Sie auf dem neuesten Stand und
-registrieren Sie sich
-für Informationen per E-Mail.
-Nebenwirkungen und Vorkommnisse melden
-Arzneimittel
-Patientinnen und Patienten
-Medizinische Fachpersonen
-Firmen
-ElViS-Login
-Medizinprodukte
-Anwender
-Wirtschaftsakteure
-Swiss Public Assessment Report (SwissPAR)
-SwissPAR
-Kurzbericht Arzneimittelzulassung
-Ausgewählte Themen
-Swissmedic Videoporträt
-Swissmedic kontrolliert sämtliche Heilmittel, die in der Schweiz in Verkehr sind. Unsere unabhängigen Expertinnen und Experten stellen sicher, dass die Heilmittel, die Sie und Ihre Nächsten benötigen, wirksam, sicher und von hoher Qualität sind.
-Was ist ein Arzneimittel?
-Wussten Sie, dass auch Tee ein Arzneimittel sein kann? Aber was genau macht ein Arzneimittel aus und wie unterscheidet es sich von anderen Produkten? Antworten auf diese und weitere Fragen finden Sie in diesem Video.
-Abgrenzungsfragen im Humanbereich
-Damit ein Produkt verkauft werden darf, muss es den jeweiligen gesetzlichen Regeln entsprechen. Doch oft ist nicht sofort ersichtlich, zu welcher Produktgruppe es gehört. In diesem Video erklären wir, welche verschiedenen Kategorien es gibt und wann ein Produkt wirklich ein Heilmittel ist – und wann nicht!
-01.07.2026
-Einf&uuml;hrung der Registrierungspflicht in swissdamed
-Die Pflicht zur Produktregistrierung für Medizinprodukte, In-vitro-Diagnostika sowie Systeme und Behandlungseinheiten in
-swissdamed
-gilt seit dem 1. Juli 2026 (
-Mitteilung
-).
-Das Merkblatt
-MB Wirtschaftsakteure (PDF, 1 MB, 01.05.2026)
-sowie die
-Website
--Rubrik «swissdamed» wurden aktualisiert.
-Weitere Informationen zu den EU-Verordnungen sowie zu deren Umsetzung in der Schweiz finden Sie unter:
-Rechtliche Grundlagen
-Was sind die Aufgaben von Swissmedic im Bereich der Medizinprodukte?
-Wie erkennt man ein Medizinprodukt? Wie kommt ein Medizinprodukt auf den Markt? Welche gesetzliche Rolle hat Swissmedic bei der Überwachung von Medizin­produkten? Diese und weitere Fragen, beantwortet in drei kurzen Videos.
-Swissmedic Datenbank Sicherheitsmassnahmen & R&uuml;ckrufe (FSCA) Medizinprodukte
-Swissmedic überwacht alle Sicherheitsmassnahmen von Medizinprodukten, die in der Schweiz auf dem Markt sind.
-Swissmedic, Schweizerisches Heilmittelinstitut
-Swissmedic &ndash; damit Sie Heilmitteln vertrauen k&ouml;nnen
-Swissmedic ist die schweizerische Zulassungs- und Kontrollbehörde für Heilmittel. Basis für die Tätigkeit der Swissmedic ist das Heilmittelrecht.
-Mehr Informationen...
-https://www.swissmedic.ch/content/swissmedic/de/home.html
-Footer
-© Copyright Swissmedic 2019
-Kontakt
-Medien
-Stellenangebote
-eGov-Portal (Fachanwendungen)
-ElViS
-Social media links
-Instagram
-Facebook
-Linkedin
-YouTube
-RSS Feeds
-© Copyright Swissmedic 2019
-Nutzungsbedingungen
-Inhaltsverzeichnis
+Human medicines
+Market surveillance
+Out-of-Stock
+Out-of-Stock – Varitect CP, Lösung zur intravenösen Injektion
+Befristete Bewilligung zum Vertrieb in deutscher Aufmachung
+All announcements
+Contact, Support & Help
+Do you have a general question, need support or aren&#039;t sure who to contact?
+Contact addresses
+Stay informed
+About Swissmedic
+Careers & Job Openings
+Contact & Help
+Social Media
+Subscribe to our newsletter
+Sign up now
+© Swissmedic 2026
+Accessibility

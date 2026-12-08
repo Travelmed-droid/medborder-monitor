@@ -190,10 +190,14 @@ Briciole di pane
 home
 Aggregatore Risorse
 In evidenza
-26 nov 2026
+03 dic 2026
 Comunicati Stampa
-Daraxonrasib, il percorso per l’accesso precoce ai sensi della legge 648/1996
-L’Agenzia Italiana del Farmaco è impegnata nella definizione di un percorso di accesso precoce a daraxonrasib per i pazienti con adenocarcinoma pancreatico metastatico.
+Tumore del pancreas: via libera al daraxonrasib a carico del Servizio sanitario nazionale
+Si è perfezionato, con l’inserimento del daraxonrasib nell’elenco dei medicinali erogabili ai sensi della legge 648/1996, il percorso di accesso precoce al farmaco innovativo per il trattamento dell’adenocarcinoma pancreatico metastatico.
+02 dic 2026
+Comunicati Stampa
+Esiti CdA AIFA 30 novembre: revisione del Prontuario Farmaceutico Nazionale per il 2026
+Nella seduta del 30 novembre, il Consiglio di Amministrazione dell’AIFA ha approvato l’aggiornamento del Prontuario Farmaceutico Nazionale, secondo quanto previsto dalla Legge di bilancio 2026 (Legge 30 dicembre 2025, n. 199), con efficacia dei provvedimenti dal 1° gennaio dell'anno successivo.
 23 nov 2026
 Comunicati Stampa
 L’App AIFA Medicinali si rinnova
@@ -202,30 +206,26 @@ Gestione dei farmaci più semplice, promemoria ancora più personalizzati, possi
 Comunicati Stampa
 Il CdA AIFA approva la rimborsabilità di un farmaco orfano per una malattia renale, di 3 nuove molecole, di 5 estensioni di indicazione terapeutica e di 2 equivalenti
 Via libera a trattamenti per nefropatie rare, angioedema ereditario, asma severo, sintomi correlati alle terapie oncologiche ed estensioni pediatriche e infettivologiche.
-18 nov 2026
-Comunicati Stampa
-La campagna AIFA per l’uso consapevole degli antibiotici in collaborazione con il Ministero della Salute
-“Te lo direbbe anche un bambino” è il messaggio della campagna 2026 dell’Agenzia Italiana del Farmaco realizzata in collaborazione con il Ministero della Salute per promuovere l’uso consapevole degli antibiotici e contrastare l’antibiotico-resistenza.
 Aggregatore Risorse
 Notizie
-24 nov 2026
-Elenchi farmaci di classe A e H
-Tabelle farmaci di classe A e H al 31/07/2026
-20 nov 2026
+07 dic 2026
 Monitoraggio spesa farmaceutica
-Spesa farmaceutica gennaio-giugno 2026: monitoraggio AIFA
-20 nov 2026
+Farmaci biosimilari in Italia: report AIFA aggiornati a giugno 2026
+03 dic 2026
+Farmaci carenti
+Cessata commercializzazione di NovoMix 50
+03 dic 2026
+Payback
+Avvio del procedimento di retrocessione - 1° semestre 2026
+01 dic 2026
 Commissione scientifica ed economica
-Esiti runione Commissione Scientifica e Economica del Farmaco (CSE)
-19 nov 2026
-L'agenzia
-AIFA incontra delegazione ufficiale del Regno d’Arabia Saudita
-18 nov 2026
-Sperimentazione clinica dei farmaci
-Richiamo alle indicazioni sulle modalità di pagamento della tariffa per la relazione annuale di sicurezza (Annual Safety Report, ASR)
-18 nov 2026
-L'agenzia
-Farmaco per il tumore del pancreas, AIFA già al lavoro
+Ordine del giorno riunione straordinaria Commissione Scientifica e Economica del Farmaco (CSE)
+01 dic 2026
+Monitoraggio spesa farmaceutica
+Farmaci biosimilari in Italia: report AIFA aggiornati a marzo 2026
+26 nov 2026
+Comunicati Stampa
+Daraxonrasib, il percorso per l’accesso precoce ai sensi della legge 648/1996
 Tutte le notizie
 Banca dati dei farmaci 2024
 Cerca un farmaco
@@ -250,20 +250,20 @@ OsMed
 Open data
 Aggregatore Risorse
 Agenda
-30
-NOV
-Roma
-12:30
-CDA
-Riunione CDA
-03
+14 - 18
 DIC
 Roma
 Da definire
-Straordinaria CSE
-Riunione straordinaria della Commissione Scientifica e Economica del Farmaco (CSE)
-14 - 18
+CSE
+Riunione della Commissione Scientifica e Economica del Farmaco (CSE)
+14
 DIC
+Roma
+Da definire
+CDA
+Riunione CDA
+18 - 22
+GEN
 Roma
 Da definire
 CSE
@@ -271,7 +271,7 @@ Riunione della Commissione Scientifica e Economica del Farmaco (CSE)
 TUTTI GLI EVENTI
 Aggregatore Risorse
 Comunicati
-Daraxonrasib, il percorso per l’accesso precoce ai sensi della legge 648/1996
+Tumore del pancreas: via libera al daraxonrasib a carico del Servizio sanitario nazionale
 Tutti i comunicati
 Media
 Media
@@ -280,18 +280,20 @@ Multimedia
 Vai al canale Youtube
 Instagram
 Instagram
+📍 AIFA è presente agli Stati Generali della Prevenzione, appuntamento per il confronto e la condivi...
+Vai al post →
+🤝 Nella sessione di “AIFA Ascolta”, lo spazio di confronto e dialogo tra l’Agenzia e le associazion...
+Vai al post →
+💜 𝟯 𝗱𝗶𝗰𝗲𝗺𝗯𝗿𝗲 𝟮𝟬𝟮𝟲
+AIFA si illumina di viola in occasione della Giornata internazional...
+Vai al post →
+Tumore del pancreas: una nuova opportunità terapeutica per i pazienti.
+Il daraxonrasib è stato inse...
+Vai al post →
+1° dicembre - Giornata mondiale della lotta contro l’AIDS
+📢 Porre fine all’#AIDS comincia dall’acce...
+Vai al post →
 📅 A dicembre le nuove sessioni di “AIFA Ascolta” e “AIFA Incontra”, le iniziative dell’Agenzia per ...
-Vai al post →
-📍 Garantire l'accesso alle terapie più avanzate e mantenere in equilibrio i conti del Servizio Sani...
-Vai al post →
-💊 Lo sapevi che con l’App AIFA Medicinali puoi consultare le informazioni ufficiali sui #farmaci, o...
-Vai al post →
-📍AIFA partecipa al #ForumRisk21, appuntamento dedicato al confronto sul futuro della sanità pubblic...
-Vai al post →
-🧡 25 novembre 2026 – #AIFA illumina la propria sede di arancione in occasione della Giornata intern...
-Vai al post →
-💊 Quanto si utilizzano gli #antibiotici in Italia? Cosa mostrano i dati più recenti?
-I numeri del 2...
 Vai al post →
 VAI AL PROFILO INSTAGRAM
 Aggregatore Risorse
