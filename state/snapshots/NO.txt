@@ -116,9 +116,9 @@ Oversikt over godkjente koronavaksiner
 Godkjenningsprosessen for koronavaksiner
 Godkjenningsprosessen for legemidler mot covid-19
 Norske legemiddelstandarder
-Om publiseringer i NLS og Ph. Eur. i 2026
+Om publiseringer i NLS og Ph. Eur. i 2027
 Abbreviations and symbols
-Nye, endrede og utg&#xE5;tte titler i NLS 2026
+Nye, endrede og utg&#xE5;tte titler i NLS 2027
 Standarder
 Standardbetegnelser (Standard Terms)
 Standarder for monografier med titler
@@ -262,7 +262,7 @@ Kvalifisering og klassifisering
 Kvalifisering av medisinsk utstyr
 Klassifisering av medisinsk utstyr
 Grenseprodukter
-Dokumentasjon og kvalitetsstyringsystem
+Dokumentasjon og kvalitetsstyringssystem
 Teknisk dokumentasjon
 Klinisk evaluering og ytelsesevaluering
 Kvalitetsstyringssystem og risikoh&#xE5;ndtering
@@ -709,32 +709,32 @@ Ytelsesstudier
 For helsetjenesten
 Alvorlige hendelser og sikkerhetstiltak
 Registrering og EUDAMED
-Noen insulinprodukter forsvinner &#x2013; dette m&#xE5; du gj&#xF8;re
-Produksjon og salg av enkelte insulinprodukter avsluttes i hele Europa. Bruker du disse m&#xE5; du kontakte lege for &#xE5; bytte behandling.
-Les v&#xE5;re r&#xE5;d
 Nyheter
 Se alle nyheter
-Nytt om legemidler nr. 14 2026
+Nytt om legemidler nr. 15 2026
 Publisert:
-24.11.2026
+15.12.2026
+Zopiklon p&#xE5; negativlista fra 1. januar 2027
+Publisert:
+14.12.2026
 Forh&#xE5;ndsgodkjent refusjon for kvinner med overgangsplager
 Publisert:
 30.10.2026
 |
 Oppdatert:
-23.11.2026
+10.12.2026
+Rasjonering av Soluvit
+Publisert:
+22.10.2026
+|
+Oppdatert:
+10.12.2026
+Nytt om legemidler nr. 14 2026
+Publisert:
+24.11.2026
 Kosmetiske klinikkers ansvar
 Publisert:
 18.11.2026
-18. november: Den europeiske antibiotikadagen
-Publisert:
-18.11.2026
-Mangel p&#xE5; hostedempende mikstur
-Publisert:
-16.11.2026
-Utvikler du KI eller programvare som medisinsk utstyr?
-Publisert:
-11.11.2026
 Abonner p&#xE5; nyhetsbrev
 Abonner p&#xE5; e-postvarsel
 Facebook

@@ -658,6 +658,9 @@ Program
 Conference Venue
 Social Event
 Additional information
+Real4Reg Training
+To overview: Real4Reg Training
+TOPRA timetable
 Antibiotic resistances
 30 years BfArM
 Search
@@ -863,6 +866,7 @@ Federal Institute for Drugs and Medical Devices
 Contact
 Social media
 LinkedIn
+Part of
 Unternavigation aller Website-Bereiche
 Fast Accesses
 Medicinal products

@@ -17,25 +17,27 @@ Reporting, safety information, market surveillance and inspections
 Market access
 Developing, manufacturing and placing therapeutic products on the market
 Therapeutic product data & registers
-Authorised medicinal products, new authorisations, medical device data and registers
+Authorised medicinal products, new authorisations, medical device data and registers (swissdamed)
 Services & forms
 Portals, submissions, guidance documents and forms
 News & regulatory framework
 News, events, legislation and pharmacopoeia
 About Swissmedic
 Responsibilities, organisation, cooperation, careers and publications
+Laboratories (OMCL)
 Therapeutic product safety
 Reporting, safety information, market surveillance and inspections
 Market access
 Developing, manufacturing and placing therapeutic products on the market
 Therapeutic product data & registers
-Authorised medicinal products, new authorisations, medical device data and registers
+Authorised medicinal products, new authorisations, medical device data and registers (swissdamed)
 Services & forms
 Portals, submissions, guidance documents and forms
 News & regulatory framework
 News, events, legislation and pharmacopoeia
 About Swissmedic
 Responsibilities, organisation, cooperation, careers and publications
+Laboratories (OMCL)
 Therapeutic product safety
 Report a problem
 Adverse reactions, quality defects, medical device incidents
@@ -56,6 +58,8 @@ Report quality defects and out-of-stock situations
 Reporting incidents & FSCAs (vigilance)
 Nicht konforme Werbung melden
 Anzeige erstatten
+Suspicion reports
+about medical devices
 Risk mitigation measures
 RMP summaries
 Questions and answers – Risk management
@@ -121,7 +125,7 @@ Regulatory requirements, conformity assessment and registration
 Clinical trials
 Submission of applications
 Clinical trials on medicinal products
-Klinische Versuche mit Medizinprodukten
+Klinische Versuche mit Medizinprodukten und kombinierte Studien
 Good Clinical Practice (GCP) and Good Pharmacovigilance Practices (GVP) inspections
 Licences and authorisations
 Establishment licences
@@ -144,7 +148,6 @@ Zulassungen
 Special authorization
 Combination products
 Veterinary medicinal products
-Neuzulassungen Tierarzneimittel
 Simultaneous review of applications for authorisation of veterinary medicinal products by Swissmedic and the UK Veterinary Medicines Directorate (VMD)
 Marktüberwachung Tierarzneimittel
 Complementary and herbal medicinal products
@@ -179,8 +182,8 @@ Frequently Asked Questions on medical devices
 Questions frequently asked by patients about medical devices
 Therapeutic product data & registers
 Lists and directories
-Neuzulassungen
-inkl. Neuzulassungen, Zulassungsentscheide
+New authorisations
+New active substances
 Swissmedic Journal
 Änderung von Zulassungen und Regulatorischen Rahmenbedingungen
 swissdamed
@@ -193,13 +196,14 @@ Lists and directories
 6. SwissPAR
 7. Authorised procedures and active substances
 8. Document protection
-9. Bewilligungsinhaber
+9. Authorisation holders
 10. Addresses
-11. Zuteilung IT-Gruppen / ATC-Codes
-12. Swissmedic publiziert öffentliche Daten über das OGD-Portal der Schweizer Behörden
+11. Allocation of IT groups / ATC codes
+12. Swissmedic publishes public data on the Swiss administration&#039;s Open Government Data (OGD) portal
 13. Swissmedic procurement from CHF 50,000 for 2025
-Neuzulassungen
+New authorisations
 Authorised human medicines
+Authorised veterinary medicinal products
 Komplementärarzneimittel (KPA)
 Swissmedic Journal
 Swissmedic Journal 2026
@@ -267,6 +271,7 @@ Market surveillance
 Mikrobiologische Laboratorien
 Produktzertifikate (CPP)
 Frequently Asked Questions Fees Ordinance
+Medical devices
 Questions on delimitation
 Human health
 Questions on delimitation in veterinary health
@@ -278,9 +283,10 @@ Latest news
 Medical device news
 Sicherheitsmeldungen, Aktualisierung von Dokumenten, Swissmedic internes
 Legal basis
-Pharmakopöe
+Pharmacopoeia
 Arzneibuch
 Latest news
+Updated documents
 Medical device news
 Legal basis
 Current law
@@ -288,7 +294,7 @@ Rechtsgrundlagen für Heilmittel in der Schweiz, Staatsverträge, Wegleitungen
 Guidance document
 Penal Law
 Verwaltung-Strafverfahren
-Pharmakopöe
+Pharmacopoeia
 Wichtige Informationen
 Implementation dates
 Supply source
@@ -308,7 +314,7 @@ Visible: a look behind the scenes at Swissmedic, Annual reports, Videos
 National collaboration
 International collaboration
 Zusammenarbeit mit Partnerbehörden und internationalen Organisationen, Regulatory Systems Strengthening
-Development Cooperation
+Regulatory Systems Strengthening
 Tasks and responsibilities
 Leitbild
 Ziele
@@ -331,6 +337,7 @@ Roundtable Regulatory Affairs
 Joint projects and collaboration between the FOPH and Swissmedic
 Expert Panel for Delimitation Questions
 Title en
+Round Table eSubmissions
 Roundtable on Medical Technology (RTMT)
 Roundtable on GMP/GDP Inspectorates and Licences
 Round Table on Complementary and Herbal Medicines (CHM)
@@ -343,10 +350,11 @@ Regulatory Systems Strengthening
 International Medical Device Regulators Forum (IMDRF)
 Multilateral co-operation with international organisations / initiatives
 International authorisation procedures
-Development Cooperation
+Regulatory Systems Strengthening
 Support for global regulatory harmonisation and system-strengthening programmes
 Swissmedic Marketing Authorisation Procedure for Global Health Products (MAGHP)
 Swissmedic training courses
+Laboratories (OMCL)
 eGov portal (applications)
 Swissmedic portal
 ElViS login
@@ -360,10 +368,43 @@ EN
 Swissmedic –
 for therapeutic products you can trust
 What are you looking for?
-01.12.2026
+15.12.2026
+Marketing authorisations & regulatory procedur...
+Changes to the Project Orbis guidance document
+New: Japan as a partner authority in Project Orbis
+15.12.2026
 DHPC/HPC
-DHPC – Desogestrel- und Etonogestrel-haltige Arzneimittel
-Risiko eines Meningeoms und Massnahmen zur Risikominimierung
+DHPC – Azacitidin Accord, Pulver zur Herstellung einer Injektionssuspension (azacitidinum)
+Fehler im Abschnitt «Dosierung/Anwendung» und in weiteren Abschnitten der Arzneimittelfachinformation
+14.12.2026
+DHPC/HPC
+DHPC – Azacitidin Sandoz, Pulver zur Herstellung einer Injektionssuspension (azacitidinum)
+Fehler Angaben in der Fachinformation
+11.12.2026
+Marketing authorisations & regulatory procedur...
+Annual levy for marketing authorisation holders
+Please submit the 2026 self-declaration form by 22 January 2027
+10.12.2026
+DHPC/HPC
+DHPC – Aripiprazol Spirig HC 5 mg, Tabletten (aripiprazolum)
+Fehler in der GTIN und im Data-Matrix-Code
+09.12.2026
+DHPC/HPC
+DHPC – Azacitidin Stada, Pulver zur Herstellung einer Injektionssuspension (azacitidinum)
+Fehler in der Fachinformation (FI)
+09.12.2026
+DHPC/HPC
+DHPC – Vidaza, Lyophilisat zur Herstellung einer Injektionssuspension (azacitidinum)
+Fehler im Abschnitt “Dosierung/Anwendung” und in weiteren Abschnitten der Arzneimittelfachinformation
+08.12.2026
+Medical devices
+New in swissdamed: Chatbot for logged-in users
+08.12.2026
+Human medicines
+Market surveillance
+Out-of-Stock
+Surmontil 4% Tropfen, 30ml
+Befristete Bewilligung zum Vertrieb in deutscher Aufmachung
 07.12.2026
 Veterinary medicines
 Supply of medicinal products from Wholesalers: Self-declaration for veterinarians without a retail license under Art. 30 TPA
@@ -377,46 +418,6 @@ Befristete Bewilligung zum Vertrieb in französischer Aufmachung
 02.12.2026
 Job vacancies
 Software Engineer Java / Spring Boot (80-100%)
-01.12.2026
-Job vacancies
-Juristin/Juristen (60 – 80 %)
-Einheit Rechtsdienst Medizinprodukte
-01.12.2026
-The new Swissmedic website goes live
-Find out what you need to know during the relaunch
-30.11.2026
-Batch recalls
-Batch recall – Tavneos, Hartkapseln
-Rückzug der Chargen NAD85701, NAC02702, NAC88601 und NAC93301 bis auf Stufe Detailhandel
-27.11.2026
-Human medicines
-Market surveillance
-Out-of-Stock
-Out-of-Stock –
-Befristete Bewilligung in ausländischer Aufmachung
-27.11.2026
-Human medicines
-Market surveillance
-Out-of-Stock
-Out-of-Stock –
-Befristete Bewilligung in ausländischer Aufmachung
-26.11.2026
-Introduction to ElViS 2.0: Submitting Individual Case Reports to Swissmedic
-Swissmedic is offering an online training course on two dates in December 2026
-25.11.2026
-Federal Council approves Swissmedic&#039;s strategic objectives for 2027–2030 and determines the federal contribution
-24.11.2026
-Human medicines
-Market surveillance
-Out-of-Stock
-Out-of-Stock – Inbrija, Hartkapsel mit Pulver zur Inhalation
-Befristete Bewilligung zum Vertrieb in deutscher Aufmachung
-24.11.2026
-Human medicines
-Market surveillance
-Out-of-Stock
-Out-of-Stock – Varitect CP, Lösung zur intravenösen Injektion
-Befristete Bewilligung zum Vertrieb in deutscher Aufmachung
 All announcements
 Contact, Support & Help
 Do you have a general question, need support or aren&#039;t sure who to contact?

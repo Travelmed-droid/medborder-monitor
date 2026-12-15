@@ -186,8 +186,37 @@ Kurzmeldungen
 Das BASG begrüßt die Veröffentlichung der neuen Arzneimittelgesetzgebung (NPL) der Europäischen Union (EU), mit der das Gesetzgebungsverfahren für die bedeutendste Reform des europäischen Rechtsrahmens für Arzneimittel seit mehr als zwei Jahrzehnten abgeschlossen wurde.
 BASG begrüßt Veröffentlichung neuer EU-Arzneimittelgesetzgebung
 Weiterlesen
-Prednicarbat, mikronisiert, Wirkstoff
+European Sperm Bank ApS – Spender: 28729/Lorentin
 Neu
+Sicherheitsinformation
+|
+Blut & Gewebe
+|
+14.12.2026
+Die Spendergameten wurden permanent gesperrt.
+European Sperm Bank ApS – Spender: 28729/Lorentin
+Weiterlesen
+Lenalidomid Accord Hartkapseln
+Neu
+Rückruf
+|
+Humanarzneimittel
+|
+11.12.2026
+Rückruf aufgrund möglicher mikrobieller Kontamination
+Lenalidomid Accord Hartkapseln
+Weiterlesen
+European Sperm Bank ApS – Spender: 8745/Payton
+Neu
+Sicherheitsinformation
+|
+Blut & Gewebe
+|
+10.12.2026
+Die Spendergameten wurden permanent gesperrt.
+European Sperm Bank ApS – Spender: 8745/Payton
+Weiterlesen
+Prednicarbat, mikronisiert, Wirkstoff
 Rückruf
 |
 Humanarzneimittel
@@ -197,7 +226,6 @@ Rückruf aufgrund Abweichungen beim Parameter „Verwandte Substanzen“
 Prednicarbat, mikronisiert, Wirkstoff
 Weiterlesen
 Information: Rückruf von Chargen durch Orthofix -Accell Connexus und OsteoSurge 100
-Neu
 Sicherheitsinformation
 |
 Blut & Gewebe
@@ -249,13 +277,6 @@ Kurzmeldungen
 06.11.2026
 Im November 2026 stimmte das CHMP in Abstimmung mit dem CMDh einer aktualisierten Version des Q&A - Dokuments für Zulassungsinhaber und Antragsteller zur Umsetzung der gemäß Artikel 5(3) abgegebenen „CHMP – Opinion“ zu Nitrosamin-Verunreinigungen zu.
 Aktualisierung des Q&A Dokuments zu Nitrosaminen
-Weiterlesen
-#MedSafetyWeek 2026: Nebenwirkungen nicht ignorieren, sondern melden!
-Kurzmeldungen
-|
-03.11.2026
-BASG und AGES unterstützen internationale Kampagne für mehr Arzneimittelsicherheit. Die #MedSafetyWeek wurde 2016 ins Leben gerufen und findet heuer bereits zum elften Mal, in der Woche vom 2. bis 8. November 2026, statt. Mehr als 130 Organisationen aus über 120 Ländern tragen die Botschaft in mehr als 60 Sprachen weiter.
-#MedSafetyWeek 2026: Nebenwirkungen nicht ignorieren, sondern melden!
 Weiterlesen
 Alle Nachrichten anzeigen
 Informationen
@@ -641,6 +662,7 @@ FAQ Zulassung & Life-Cycle
 &raquo;
 Zurück
 Änderungsanträge
+Änderungen gemäß Verordnung (EC) Nr. 1234/2008 (Variation Regulation)/ Änderung gemäß § 24 AMG
 MRP/DCP
 Nationale Änderungsanträge
 Approval Letter nach Variation oder Änderung nach AMG

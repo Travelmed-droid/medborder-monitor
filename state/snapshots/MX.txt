@@ -47,6 +47,8 @@ Disposiciones Legales Aplicables
 Consulta el marco normativo, acuerdos y resoluciones vigentes en regulación
 sanitaria.
 Consultar Normativa
+CCNNRFS
+Comité Consultivo Nacional de Normalización de Regulación y Fomento Sanitario
 Comunicados
 Alertas Sanitarias
 Aviso de Riesgo
@@ -122,6 +124,7 @@ CIS
 Centro Integral de
 Servicios
 Datos Personales
+Información de Cuenta Pública
 Transparencia
 Buscar dentro de COFEPRIS...
 Ctrl
@@ -146,6 +149,9 @@ Productos de la pesca y derivados
 Productos cosméticos
 Productos de aseo y limpieza
 Plaguicidas y nutrientes vegetales
+CCNNRFS
+Comité
+Consultivo Nacional de Normalización de Regulación y Fomento Sanitario
 Comunicados
 Alertas Sanitarias
 Aviso de Riesgo
@@ -206,6 +212,7 @@ Secretaria General
 CIS
 Centro Integral de Servicios
 Datos Personales
+Información de Cuenta Pública
 Transparencia
 Consultar Marco Jurídico
 Denuncia Sanitaria
@@ -461,7 +468,8 @@ Laboratorios Estatales de Salud Pública y Terceros autorizados privados.
 Saber más
 Comisión de Fomento Sanitario
 (CFS)
-La Comisión de Fomento Sanitario es la encargada de promover el cumplimiento de
+La Comisión de Fomento Sanitario es la encargada de promover el
+cumplimiento de
 las disposiciones legales a través de medidas no regulatorias, tales como capacitación, orientación,
 estrategias de difusión, comunicación de riesgos y vinculación sectorial. Su propósito es fortalecer la
 cultura sanitaria dirigida a la industria, organizaciones sociales, organismos públicos y privados,
@@ -478,7 +486,8 @@ carácter internacional relacionados con las materias que son competencia de la 
 Saber más
 Coordinación General Jurídica y Consultiva
 (CGJC)
-La Coordinación General Jurídica y Consultiva es un órgano de consulta jurídica,
+La Coordinación General Jurídica y Consultiva es un órgano de consulta
+jurídica,
 encargado de la defensa y representación jurídica de la COFEPRIS, así como del análisis y elaboración de
 la Regulación Sanitaria.
 Saber más

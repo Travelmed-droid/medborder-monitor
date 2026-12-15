@@ -2,7 +2,7 @@ General Authority for Food and Drug
 Skip to main content
 An official government website affiliated with the Government of the Kingdom of Saudi Arabia.
 How to verify
-Tue 8 Dec 2026
+Tue 15 Dec 2026
 Beta version
 Official Saudi government website domains end with
 gov.sa
@@ -44,7 +44,7 @@ Calculators
 Rumors
 Warnings
 Drugs circulars and withdrawal
-Communication Center
+Help and support
 English
 العربية
 Back to old website
@@ -110,7 +110,7 @@ The SFDA Implements Expanded Inspection Campaigns on Food Factories Ahead of Haj
 The SFDA Approves Breakthrough Designation Application for Breast Cancer Therapy “Inluriyo”
 2025-05-05
 Rumors, Computers and Warnings
-الكل
+All
 Calculators
 Rumours
 Warning
@@ -173,7 +173,7 @@ The Tamani app provides consumers with accurate information about products regul
 Comments and Suggestions
 For any inquiries or comments about the government services, please fill in the required information.
 Contact Us
-Last update date: 01/12/2026 at 07:16 PM Saudi Arabia time
+Last update date: 15/12/2026 at 01:04 PM Saudi Arabia time
 Was this page useful?
 Yes
 No
@@ -212,7 +212,7 @@ Istitlaa Portal
 Contact & Support
 Contact Us
 Nnjzha Request
-Support
+Help and support
 Follow us on
 Accessibility and access tools
 Privacy Policy

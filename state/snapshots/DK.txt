@@ -1,23 +1,24 @@
 Frontpage - Danish Medicines Agency
 Licensing and supervision
+New pharmaceutical legislation
 Licensing of medicines
 Authorisation procedures
 Company authorisations and registrations
-Supervision and inspection
 Clinical trials
 How to evaluate evidence of the efficacy of medicines
 Evaluation of reviews
 Report suspected illegal activities
 Falsified medicines
-Compassionate use
 Medicine or not
 Export certificates
 Fees
+Supervision and inspection
 Name/address changes
 Professional relationships and financial support, applicable to healthcare professionals and specialists
 Relationships with and financial support from companies
 Medicinal Products Committee
 Publications
+Compassionate use
 Side effects and product information
 Side effects of medicines for human use
 Side effects of veterinary medicines
@@ -140,24 +141,25 @@ Publications
 Cookies
 Licensing and supervision
 Licensing and supervision
+New pharmaceutical legislation
 Licensing of medicines
 Authorisation procedures
 Company authorisations and registrations
-Supervision and inspection
 Clinical trials
 How to evaluate evidence of the efficacy of medicines
 Evaluation of reviews
 Report suspected illegal activities
 Falsified medicines
-Compassionate use
 Medicine or not
 Export certificates
 Fees
+Supervision and inspection
 Name/address changes
 Professional relationships and financial support, applicable to healthcare professionals and specialists
 Relationships with and financial support from companies
 Medicinal Products Committee
 Publications
+Compassionate use
 Side effects and product information
 Side effects and product information
 Side effects of medicines for human use
@@ -231,15 +233,25 @@ Regulation of innovative medicinal products including ATMP
 What are you looking for?
 For example, reimbursement, cannabis or side effects
 Theme
+New pharma legislation
+The new European pharmaceutical legislative package sets the framework for the future development of the pharmaceutical sector and access to medicines. Among other things, the package aims to improve patients’ access to medicines and support greater competition and innovation across the EU. Read more on our theme.
+Go to theme
+Theme
 Strategy for the DKMA
 The Danish Medicines Agency has formulated a strategy for 2022-26. The strategy emphasizes a vision of leading the way in national and international cooperation, and in the dialogue with citizens and society. Read more.
 Go to theme
-General public
-Here you can read about reimbursement, drugs affecting the ability to drive and other topics relevant for the general public.
-Industry
-Information on licensing, inspections, fees, company authorisations, clinical trials and more.
-Healthcare professionals
-This section gathers information for doctors, nurses, pharmacies, dentists and other healthcare professionals.
+News
+Danish Medicines Agency closed over Christmas and New Year
+03 December 2026
+2026 deadline for submitting applications concerning clinical trials
+08 December 2026
+Interdisciplinary programme to ensure effective implementation of the new pharma legislation in Denmark
+07 December 2026
+Over-the-counter hair loss medicines for human use can cause a range of serious adverse reactions in cats and dogs
+27 November 2026
+See all news items
+Subscribe
+Latest updated content
 Report a side effect from medicines
 About Brexit
 International activities
@@ -252,18 +264,12 @@ Reporting product defects
 Inspections
 Jobs
 0
-News
-Danish Medicines Agency closed over Christmas and New Year
-03 December 2026
-Interdisciplinary programme to ensure effective implementation of the new pharma legislation in Denmark
-07 December 2026
-Over-the-counter hair loss medicines for human use can cause a range of serious adverse reactions in cats and dogs
-27 November 2026
-Are you going to apply for a clinical trial with an advanced therapy (ATMP)?
-26 November 2026
-See all news items
-Subscribe
-Latest updated content
+General public
+Here you can read about reimbursement, drugs affecting the ability to drive and other topics relevant for the general public.
+Industry
+Information on licensing, inspections, fees, company authorisations, clinical trials and more.
+Healthcare professionals
+This section gathers information for doctors, nurses, pharmacies, dentists and other healthcare professionals.
 Danish Medicines Agency
 Axel Heides Gade 1
 2300 K&oslash;benhavn S

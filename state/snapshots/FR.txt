@@ -145,77 +145,79 @@ Chercheur
 Expertises et publications scientifiques
 Rapports d&#039;enquêtes de vigilance
 Publications scientifiques
+L’ANSM publie des recommandations pour réduire le risque de soumission chimique
 Furosémide 20 mg et 40 mg : nouveau point de situation
 Quétiapine LP 50 mg : des mesures de gestion pour faire face aux nouvelles tensions
 Contraception à base de désogestrel et risque de méningiome : questions-réponses
 A la une
-Furosémide 20 mg et 40 mg : nouveau point de situation
+L’ANSM publie des recommandations pour réduire le risque de soumission chimique
 Dernières actualités
-Publié le 10/07/2025
-- Mis à jour le 04/12/2026
-Zypadhera (olanzapine) de nouveau disponible : les initiations de traitement peuvent reprendre
+Publié le 14/12/2026
+Infections respiratoires en hausse, la couverture des besoins en produits de santé hivernaux reste assurée
 Disponibilité des produits de santé
 Médicaments
-Publié le 08/08/2024
-- Mis à jour le 04/12/2026
-Approvisionnement en stylos d’adrénaline Anapen : remise à disposition normale
+Publié le 30/04/2025
+- Mis à jour le 10/12/2026
+Point de situation sur les approvisionnements des produits de contraste
 Disponibilité des produits de santé
 Médicaments
-Publié le 03/12/2026
-Données d’utilisation de la pilule désogestrel 75 µg entre 2015 et 2025
+Publié le 10/12/2026
+- Mis à jour le 11/12/2026
+L’ANSM actualise les données de surveillance des dispositifs médicaux du traitement des prolapsus pelviens et de l’incontinence urinaire
 Surveillance
-Pharmaco-épidémiologie
+Matériovigilance
 Plus d&#039;actualités
 Informations de sécurité
-07/12/2026
-INFORMATION AUX UTILISATEURS
-Dispositifs médicaux
-Prolongateurs PJR, LPR, LMPR – Wenzhou KLF Medical Plastics Co.Ltd
-07/12/2026
-INFORMATION AUX UTILISATEURS
-Dispositifs médicaux
-Equipement d’hémofiltration – PrisMax V3 Control Unit-Row, PrisMax V2 Row – Vantive
-07/12/2026
-INFORMATION AUX UTILISATEURS
-Dispositifs médicaux
-Champs opératoires et kits chirurgicaux – M.E.D. Medical Products GmbH
-04/12/2026
-RAPPEL DE PRODUIT
-Dispositifs médicaux
-Fil guide Radiodyn SFC-400/7-018 – B. Braun / EPflex Feinwerktechnick GmbH
-04/12/2026
-RAPPEL DE PRODUIT
-Dispositifs médicaux
-Kits de sondes urétérales IMP et kits de néphrostomie IMP – BS Medical Tech Industry, EPflex Feinwerktechnick GmbH
-05/11/2026
-- MIS À JOUR LE 04/12/2026
-RAPPEL DE PRODUIT
-Dispositifs médicaux
-Circuit de ventilation patient – Circuits respiratoires à intérieur lisse – Intersurgical
-03/12/2026
-INFORMATION AUX UTILISATEURS
-Dispositifs médicaux
-EEG (Électroencéphalographe) – Logiciel NeuroWorks / SleepWorks 10.0.0 – Natus Medical Inc.
-03/12/2026
+14/12/2026
 INFORMATION AUX UTILISATEURS
 Dispositifs médicaux de diagnostic in vitro
-Biochimie – Réactif TruCal PCT – DiaSys Diagnostic Systems
-03/12/2026
+Bactériologie – Automate Urised 3 Pro – 77 Elektronika Kft.
+11/12/2026
 RAPPEL DE PRODUIT
+Médicaments
+Oxygène Médicinal Air Liquide Santé France 200 bar, gaz pour inhalation, en bouteille - Air Liquide Santé France
+11/12/2026
+INFORMATION AUX UTILISATEURS
+Dispositifs médicaux
+Séparateur de cellules et de plasma – Spectra Optia Apheresis System – Terumo BCT Inc
+11/12/2026
+INFORMATION AUX UTILISATEURS
+Dispositifs médicaux
+Système de contre-pulsion par ballonnet intra-aortique Arrow AC3 Optimus – Teleflex
+11/12/2026
+INFORMATION AUX UTILISATEURS
+Dispositifs médicaux
+Moniteur-défibrillateur – Corpuls3 – GS Elektromedizinische Geräte G. Stemple GmbH (Corpuls)
+23/10/2026
+- MIS À JOUR LE 11/12/2026
+INFORMATION AUX UTILISATEURS
 Dispositifs médicaux de diagnostic in vitro
-Toxicologie – Tests rapides DrugCheck+ THC, DrugCheck+ THC BSX, DrugCheck+5 – Biosynex
-02/12/2026
+Bactériologie – Logiciel LabPro – Beckman Coulter
+06/08/2025
+- MIS À JOUR LE 11/12/2026
 INFORMATION AUX UTILISATEURS
 Dispositifs médicaux
-Centrale de surveillance – Système de surveillance obstétrique Mosos CTG – Nexus Astraia B.V.
-01/12/2026
-INFORMATION AUX UTILISATEURS
-Dispositifs médicaux
-Consoles automatisées pour assistances ventriculaires temporaires Impella – Abiomed
-30/11/2026
+Equipement d’hémodialyse – Prismax V3 Control Unit-Row-MDR – Vantive Health GmbH
+10/12/2026
 RAPPEL DE PRODUIT
 Dispositifs médicaux
-Vis Idys Alif ZP 3 DTi (20 mm) – Clariance
+Anses électrochirurgicales réutilisables – Olympus
+10/12/2026
+INFORMATION AUX UTILISATEURS
+Dispositifs médicaux
+Console de contre-pulsion intra-aortique Cardiosave Hybrid – Getinge
+09/12/2026
+INFORMATION AUX UTILISATEURS
+Dispositifs médicaux
+Pompe implantable – Programmateur médecin modèle A810 pour pompe implantable SynchroMed II et SynchroMed III – Medtronic France – Rappel de bonnes pratiques
+09/12/2026
+INFORMATION AUX UTILISATEURS
+Dispositifs médicaux
+Moniteur défibrillateur – Corpuls3 – GS Elektromedizinische Geräte G. Stemple GmbH (Corpuls)
+08/12/2026
+INFORMATION AUX UTILISATEURS
+Dispositifs médicaux
+Hemodialyseur – VersiHD with GuideMe – Nxstage Medical, Inc
 Toutes les informations de sécurité
 Accès rapides
 Faire une demande d’accès dérogatoire
@@ -224,23 +226,23 @@ Déclarer un effet indésirable
 Base de données publique des médicaments
 data.ansm
 Évènements
-8 déc. 2026
-Comité français de pharmacopée - Homéopathie
-Comités français de la pharmacopée
-8 déc. 2026
-Comité Psychotropes, stupéfiants et addictions - Formation restreinte Expertise
+15 déc. 2026
+Comité scientifique permanent Pharmaco-surveillance et bon usage - Formation restreinte expertise et bon usage
 Comités scientifiques permanents (CSP)
-7 déc. 2026
-Comité Surveillance des dispositifs médicaux et dispositifs médicaux de diagnostic in vitro
+11 déc. 2026
+Comité de Contrôle de qualité des dispositifs médicaux - Groupe de travail relatif au contrôle de qualité des installations de radiodiagnostic utilisées pour des procédures interventionnelles radioguidées
 Comités scientifiques permanents (CSP)
-3 déc. 2026
-Comité Sécurité et qualité des médicaments - Formation restreinte sécurité non-clinique
+11 déc. 2026
+Comité d&#039;interface avec les représentants des industries du médicament - Pratiques industrielles
+Comités d&#039;interfaces
+9 déc. 2026
+Comité Oncologie et hématologie
 Comités scientifiques permanents (CSP)
-3 déc. 2026
-Comité Thérapie et risque cardiovasculaire
+9 déc. 2026
+Comité Produits sanguins labiles et donneurs de sang
 Comités scientifiques permanents (CSP)
-2 déc. 2026
-Comité de Contrôle de qualité des dispositifs médicaux - Groupe de travail relatif au contrôle de qualité des installations de médecine nucléaire
+9 déc. 2026
+Comité d&#039;Hémovigilance
 Comités scientifiques permanents (CSP)
 Plus d&#039;évènements
 Vidéo à la une

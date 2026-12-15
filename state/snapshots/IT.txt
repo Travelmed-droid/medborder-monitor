@@ -115,6 +115,7 @@ Prezzi e Rimborso
 Prezzi e Rimborso
 Negoziazione e rimborsabilità
 Valutazioni economiche
+Procedure Europee di HTA
 Registri farmaci sottoposti a monitoraggio
 Note AIFA
 Elenchi farmaci di classe A e H
@@ -208,6 +209,15 @@ Il CdA AIFA approva la rimborsabilità di un farmaco orfano per una malattia ren
 Via libera a trattamenti per nefropatie rare, angioedema ereditario, asma severo, sintomi correlati alle terapie oncologiche ed estensioni pediatriche e infettivologiche.
 Aggregatore Risorse
 Notizie
+11 dic 2026
+L'agenzia
+Manutenzione Straordinaria dei Servizi Online di AIFA
+10 dic 2026
+Ispezioni di Farmacovigilanza
+Pubblicato il Rapporto sull'attività ispettiva GVP 2025
+09 dic 2026
+Prezzi e Rimborso
+Aggiornamento prezzi dei farmaci classificati in fascia C con ricetta
 07 dic 2026
 Monitoraggio spesa farmaceutica
 Farmaci biosimilari in Italia: report AIFA aggiornati a giugno 2026
@@ -217,15 +227,6 @@ Cessata commercializzazione di NovoMix 50
 03 dic 2026
 Payback
 Avvio del procedimento di retrocessione - 1° semestre 2026
-01 dic 2026
-Commissione scientifica ed economica
-Ordine del giorno riunione straordinaria Commissione Scientifica e Economica del Farmaco (CSE)
-01 dic 2026
-Monitoraggio spesa farmaceutica
-Farmaci biosimilari in Italia: report AIFA aggiornati a marzo 2026
-26 nov 2026
-Comunicati Stampa
-Daraxonrasib, il percorso per l’accesso precoce ai sensi della legge 648/1996
 Tutte le notizie
 Banca dati dei farmaci 2024
 Cerca un farmaco
@@ -250,18 +251,17 @@ OsMed
 Open data
 Aggregatore Risorse
 Agenda
-14 - 18
-DIC
-Roma
-Da definire
-CSE
-Riunione della Commissione Scientifica e Economica del Farmaco (CSE)
 14
 DIC
 Roma
-Da definire
 CDA
 Riunione CDA
+14 - 18
+DIC
+Roma
+11:30 - 19:00
+CSE
+Riunione della Commissione Scientifica e Economica del Farmaco (CSE)
 18 - 22
 GEN
 Roma
@@ -280,6 +280,8 @@ Multimedia
 Vai al canale Youtube
 Instagram
 Instagram
+💊 Lo sapevi che con l’APP AIFA Medicinali puoi creare i tuoi armadietti digitali dei #farmaci e sem...
+Vai al post →
 📍 AIFA è presente agli Stati Generali della Prevenzione, appuntamento per il confronto e la condivi...
 Vai al post →
 🤝 Nella sessione di “AIFA Ascolta”, lo spazio di confronto e dialogo tra l’Agenzia e le associazion...
@@ -292,8 +294,6 @@ Il daraxonrasib è stato inse...
 Vai al post →
 1° dicembre - Giornata mondiale della lotta contro l’AIDS
 📢 Porre fine all’#AIDS comincia dall’acce...
-Vai al post →
-📅 A dicembre le nuove sessioni di “AIFA Ascolta” e “AIFA Incontra”, le iniziative dell’Agenzia per ...
 Vai al post →
 VAI AL PROFILO INSTAGRAM
 Aggregatore Risorse

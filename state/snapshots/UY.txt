@@ -96,6 +96,9 @@ Acceso a campus virtual, trámites, sistemas y certificaciones electrónicas.
 Empresas y servicios de salud
 Accesos directos a trámites y áreas del Ministerio.
 Destacados
+Consentimientos informados accesibles
+Información clara sobre procedimientos y tratamientos de salud.
+Agencia de Vigilancia Sanitaria del Uruguay
 Vacunas
 Indicadas por edad y ante situaciones especiales.
 Historia Clínica Digital
@@ -105,12 +108,12 @@ Registro de actos vacunales, disponible para personas registradas.
 Sistema de urgencias y emergencias
 Consulta de centros asistenciales e ingreso al sistema para personas registradas.
 Noticias
+08/12/2026
+Nueva versión de ATuServicio.uy para facilitar el acceso a…
 07/12/2026
 San Antonio inicia una experiencia piloto de liberación de…
 02/12/2026
 Hierro para crecer
-02/12/2026
-MSP mantiene la vigilancia del SARS-CoV-2 sin cambios en el…
 Acceder a más noticias
 Comunicados
 Mensajes de interés general.

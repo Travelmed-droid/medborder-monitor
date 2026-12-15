@@ -95,12 +95,12 @@ buscar
 buscar
 Actual
 pausa
-Arcsa
+Arcsa-sistema BMP
 CIRAS 2026
 700.000 nuevas experiencias laborales
 Lotes de productos contaminados
 Encuentra información al instante de los acontecimientos importantes generados por la Arcsa
-Arcsa
+Arcsa-sistema BMP
 CIRAS 2026
 700.000 nuevas experiencias laborales
 Lotes de productos contaminados
@@ -126,6 +126,7 @@ Trámites Arcsa (Requisitos y Tutoriales)
 Nuestros Instructivos y Normativas
 Informes de Empresas Certificadas
 Política de Confidencialidad
+Plan institucional Arcsa
 Verifica tu Técnico Arcsa.
 Entérate
 Tu Gobierno informa

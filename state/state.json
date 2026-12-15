@@ -1,304 +1,304 @@
 {
   "countries": {
     "US": {
-      "last_checked": "2026-12-08 02:50 UTC",
+      "last_checked": "2026-12-15 10:38 UTC",
       "fetch_error": "HTTP 404"
     },
     "CA": {
-      "last_checked": "2026-12-08 02:50 UTC",
+      "last_checked": "2026-12-15 10:38 UTC",
       "last_hash": "9bb99060e3d985b924395c56f9ff9964bf0b93de7842e5b3fbfc1794c06e5db3",
       "fetch_error": null
     },
     "GB": {
-      "last_checked": "2026-12-08 02:50 UTC",
+      "last_checked": "2026-12-15 10:39 UTC",
       "last_hash": "2b00ece3c76ee542aaf16c832e3235dac3ae13c8a6a1d350cdd18bcc0b583c85",
       "fetch_error": null
     },
     "JP": {
-      "last_checked": "2026-12-08 02:50 UTC",
+      "last_checked": "2026-12-15 10:39 UTC",
       "fetch_error": "HTTP 404"
     },
     "AU": {
-      "last_checked": "2026-12-08 02:50 UTC",
+      "last_checked": "2026-12-15 10:39 UTC",
       "fetch_error": "ReadTimeout: HTTPSConnectionPool(host='www.tga.gov.au', port=443): Read timed out. (read timeout=30)"
     },
     "SG": {
-      "last_checked": "2026-12-08 02:50 UTC",
+      "last_checked": "2026-12-15 10:39 UTC",
       "fetch_error": "HTTP 404"
     },
     "AE": {
-      "last_checked": "2026-12-08 02:51 UTC",
-      "fetch_error": "HTTP 404"
-    },
-    "DE": {
-      "last_checked": "2026-12-08 02:51 UTC",
-      "last_hash": "0a78c3a3e83b9a2a15fb86ad7b0e547dad59a9cfca60a9559c5fbb4e8a64030a",
+      "last_checked": "2026-12-15 10:39 UTC",
       "fetch_error": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
     },
+    "DE": {
+      "last_checked": "2026-12-15 10:40 UTC",
+      "last_hash": "f2a5f273772e7c50f07e39ce53f876f6cf43d7dbb9caa0733b3a1850aaf9b9c2",
+      "fetch_error": null
+    },
     "FR": {
-      "last_checked": "2026-12-08 02:51 UTC",
-      "last_hash": "c840eddd7754018bbb72e9c24a10bfff5834f5f2de18f4d22a7a2c753b622c18",
+      "last_checked": "2026-12-15 10:40 UTC",
+      "last_hash": "4a58b706074b6a7394c13c75b54008da650fb30d852c5ba51e45638a13f8af2c",
       "fetch_error": null
     },
     "TH": {
-      "last_checked": "2026-12-08 02:51 UTC",
+      "last_checked": "2026-12-15 10:40 UTC",
       "fetch_error": "page returned too little text (possibly JS-rendered or blocked)",
       "last_hash": "794ee0dd95d2b986d0e664d0cc6f93930b32bc01c6d1362ae490a1671dd716d4"
     },
     "IN": {
-      "last_checked": "2026-12-08 02:51 UTC",
+      "last_checked": "2026-12-15 10:40 UTC",
       "fetch_error": "SSLError: HTTPSConnectionPool(host='www.cbic.gov.in', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))"
     },
     "MX": {
-      "last_checked": "2026-12-08 02:51 UTC",
+      "last_checked": "2026-12-15 10:40 UTC",
       "fetch_error": null,
-      "last_hash": "194fb921a5b28812265faa5331452d6cf7972a1de38c98f8b75ccfd6bf79c839"
+      "last_hash": "5c9ae3004e2e968c9f0a9785d49d9dc5176fd75202cb4b19d82997710e081ae7"
     },
     "BR": {
-      "last_checked": "2026-12-08 02:51 UTC",
-      "last_hash": "934592fd3829d4e706c2c2a510d94ad4255af409d3d42de8da3f3a866770423f",
+      "last_checked": "2026-12-15 10:40 UTC",
+      "last_hash": "efed394fc99996c1e259784efb6f34b5b1a26f3747102c0e8b17c8822a0ba82b",
       "fetch_error": null
     },
     "ZA": {
-      "last_checked": "2026-12-08 02:51 UTC",
+      "last_checked": "2026-12-15 10:40 UTC",
       "last_hash": "c8817eeed50a1552db3009f22ac00b6e90bfe542922c11859cfc1703ad57e66c",
       "fetch_error": null
     },
     "ID": {
-      "last_checked": "2026-12-08 02:51 UTC",
+      "last_checked": "2026-12-15 10:40 UTC",
       "fetch_error": null,
-      "last_hash": "f5da3f25cbda424944fd4a88646d1c12a5bef4a787d864306bb0edf0925a4c03"
+      "last_hash": "c6f2d53356eb32eb8d40e6716bbc55bd1fa9d0d21506680d50fbf5c4fc3cfaaf"
     },
     "PH": {
-      "last_checked": "2026-12-08 02:51 UTC",
+      "last_checked": "2026-12-15 10:40 UTC",
       "fetch_error": "HTTP 403"
     },
     "CN": {
-      "last_checked": "2026-12-08 02:51 UTC",
+      "last_checked": "2026-12-15 10:40 UTC",
       "fetch_error": "HTTP 412"
     },
     "ES": {
-      "last_checked": "2026-12-08 02:51 UTC",
-      "last_hash": "70b162ad245d615a34ec2cbcf22d1ba26def2e2d434992ffab9c096c5e679fc0",
+      "last_checked": "2026-12-15 10:40 UTC",
+      "last_hash": "fcaecd8f132a53f51a6bcffc049cf48d0565c171cdc0c4c9bf1298903ca4801c",
       "fetch_error": null
     },
     "IT": {
-      "last_checked": "2026-12-08 02:51 UTC",
+      "last_checked": "2026-12-15 10:40 UTC",
       "fetch_error": null,
-      "last_hash": "ef461436396831fe641ecf6ee990b14a89e34bf3087bc3041772806b8a46de44"
+      "last_hash": "7699c084517bb7805db031022a1d3f1a1296a0f36a1ca053a10bd2d2cb289907"
     },
     "PT": {
-      "last_checked": "2026-12-08 02:51 UTC",
-      "last_hash": "a1c20e237d9e1bd182bbfa66f15ae20dff68424c7a985bbf73060b50389f4ae3",
+      "last_checked": "2026-12-15 10:41 UTC",
+      "last_hash": "c845be0dec498a723ce3baf4b6385a4c1e741a47aeebccbb9feaa7c3447cc6fc",
       "fetch_error": null
     },
     "GR": {
-      "last_checked": "2026-12-08 02:52 UTC",
-      "last_hash": "cb59f4fd496e8e084aab1376af833b47f383b5fccb8bf44ed6605453c8337d50",
+      "last_checked": "2026-12-15 10:41 UTC",
+      "last_hash": "d962aede88423e0694a9a5154239a2ca31a4eb01c8085dfa05e57f029c6581a9",
       "fetch_error": null
     },
     "NL": {
-      "last_checked": "2026-12-08 02:52 UTC",
+      "last_checked": "2026-12-15 10:41 UTC",
       "fetch_error": null,
       "last_hash": "1de696fc0e04b5a4b1efc71d83ac86f077c4eae737f69997219d080bf3f11a0d"
     },
     "AT": {
-      "last_checked": "2026-12-08 02:52 UTC",
-      "last_hash": "f00cd147c8d61e7e886066af044eceea91e29f4a48f446eb7184f673e7afd053",
+      "last_checked": "2026-12-15 10:41 UTC",
+      "last_hash": "fbd0b8405f18ca1e23b55b169c7a8dc1cf45c902fef18f040eccea9ab9a99960",
       "fetch_error": null
     },
     "CH": {
-      "last_checked": "2026-12-08 02:52 UTC",
-      "last_hash": "0f0c8a11d5c549b505e094d6fb20afe564c5a3b8e6a548cc7b20295d4d5c12eb",
+      "last_checked": "2026-12-15 10:41 UTC",
+      "last_hash": "bb3cd3071acfc14c201b94bb58fb41bf3c7e8a4cfcd9def83c2dd3c63a51991c",
       "fetch_error": null
     },
     "BE": {
-      "last_checked": "2026-12-08 02:52 UTC",
-      "last_hash": "d957af272a9341d9c0f525df19ce8ec7bc05f8d15e435bd6d192845134e4de6e",
+      "last_checked": "2026-12-15 10:41 UTC",
+      "last_hash": "9c000dde9a16b6a1f2098f87bc91d5811aef65a071eb49d7e7a2996fbfcfd9f9",
       "fetch_error": null
     },
     "IE": {
-      "last_checked": "2026-12-08 02:52 UTC",
-      "last_hash": "e3503a462a3a6ff76eda66c1666a64433d5a7da1424b2583d1728cb8dc20ef7a",
+      "last_checked": "2026-12-15 10:41 UTC",
+      "last_hash": "31b8507fbdec6e0ac1716f2a98f3b6c1286e45c91a17f87d99849a9100a1c85b",
       "fetch_error": null
     },
     "SE": {
-      "last_checked": "2026-12-08 02:52 UTC",
+      "last_checked": "2026-12-15 10:41 UTC",
       "fetch_error": "page returned too little text (possibly JS-rendered or blocked)"
     },
     "NO": {
-      "last_checked": "2026-12-08 02:52 UTC",
-      "last_hash": "2976f199fe53daf0b866190f263d0aa80141dfa3187dc4c312d215cb1583073c",
+      "last_checked": "2026-12-15 10:41 UTC",
+      "last_hash": "bc1c38b98addd9492e00b37167e137f993c2828b9ae1123135c8e0f080722028",
       "fetch_error": null
     },
     "DK": {
-      "last_checked": "2026-12-08 02:52 UTC",
-      "last_hash": "864d9243f11242f23e18fe9f308cfa7c23a3b2315ebd9b61c3f0d490506a435c",
+      "last_checked": "2026-12-15 10:41 UTC",
+      "last_hash": "1a49119a5d315e48194e610a352c9462264c429ca0639c9ccd4388429285c3d3",
       "fetch_error": null
     },
     "PL": {
-      "last_checked": "2026-12-08 02:52 UTC",
+      "last_checked": "2026-12-15 10:41 UTC",
       "fetch_error": "page returned too little text (possibly JS-rendered or blocked)"
     },
     "CZ": {
-      "last_checked": "2026-12-08 02:52 UTC",
-      "last_hash": "00e2cccac13d5d5eb52e40a9b2c807f38211f8386f3cd2eda452389d7bdaf6c0",
+      "last_checked": "2026-12-15 10:41 UTC",
+      "last_hash": "d4660e3093b15fc38ba1439d9fd0fcf2c2adb2b481e85893c1c172b5ab4b99c6",
       "fetch_error": null
     },
     "HR": {
-      "last_checked": "2026-12-08 02:52 UTC",
-      "last_hash": "4c93160f8b0529a3a8ce35f2dcc8be2985788aefa5895351b927199f9c240dbb",
+      "last_checked": "2026-12-15 10:41 UTC",
+      "last_hash": "21838e2c5f595e7ec855af011f7968b4384ec6d5a3b6518f39bee2c438e6549d",
       "fetch_error": null
     },
     "HU": {
-      "last_checked": "2026-12-08 02:52 UTC",
-      "last_hash": "9548fc44977844abfbd8c193500d0ccb0c8fad1b080cfd6f4b031f9fce5c31c1",
+      "last_checked": "2026-12-15 10:42 UTC",
+      "last_hash": "baceec0f44eb8b9978fe8c3ee78c6e0f0ed269caeb5cb1f2deb007efed977903",
       "fetch_error": null
     },
     "TR": {
-      "last_checked": "2026-12-08 02:52 UTC",
-      "last_hash": "4388be05bc9adb7db81f99ca4442e0c0551ae8cf2148b110e0a849b7d9868a85",
+      "last_checked": "2026-12-15 10:42 UTC",
+      "last_hash": "cedb50502d5bb2af3ffe4876eb10a7055d20563abc5511c9f91467d453d29451",
       "fetch_error": null
     },
     "CR": {
-      "last_checked": "2026-12-08 02:53 UTC",
-      "last_hash": "4838373aa861eea9c7ea7980c6923ebbbafe5bae5010ede43f4ae534071d7ec1",
+      "last_checked": "2026-12-15 10:42 UTC",
+      "last_hash": "5cb158bc458bbe8c66a3de535656a389ef426d6cdfabe078d2a9678dedf0aa70",
       "fetch_error": null
     },
     "PA": {
-      "last_checked": "2026-12-08 02:53 UTC",
-      "last_hash": "ef6c9955b6fe21d462ef3a27a765ee52c570fea4f38ae4013cf998cec507aa55",
+      "last_checked": "2026-12-15 10:42 UTC",
+      "last_hash": "ab770336c2003321db3dedbd0d369eddc79e43fe98e02f18f59677da683b61fd",
       "fetch_error": null
     },
     "GT": {
-      "last_checked": "2026-12-08 02:53 UTC",
+      "last_checked": "2026-12-15 10:42 UTC",
       "fetch_error": "HTTP 403"
     },
     "DO": {
-      "last_checked": "2026-12-08 02:53 UTC",
+      "last_checked": "2026-12-15 10:42 UTC",
       "fetch_error": "page returned too little text (possibly JS-rendered or blocked)"
     },
     "CO": {
-      "last_checked": "2026-12-08 02:53 UTC",
-      "last_hash": "041fc1c907cbf10b291b4f460477ad163d07deef1c3f1a15acd303e015fae1d3",
+      "last_checked": "2026-12-15 10:42 UTC",
+      "last_hash": "bd9008fee41c2ced8979c250aeed33ffa061b7b23fe2988ad100699f6eac1f6c",
       "fetch_error": null
     },
     "PE": {
-      "last_checked": "2026-12-08 02:53 UTC",
-      "last_hash": "26f5a99b209b7b5b4a2fafd8a568195a46fce0c12e24aef3319f58ee0a55c86d",
+      "last_checked": "2026-12-15 10:42 UTC",
+      "last_hash": "a966a1eb184190212d5fc17f7dd2787d9d87b4d8ea3b9c33b608a3ee625bd926",
       "fetch_error": null
     },
     "CL": {
-      "last_checked": "2026-12-08 02:53 UTC",
+      "last_checked": "2026-12-15 10:42 UTC",
       "fetch_error": "SSLError: HTTPSConnectionPool(host='www.ispch.gob.cl', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))"
     },
     "AR": {
-      "last_checked": "2026-12-08 02:53 UTC",
-      "last_hash": "8b16c8feb7d3f6cffedb6921536a337682de697491536d7472b4f43734e79d42",
+      "last_checked": "2026-12-15 10:42 UTC",
+      "last_hash": "2fa3d1118a39520ac4f6b454bb6f5111e8bc36677e271f3cb086a172618b28b1",
       "fetch_error": null
     },
     "EC": {
-      "last_checked": "2026-12-08 02:53 UTC",
-      "last_hash": "997358141306d61918f0b452ab1a0052418879fdf4b44e4092432b00e6fc5e09",
+      "last_checked": "2026-12-15 10:42 UTC",
+      "last_hash": "7dd111d14a78b7fdcb9038198a8d235031d72bf1ef2c5ad7b78c9ae96ab2946c",
       "fetch_error": null
     },
     "UY": {
-      "last_checked": "2026-12-08 02:53 UTC",
-      "last_hash": "4095405a9f17de4c1916fb6476ac892c26da453c49be571d327749ce89e7c7f9",
+      "last_checked": "2026-12-15 10:43 UTC",
+      "last_hash": "bb00f76e2209fa50a5e3eff81a8c11b0fb5b6c955fff5b54a4edd2472256e2b0",
       "fetch_error": null
     },
     "KR": {
-      "last_checked": "2026-12-08 02:53 UTC",
-      "last_hash": "bff431f2c67d4b611d3e9663738b0f19e8f36a38c67efd7877e8161a8b70a379",
+      "last_checked": "2026-12-15 10:43 UTC",
+      "last_hash": "049bcdb81e1534bbbcd664ae01c7421c6fe33725ad08d744e3faf0baa12994d3",
       "fetch_error": null
     },
     "TW": {
-      "last_checked": "2026-12-08 02:53 UTC",
+      "last_checked": "2026-12-15 10:43 UTC",
       "last_hash": "3a475c5897618f3f409848d792a1edd76074c49ff2836a4ab05346f37d3a454a",
       "fetch_error": null
     },
     "HK": {
-      "last_checked": "2026-12-08 02:53 UTC",
+      "last_checked": "2026-12-15 10:43 UTC",
       "fetch_error": "page returned too little text (possibly JS-rendered or blocked)"
     },
     "MY": {
-      "last_checked": "2026-12-08 02:53 UTC",
-      "last_hash": "f37029afd1c653e5a29f167993edcd8ea0b89fdfd1c04f7c8e3a95e193e41463",
+      "last_checked": "2026-12-15 10:43 UTC",
+      "last_hash": "08eab1e50af86333f44aee3071cb5f0912352e72093676dab83df56bf446a4cc",
       "fetch_error": null
     },
     "VN": {
-      "last_checked": "2026-12-08 02:54 UTC",
-      "fetch_error": "ConnectTimeout: HTTPSConnectionPool(host='dav.gov.vn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='dav.gov.vn', port=443) at 0x720e29faec60>, 'Connection to dav.gov.vn timed out. (connect timeout=30)'))"
+      "last_checked": "2026-12-15 10:43 UTC",
+      "fetch_error": "ConnectTimeout: HTTPSConnectionPool(host='dav.gov.vn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='dav.gov.vn', port=443) at 0x7d513e591a30>, 'Connection to dav.gov.vn timed out. (connect timeout=30)'))"
     },
     "NZ": {
-      "last_checked": "2026-12-08 02:54 UTC",
+      "last_checked": "2026-12-15 10:43 UTC",
       "last_hash": "5e2e3e92a7c4a9fcc7e3dbe8fef1bd85954518bb777dc047c505579a519ec01d",
       "fetch_error": null
     },
     "SA": {
-      "last_checked": "2026-12-08 02:54 UTC",
-      "last_hash": "445609b3edcbca1705bdd6bd675f744e54392577d3b72de34767e61d9f44d274",
+      "last_checked": "2026-12-15 10:44 UTC",
+      "last_hash": "be89feec4fb477cc687954b080d093787ad6415753953963c5b4236c455b2342",
       "fetch_error": null
     },
     "QA": {
-      "last_checked": "2026-12-08 02:54 UTC",
+      "last_checked": "2026-12-15 10:44 UTC",
       "last_hash": "a739ebca1d5dff84c58ab35428b79a84f4a66da137cdb4dcd7c35276b41699ed",
       "fetch_error": null
     },
     "KW": {
-      "last_checked": "2026-12-08 02:55 UTC",
-      "fetch_error": "ConnectTimeout: HTTPSConnectionPool(host='www.moh.gov.kw', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.moh.gov.kw', port=443) at 0x720e29fa9dc0>, 'Connection to www.moh.gov.kw timed out. (connect timeout=30)'))"
+      "last_checked": "2026-12-15 10:44 UTC",
+      "fetch_error": "ConnectTimeout: HTTPSConnectionPool(host='www.moh.gov.kw', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.moh.gov.kw', port=443) at 0x7d513e5914c0>, 'Connection to www.moh.gov.kw timed out. (connect timeout=30)'))"
     },
     "BH": {
-      "last_checked": "2026-12-08 02:55 UTC",
+      "last_checked": "2026-12-15 10:44 UTC",
       "fetch_error": "HTTP 403"
     },
     "OM": {
-      "last_checked": "2026-12-08 02:55 UTC",
-      "last_hash": "903306c40e9c9afffe0d8316cea181b0d9a8e99ac8f78fddb2d9bf6afad41804",
+      "last_checked": "2026-12-15 10:44 UTC",
+      "last_hash": "fc2bc17d1098dcc8e9970d7a579efa457df9f16e0f8ec76dd95be6369a1feafa",
       "fetch_error": null
     },
     "JO": {
-      "last_checked": "2026-12-08 02:55 UTC",
+      "last_checked": "2026-12-15 10:45 UTC",
       "last_hash": "1732a49cc5821eb5b2d103efdb35cd86615bc6e395b8b82f9003369aefbe9fb9",
-      "fetch_error": null
+      "fetch_error": "ConnectTimeout: HTTPSConnectionPool(host='www.jfda.jo', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.jfda.jo', port=443) at 0x7d513e5a8470>, 'Connection to www.jfda.jo timed out. (connect timeout=30)'))"
     },
     "IL": {
-      "last_checked": "2026-12-08 02:55 UTC",
+      "last_checked": "2026-12-15 10:45 UTC",
       "fetch_error": "HTTP 403"
     },
     "EG": {
-      "last_checked": "2026-12-08 02:55 UTC",
+      "last_checked": "2026-12-15 10:45 UTC",
       "last_hash": "bd4ab8eae5bebff34a43719302e82297b1e892173bf1b6708450a510e694fe81",
       "fetch_error": null
     },
     "MA": {
-      "last_checked": "2026-12-08 02:55 UTC",
+      "last_checked": "2026-12-15 10:45 UTC",
       "fetch_error": null,
-      "last_hash": "2c556d652df0c54a8f3f7c54282461313ea4bb9d84f41b2a69c4f86db18d91fb"
+      "last_hash": "3141e111eafe766d0487c1466bd121b43fc113890ccc0717c146f774f3c64311"
     },
     "KE": {
-      "last_checked": "2026-12-08 02:55 UTC",
-      "last_hash": "edbddfacb8fcd5e6eae2b56c40278e04a50a6dfcc8290022e4f83280d2dba4c1",
+      "last_checked": "2026-12-15 10:45 UTC",
+      "last_hash": "1ece390e863e4f7d5025895af80fbbfcc6837d89f3c6ee0079a1f247badc0e81",
       "fetch_error": null
     },
     "TZ": {
-      "last_checked": "2026-12-08 02:56 UTC",
-      "last_hash": "b4d11044979a54f4d0aec7ad0bd782710aff94259571bec5f82ca88155c1c752",
+      "last_checked": "2026-12-15 10:45 UTC",
+      "last_hash": "a6b9e4cceac9f333ad83b58415b98733398e33f29e3f53ee24adb73522e62353",
       "fetch_error": null
     },
     "GH": {
-      "last_checked": "2026-12-08 02:56 UTC",
+      "last_checked": "2026-12-15 10:46 UTC",
       "last_hash": "cdb2499a4c6713c6bf87f178168f830fc7a2024d3485ba323078dbf2a2b09382",
       "fetch_error": null
     },
     "NG": {
-      "last_checked": "2026-12-08 02:56 UTC",
-      "last_hash": "af50a215a6bc721d56d0b2559925d30be1aafd53821c8d27befee45082c71c58",
+      "last_checked": "2026-12-15 10:46 UTC",
+      "last_hash": "24a5dd5fed4ea1d038f2d40bfb203678f1ad4a89d22e4322da09d76b112fc6fd",
       "fetch_error": null
     },
     "ET": {
-      "last_checked": "2026-12-08 02:56 UTC",
+      "last_checked": "2026-12-15 10:46 UTC",
       "last_hash": "0c11ae9e43f2022c2e89b25327ce69d27428c8e7b64f017e15856d53d6e5f6e1",
       "fetch_error": null
     }

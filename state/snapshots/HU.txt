@@ -1,6 +1,5 @@
 -->
 Országos Gyógyszerészeti és Élelmezés-egészségügyi Intézet
-Gyógyszerészet
 Főoldal
 Rólunk
 Népegészségügy
@@ -46,7 +45,7 @@ Táplálkozással kapcsolatos prevenciós programok
 KKV-k díjkedvezménye
 Ipari összeférhetetlenség
 Egészségügyi szakembereknek szóló, kiegészítő kockázatcsökkentő dokumentumok
-Az NNGYK gyógyszerészeti és táplálkozástudományi tevékenységéhez kapcsolódó legfontosabb jogszabályok
+Az OGYI gyógyszerészeti és táplálkozástudományi tevékenységéhez kapcsolódó legfontosabb jogszabályok
 Üzemszünet
 Állásfoglalások
 Formanyomtatványok
