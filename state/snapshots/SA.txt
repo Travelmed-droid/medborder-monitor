@@ -1,17 +1,17 @@
 General Authority for Food and Drug
 Skip to main content
-An official government website affiliated with the Government of the Kingdom of Saudi Arabia.
-How to verify
-Tue 15 Dec 2026
+A government website registered with the Digital Government Authority.
+How you know?
+Mon 21 Dec 2026
 Beta version
-Official Saudi government website domains end with
-gov.sa
-All official websites of government entities in the Kingdom of Saudi Arabia end with.gov.sa.
+Official Saudi Government websites URL ends with
+.gov.sa
+Website belongs to an official government organization in the Kingdom of Saudi Arabia always ends with .gov.sa .
 Official Reliable websites use
 HTTPS
 Ensure the website is using the HTTPS protocol.
-Registered with the Digital Government Authority under number:
-20250831619
+Registered on Digital Government Authority:
+20260922920
 Home
 About Us
 Who We Are
@@ -47,6 +47,9 @@ Drugs circulars and withdrawal
 Help and support
 English
 العربية
+Back to old website
+العربية
+Search
 Back to old website
 Suggestions
 قائمة مستحضرات التجميل
@@ -91,11 +94,13 @@ Cosmetics
 Gulf Rapid Alert System for Food
 The aim of Gulf Rapid Alert System for Food (GRASF) is to facilitate rapid exchange of information among concerned governmental bodies in GCC...
 Food
-More
+Details
+Start service
 Standards Web Store
 It provides many services for the stakeholders, obtaining standards, giving feedback on draft standards, proposing standards, and reviewing draft of...
 Food
-More
+Details
+Start service
 Customer Journey
 Through this journey, you will learn about the procedures and requirements of the facilities and products and the clearing of consignments.
 More
@@ -173,32 +178,7 @@ The Tamani app provides consumers with accurate information about products regul
 Comments and Suggestions
 For any inquiries or comments about the government services, please fill in the required information.
 Contact Us
-Last update date: 15/12/2026 at 01:04 PM Saudi Arabia time
-Was this page useful?
-Yes
-No
-Close
-Add a reason (you can select more than one option)
-Content is relevant
-Content is accurate and well-written
-Layout made it easy to read
-Other reason
-Add a reason (you can select more than one option)
-Content is not relevant
-Content is not accurate
-Content is too long
-Other reason
-Gender
-Male
-Female
-Do you have any additional comments?
-For more information you may review
-help and support
-.
-60%
-of users said yes from
-20
-Response.
+Last update date: 20/12/2026 at 11:16 AM Saudi Arabia time
 About the Authority
 About Us
 Board of Directors

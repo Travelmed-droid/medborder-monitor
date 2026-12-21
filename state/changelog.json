@@ -2,6 +2,356 @@
   {
     "code": "NG",
     "country": "Nigeria",
+    "detected": "2026-12-21 21:38 UTC",
+    "classification": "substantive",
+    "ai_triaged": false,
+    "ai_note_draft": "AI triage unavailable — routed to reviewer by default. Review the diff and the official source directly.",
+    "diff_excerpt": "--- previous\n+++ current\n@@ -66,12 +66,12 @@\n Read More Press Release\n Edit Content\n+December 18, 2026\n+The Impact of Government Support in the Development of Local&hellip;\n+December 18, 2026\n+Opening Remarks By Prof. Mojisola Christiana Adeyeye At The Fourth&hellip;\n December 14, 2026\n Speech by Prof. Mojisola Christiana Adeyeye on the launch of&hellip;\n December 14, 2026\n Keynote Address by Prof. Christianah Mojisola Adeyeye Fas, at the&hellip;\n-December 11, 2026\n-NAFDAC End of Year Media Parley With Prof. Mojisola Christiana&hellip;\n-November 10, 2026\n-Address by Prof. Mojisola Christianah Adeyeye Fas, at the SMEDAN-NAFDAC&hellip;\n Read More Speeches\n Edit Content\n@@ -124,12 +124,12 @@\n Field Safety Notices(FSNs)\n Edit Content\n-August 19, 2026\n-Public Alert No. 043/2026-NAFDAC Places Products Marketed by Mofus Nigeria Ltd on Watchlist Pending Regulatory Investigation\n-August 19, 2026\n-Public Alert No. 042/2026-Alert on the Seizure of Suspected Substandard and Falsified BPPL Artemether/Lumefantrine 80mg/480mg\n-August 19, 2026\n-Public Alert No. 041/2026 &#8211; Alert on Suspected Counterfeit ORACIRE+ Toothpaste\n-August 18, 2026\n-Public Alert No: 039/2026 – Alert on the Risk of Drug Poisoning Associated with Concurrent Use of Gabapentinoids and Other&hellip;\n+December 19, 2026\n+Public Alert No. 050/2026 &#8211; Voluntary Recall of Selected Batches of Doxycycline 100 Mg Tablets\n+December 19, 2026\n+Public Alert No. 049/2026 – Alert on the Recall of Certain Batches of Cetirizine Hydrochloride Tablets USP 5 mg Due&hellip;\n+December 19, 2026\n+Public Alert No. 048/2026 – GLP-1 Receptor Agonists Associated with a Rare Risk of Serious Vision Loss\n+December 19, 2026\n+Public Alert No.047/2026 &#8211; Alerts on Suspected Diverted Packs of Exforge® 10/160 mg Tablets and Tegretol® CR Tablets\n See More\n Edit Content\n... (22 more diff lines truncated)",
+    "reviewed": false
+  },
+  {
+    "code": "TZ",
+    "country": "Tanzania",
+    "detected": "2026-12-21 21:38 UTC",
+    "classification": "substantive",
+    "ai_triaged": false,
+    "ai_note_draft": "AI triage unavailable — routed to reviewer by default. Review the diff and the official source directly.",
+    "diff_excerpt": "--- previous\n+++ current\n@@ -1,143 +1,59 @@\n-TMDA | Tanzania Medicines & Medical Devices Authority\n-Home\n+TMDA | Home\n+Accessibility\n+FAQs\n Staff Mail\n-Contact and Feedback\n-Tenders\n-Tenders\n-Training Opportunities\n-Corporate Customers\n-Vacancies\n-F.A.Q&#039;s\n-English\n-Kiswahili\n--->\n-English\n-Kiswahili\n-ISO 9001 : 2015 CERTIFIED\n+e-Mrejesho\n+Contact Us\n+EN\n+ENG\n+SWA\n+The United Republic of Tanzania\n+Tanzania Medicines and Medical Devices Authority\n Home\n About TMDA\n-TMDA Profile\n-TMDA Management Team\n-TMDA Organogram\n-Client's Service Charter\n-Business Support\n-Planning, Monitoring and Evaluation Section\n-Human Resources and Administration Section\n-Acts and Regulations\n+About TMDA\n... (526 more diff lines truncated)",
+    "reviewed": false
+  },
+  {
+    "code": "KE",
+    "country": "Kenya",
+    "detected": "2026-12-21 21:38 UTC",
+    "classification": "substantive",
+    "ai_triaged": false,
+    "ai_note_draft": "AI triage unavailable — routed to reviewer by default. Review the diff and the official source directly.",
+    "diff_excerpt": "--- previous\n+++ current\n@@ -255,5 +255,5 @@\n Accessibility Statement\n web.pharmacyboardkenya.org\n-December 15, 2026\n+December 21, 2026\n Compliance status\n We firmly believe that the internet should be available and accessible to anyone, and are committed to providing a website that is accessible to the widest possible audience,",
+    "reviewed": false
+  },
+  {
+    "code": "MA",
+    "country": "Morocco",
+    "detected": "2026-12-21 21:38 UTC",
+    "classification": "substantive",
+    "ai_triaged": false,
+    "ai_note_draft": "AI triage unavailable — routed to reviewer by default. Review the diff and the official source directly.",
+    "diff_excerpt": "--- previous\n+++ current\n@@ -36,19 +36,4 @@\n Lire la Suite\n Lire la Suite\n-Lire la Suite\n-Lire la Suite\n-Lire la Suite\n-Lire la Suite\n-Lire la Suite\n-Lire la Suite\n-Lire la Suite\n-Lire la Suite\n-Lire la Suite\n-Lire la Suite\n-Lire la Suite\n-Lire la Suite\n-Lire la Suite\n-Lire la Suite\n-Lire la Suite\n ​\n ​​​​​​\n@@ -2433,22 +2418,22 @@\n &#160;\n Actualités\n-11 déc. 26\n-Le ministre de la Santé et de la Protection sociale reçoit les représentants de l’Ordre des pharmaciens\n+19 déc. 26\n+Le Ministre de la Santé et de la Protection Sociale inspecte le chantier de construction du Centre Hospitalier Provincial de Guercif\n+&#160; &#160; &#160;\n+19 déc. 26\n+Le Ministre de la Santé et de la Protection Sociale suit l'avancement des travaux de construction du Centre Hospitalier Provincial de Taourirt\n+&#160; &#160; &#160; &#160; &#160; &#160; &#160;&#160;\n+19 déc. 26\n+Le Ministre de la Santé et de la Protection Sociale inspecte le chantier de construction du Centre Hospitalier Provincial de Berkane\n+&#160; &#160; &#160; &#160; &#160; &#160;&#160;\n+18 déc. 26\n+Le Ministre de la Santé et de la Protection Sociale lance les services du nouvel Hôpital Provincial de Nador\n &#160; &#160; &#160; &#160; &#160; &#160;\n-10 déc. 26\n... (28 more diff lines truncated)",
+    "reviewed": false
+  },
+  {
+    "code": "OM",
+    "country": "Oman",
+    "detected": "2026-12-21 21:37 UTC",
+    "classification": "substantive",
+    "ai_triaged": false,
+    "ai_note_draft": "AI triage unavailable — routed to reviewer by default. Review the diff and the official source directly.",
+    "diff_excerpt": "--- previous\n+++ current\n@@ -115,6 +115,5 @@\n &#x646;&#x62A;&#x627;&#x626;&#x62C; &#x627;&#x644;&#x645;&#x634;&#x627;&#x631;&#x643;&#x629; &#x627;&#x644;&#x645;&#x62C;&#x62A;&#x645;&#x639;&#x64A;&#x629; &#x644;&#x62E;&#x62F;&#x645;&#x629; &#x627;&#x644;&#x62A;&#x633;&#x62C;&#x64A;&#x644; &#x627;&#x644;&#x630;&#x627;&#x62A;&#x64A; &#x644;&#x632;&#x64A;&#x627;&#x631;&#x629; &#x627;&#x644;&#x645;&#x624;&#x633;&#x633;&#x629; &#x627;&#x644;&#x635;&#x62D;&#x64A;&#x629;&#x639;&#x628;&#x631; &#x62A;&#x637;&#x628;&#x64A;&#x642; &#x634;&#x641;&#x627;&#x621;\n &#x645;&#x631;&#x643;&#x632; &#x627;&#x644;&#x627;&#x62A;&#x635;&#x627;&#x644;\n-&#x625;&#x642;&#x631;&#x623; &#x627;&#x644;&#x645;&#x632;&#x64A;&#x62F;\n-.\n+&#x627;&#x639;&#x62A;&#x645;&#x627;&#x62F; &#x627;&#x644;&#x646;&#x638;&#x645; &#x627;&#x644;&#x635;&#x62D;&#x64A;&#x629; &#x627;&#x644;&#x625;&#x644;&#x643;&#x62A;&#x631;&#x648;&#x646;&#x64A;&#x629; &#x2013; &#x645;&#x646;&#x635;&#x629; &#x633;&#x62C;&#x644;\n &#x625;&#x642;&#x631;&#x623; &#x627;&#x644;&#x645;&#x632;&#x64A;&#x62F;\n &#x625;&#x642;&#x631;&#x623; &#x627;&#x644;&#x645;&#x632;&#x64A;&#x62F;\n@@ -129,12 +128,12 @@\n &#x627;&#x644;&#x645;&#x631;&#x643;&#x632; &#x627;&#x644;&#x625;&#x639;&#x644;&#x627;&#x645;&#x64A;\n &#x627;&#x644;&#x623;&#x62E;&#x628;&#x627;&#x631;\n-14 &#x62F;&#x64A;&#x633;&#x645;&#x628;&#x631; 2026\n-&#x627;&#x644;&#x643;&#x648;&#x646;&#x62C;&#x631;&#x633; &#x627;&#x644;&#x62F;&#x648;&#x644;&#x64A; &#x644;&#x644;&#x645;&#x633;&#x62A;&#x634;&#x641;&#x649; &#x627;&#x644;&#x633;&#x644;&#x637;&#x627;&#x646;&#x64A; 2026 &#x64A;&#x641;&#x62A;&#x62A;&#x62D; &#x623;&#x62C;&#x646;&#x62F;&#x629; &#x627;&#x644;&#x631;&#x639;&#x627;&#x64A;&#x629; &#x627;&#x644;&#x635;&#x62D;&#x64A;&#x629; &#x627;&#x644;&#x645;&#x642;&#x628;&#x644;&#x629;\n-13 &#x62F;&#x64A;&#x633;&#x645;&#x628;&#x631; 2026\n-&#x627;&#x644;&#x635;&#x62D;&#x629; &#x62A;&#x643;&#x631;&#x645; &#x627;&#x644;&#x62F;&#x641;&#x639;&#x629; &#x627;&#x644;&#x62B;&#x627;&#x644;&#x62B;&#x629; &#x645;&#x646; &#x645;&#x624;&#x633;&#x633;&#x627;&#x62A; &#x627;&#x644;&#x62A;&#x639;&#x644;&#x64A;&#x645; &#x627;&#x644;&#x639;&#x627;&#x644;&#x64A; &#x627;&#x644;&#x645;&#x634;&#x627;&#x631;&#x643;&#x629; &#x641;&#x64A; &#x645;&#x628;&#x627;&#x62F;&#x631;&#x629; &quot;&#x645;&#x624;&#x633;&#x633;&#x627;&#x62A; &#x627;&#x644;&#x62A;&#x639;&#x644;&#x64A;&#x645; &#x627;&#x644;&#x639;&#x627;&#x644;&#x64A; &#x627;&#x644;&#x645;&#x639;&#x632;&#x632;&#x629; &#x644;&#x644;&#x635;&#x62D;&#x629;&quot;\n-11 &#x62F;&#x64A;&#x633;&#x645;&#x628;&#x631; 2026\n-&#x628;&#x645;&#x634;&#x627;&#x631;&#x643;&#x629; &#x62F;&#x648;&#x644;&#x64A;&#x629; &#x648;&#x627;&#x633;&#x639;&#x629;.. &#x627;&#x646;&#x637;&#x644;&#x627;&#x642; &#x623;&#x639;&#x645;&#x627;&#x644; &#x645;&#x624;&#x62A;&#x645;&#x631; &#x639;&#x64F;&#x645;&#x627;&#x646; &#x627;&#x644;&#x62F;&#x648;&#x644;&#x64A; &#x627;&#x644;&#x639;&#x627;&#x634;&#x631; &#x644;&#x644;&#x623;&#x645;&#x631;&#x627;&#x636; &#x627;&#x644;&#x62C;&#x644;&#x62F;&#x64A;&#x629; &#x648;&#x627;&#x644;&#x62A;&#x62C;&#x645;&#x64A;&#x644; &#x648;&#x627;&#x644;&#x644;&#x64A;&#x632;&#x631;\n-10 &#x62F;&#x64A;&#x633;&#x645;&#x628;&#x631; 2026\n-&#x627;&#x644;&#x635;&#x62D;&#x629; &#x62A;&#x637;&#x644;&#x642; &#x62A;&#x642;&#x631;&#x64A;&#x631; &#x62A;&#x648;&#x62B;&#x64A;&#x642; &#x62A;&#x62C;&#x631;&#x628;&#x629; &#x633;&#x644;&#x637;&#x646;&#x629; &#x639;&#x64F;&#x645;&#x627;&#x646; &#x641;&#x64A; &#x627;&#x644;&#x642;&#x636;&#x627;&#x621; &#x639;&#x644;&#x649; &#x627;&#x646;&#x62A;&#x642;&#x627;&#x644; &#x641;&#x64A;&#x631;&#x648;&#x633; &#x646;&#x642;&#x635; &#x627;&#x644;&#x645;&#x646;&#x627;&#x639;&#x629; &#x627;&#x644;&#x628;&#x634;&#x631;&#x64A;&#x629; &#x648;&#x627;&#x644;&#x632;&#x647;&#x631;&#x64A; &#x645;&#x646; &#x627;&#x644;&#x623;&#x645; &#x625;&#x644;&#x649; &#x627;&#x644;&#x637;&#x641;&#x644;\n+21 &#x62F;&#x64A;&#x633;&#x645;&#x628;&#x631; 2026\n+&#x627;&#x633;&#x62A;&#x639;&#x631;&#x627;&#x636; &#x646;&#x62A;&#x627;&#x626;&#x62C; &#x645;&#x634;&#x631;&#x648;&#x639; &#x62A;&#x62D;&#x62F;&#x64A;&#x62F; &#x627;&#x644;&#x627;&#x62D;&#x62A;&#x64A;&#x627;&#x62C;&#x627;&#x62A; &#x627;&#x644;&#x635;&#x62D;&#x64A;&#x629; &#x648;&#x645;&#x642;&#x648;&#x645;&#x627;&#x62A; &#x627;&#x644;&#x645;&#x62C;&#x62A;&#x645;&#x639; &#x628;&#x648;&#x644;&#x627;&#x64A;&#x629; &#x645;&#x646;&#x62D;\n+19 &#x62F;&#x64A;&#x633;&#x645;&#x628;&#x631; 2026\n+&#x633;&#x644;&#x637;&#x646;&#x629; &#x639;&#x64F;&#x645;&#x627;&#x646; &#x62A;&#x62D;&#x62A;&#x641;&#x64A; &#x628;&#x627;&#x644;&#x64A;&#x648;&#x645; &#x627;&#x644;&#x639;&#x64F;&#x645;&#x627;&#x646;&#x64A; &#x644;&#x644;&#x62A;&#x628;&#x631;&#x639; &#x628;&#x627;&#x644;&#x623;&#x639;&#x636;&#x627;&#x621; &#x648;&#x62A;&#x643;&#x631;&#x651;&#x645; &#x627;&#x644;&#x645;&#x62A;&#x628;&#x631;&#x639;&#x64A;&#x646; &#x648;&#x639;&#x627;&#x626;&#x644;&#x627;&#x62A;&#x647;&#x645;\n+16 &#x62F;&#x64A;&#x633;&#x645;&#x628;&#x631; 2026\n+&#x627;&#x646;&#x637;&#x644;&#x627;&#x642;&#x629; &#x627;&#x644;&#x646;&#x633;&#x62E;&#x629; &#x627;&#x644;&#x62B;&#x627;&#x646;&#x64A;&#x629; &#x644;&#x645;&#x624;&#x62A;&#x645;&#x631; &quot; &#x627;&#x644;&#x642;&#x627;&#x646;&#x648;&#x646; &#x648;&#x627;&#x644;&#x637;&#x628; &quot;\n+16 &#x62F;&#x64A;&#x633;&#x645;&#x628;&#x631; 2026\n+&#x633;&#x644;&#x637;&#x646;&#x629; &#x639;&#x64F;&#x645;&#x627;&#x646; &#x648;&#x627;&#x644;&#x62C;&#x645;&#x647;&#x648;&#x631;&#x64A;&#x629; &#x627;&#x644;&#x625;&#x633;&#x644;&#x627;&#x645;&#x64A;&#x629; &#x627;&#x644;&#x645;&#x648;&#x631;&#x64A;&#x62A;&#x627;&#x646;&#x64A;&#x629; &#x62A;&#x628;&#x62D;&#x62B;&#x627;&#x646; &#x622;&#x641;&#x627;&#x642; &#x627;&#x644;&#x62A;&#x639;&#x627;&#x648;&#x646; &#x627;&#x644;&#x645;&#x634;&#x62A;&#x631;&#x643; &#x641;&#x64A; &#x627;&#x644;&#x645;&#x62C;&#x627;&#x644;&#x627;&#x62A; &#x627;&#x644;&#x635;&#x62D;&#x64A;&#x629;\n &#x627;&#x644;&#x623;&#x62D;&#x62F;&#x627;&#x62B;\n 22 &#x623;&#x628;&#x631;&#x64A;&#x644; 2026\n@@ -169,4 +168,5 @@\n &#x627;&#x644;&#x645;&#x62F;&#x64A;&#x631;&#x64A;&#x629; &#x627;&#x644;&#x639;&#x627;&#x645;&#x629; &#x644;&#x644;&#x645;&#x624;&#x633;&#x633;&#x627;&#x62A; &#x627;&#x644;&#x635;&#x62D;&#x64A;&#x629; &#x627;&#x644;&#x62E;&#x627;&#x635;&#x629;\n &#x627;&#x644;&#x62F;&#x639;&#x645; &#x648;&#x627;&#x644;&#x645;&#x633;&#x627;&#x639;&#x62F;&#x629;\n+&#x627;&#x644;&#x647;&#x648;&#x64A;&#x629; &#x627;&#x644;&#x631;&#x642;&#x645;&#x64A;&#x629; &#x62B;&#x642;&#x640;&#x629;\n &#x628;&#x64A;&#x627;&#x646; &#x627;&#x644;&#x646;&#x641;&#x627;&#x630; &#x627;&#x644;&#x631;&#x642;&#x645;&#x64A;\n &#x627;&#x644;&#x62E;&#x635;&#x648;&#x635;&#x64A;&#x629;\n@@ -176,6 +176,6 @@\n &#x62C;&#x645;&#x64A;&#x639; &#x627;&#x644;&#x62D;&#x642;&#x648;&#x642; &#x645;&#x62D;&#x641;&#x648;&#x638;&#x629; &#xA9; &#x644;&#x648;&#x632;&#x627;&#x631;&#x629; &#x627;&#x644;&#x635;&#x62D;&#x629;.\n &#x622;&#x62E;&#x631; &#x62A;&#x62D;&#x62F;&#x64A;&#x62B;:\n... (6 more diff lines truncated)",
+    "reviewed": false
+  },
+  {
+    "code": "SA",
+    "country": "Saudi Arabia",
+    "detected": "2026-12-21 21:36 UTC",
+    "classification": "substantive",
+    "ai_triaged": false,
+    "ai_note_draft": "AI triage unavailable — routed to reviewer by default. Review the diff and the official source directly.",
+    "diff_excerpt": "--- previous\n+++ current\n@@ -1,16 +1,16 @@\n General Authority for Food and Drug\n Skip to main content\n-An official government website affiliated with the Government of the Kingdom of Saudi Arabia.\n-How to verify\n-Tue 15 Dec 2026\n+A government website registered with the Digital Government Authority.\n+How you know?\n+Mon 21 Dec 2026\n Beta version\n-Official Saudi government website domains end with\n-gov.sa\n-All official websites of government entities in the Kingdom of Saudi Arabia end with.gov.sa.\n+Official Saudi Government websites URL ends with\n+.gov.sa\n+Website belongs to an official government organization in the Kingdom of Saudi Arabia always ends with .gov.sa .\n Official Reliable websites use\n HTTPS\n Ensure the website is using the HTTPS protocol.\n-Registered with the Digital Government Authority under number:\n-20250831619\n+Registered on Digital Government Authority:\n+20260922920\n Home\n About Us\n@@ -48,4 +48,7 @@\n English\n العربية\n+Back to old website\n+العربية\n+Search\n Back to old website\n Suggestions\n@@ -92,9 +95,11 @@\n The aim of Gulf Rapid Alert System for Food (GRASF) is to facilitate rapid exchange of information among concerned governmental bodies in GCC...\n Food\n-More\n+Details\n... (41 more diff lines truncated)",
+    "reviewed": false
+  },
+  {
+    "code": "MY",
+    "country": "Malaysia",
+    "detected": "2026-12-21 21:35 UTC",
+    "classification": "substantive",
+    "ai_triaged": false,
+    "ai_note_draft": "AI triage unavailable — routed to reviewer by default. Review the diff and the official source directly.",
+    "diff_excerpt": "--- previous\n+++ current\n@@ -161,7 +161,6 @@\n images/2026/banner/gmp_1750.png\n images/2026/banner/MADRAC-Bulletin_62-website-banner-1750-x-400-px.png\n-Penutupanakhir2.png\n images/2026/banner/Tamat_token_3.png\n-Maintenance10dec.png\n+Penutupanakhir3.png\n MedSafetyWeek-2025-mobile-banner-600-x-600-px.png\n E-labelling_.jpg\n@@ -184,6 +183,5 @@\n images/2026/banner/GMP_600-x-600.png\n images/2026/banner/MADRAC-Bulletin_62_-mobile-banner-600-x-600-px.png\n-Penutupanakhirmobile.png\n-Maintenance10DECmob.png\n+Penutupanakhir3mob.png\n Consumers\n ConSERF, AEFI Reporting, RiMUP, Product Cancellation & etc\n@@ -231,4 +229,8 @@\n Latihan Sangkutan di NPRA bagi Latihan Liberalisasi Ahli Farmasi Provisional (PRP) di bawah Bahagian Lembaga Farmasi Malaysia (BLFM): Industri Farmaseutikal Mengilang / Industri Farmaseutikal Tidak Mengilang (Sesi 02/2026)\n View All Announcements\n+Pekeliling Berkenaan Pengemaskinian Garis Panduan Malaysian Variation Guideline for Natural Products and Health Supplements (MVG TMHS)\n+published on 2026-12-10\n+Pekeliling Berkenaan Pengecualian Vaksin Terapeutik daripada Skop Keperluan Lot Release Biologik di Malaysia\n+published on 2026-12-10\n List of Renewal Approved Veterinary Products\n published on 2026-12-08\n@@ -237,8 +239,4 @@\n Additional Indications Approved\n published on 2026-12-08\n-Pekeliling Berkenaan Peluasan Skop Permohonan Pertukaran Tapak Pengilang/Change of Manufacturing Site (COS) Bagi Kategori Produk Suplemen Kesihatan dan Semula Jadi\n-published on 2026-11-20\n-NPRA–INDUSTRY FORUM 2026: Strengthening Pharmacovigilance in Malaysia\n-published on 2026-11-19\n More Recent Updates\n 24\n@@ -252,13 +250,13 @@\n Kenyataan Media KKM 1 Oktober 2026- Makluman Kosmetik yang Dikesan Mengandungi Racun Berjadual\n View All Press Release\n... (29 more diff lines truncated)",
+    "reviewed": false
+  },
+  {
+    "code": "TW",
+    "country": "Taiwan",
+    "detected": "2026-12-21 21:35 UTC",
+    "classification": "substantive",
+    "ai_triaged": false,
+    "ai_note_draft": "AI triage unavailable — routed to reviewer by default. Review the diff and the official source directly.",
+    "diff_excerpt": "--- previous\n+++ current\n@@ -21,4 +21,6 @@\n News & Events\n more News & Events\n+2026-12-17\n+Trick drugs are becoming increasingly sophisticated, and TFDA enhances testing to keep people safe\n 2026-11-30\n Check the &quot;The International Food Consumer Traffic Light&quot; Before purchasing Imported Foods\n@@ -29,6 +31,4 @@\n 2026-07-06\n Be careful when bringing medical devices into Taiwan for personal use\n-2026-06-24\n-TFDA Reminds Consumers of Key Considerations When Purchasing Soy Sauce Products\n Inspection & Research\n -->",
+    "reviewed": false
+  },
+  {
+    "code": "KR",
+    "country": "South Korea",
+    "detected": "2026-12-21 21:35 UTC",
+    "classification": "substantive",
+    "ai_triaged": false,
+    "ai_note_draft": "AI triage unavailable — routed to reviewer by default. Review the diff and the official source directly.",
+    "diff_excerpt": "--- previous\n+++ current\n@@ -218,14 +218,14 @@\n Cosmetics\n News & Notice\n+[Press Release] MFDS Issues a Guideline on Clinical Trials for Early Alzheimer’s Disease\n+2026-12-21\n+[Press Release] MFDS Issues a Guideline on the Development of Antibody Medicines for the Prevention of RSV Infection in Infants\n+2026-12-21\n+[Press Release] MFDS Issues a Guideline on the Use of Patient Experience Data in Drug Reviews\n+2026-12-21\n+[2026.Dec.14 Press Release] MFDS issues guideline to support the use of AI in drug development\n+2026-12-17\n [26.Dec.7 Press Release] MFDS to hold workshop under the theme “NEXT-G Shaping the Future of Drug Review”\n 2026-12-14\n-[PRESS RELEASE] MFDS Advances the Republic of Korea’s Positions in International Food Hygiene Standard Deliberations\n-2026-11-27\n-MFDS Urges Caution Against Norovirus Food Poisoning During Winter\n-2026-11-20\n-[News Release on 2026 November 19] MFDS strengthens cooperation with Asia-Pacific countries on food safety crisis response\n-2026-11-19\n-2026 Food and Drug Safety White Paper\n-2026-11-04\n more\n News and Notice more information",
+    "reviewed": false
+  },
+  {
+    "code": "UY",
+    "country": "Uruguay",
+    "detected": "2026-12-21 21:35 UTC",
+    "classification": "substantive",
+    "ai_triaged": false,
+    "ai_note_draft": "AI triage unavailable — routed to reviewer by default. Review the diff and the official source directly.",
+    "diff_excerpt": "--- previous\n+++ current\n@@ -109,10 +109,10 @@\n Consulta de centros asistenciales e ingreso al sistema para personas registradas.\n Noticias\n+21/12/2026\n+MSP insta a ASSE a presentar un plan para el cese de actividades…\n+16/12/2026\n+Nueva policlínica de Estación Atlántida mejora la atención de…\n 08/12/2026\n Nueva versión de ATuServicio.uy para facilitar el acceso a…\n-07/12/2026\n-San Antonio inicia una experiencia piloto de liberación de…\n-02/12/2026\n-Hierro para crecer\n Acceder a más noticias\n Comunicados",
+    "reviewed": false
+  },
+  {
+    "code": "EC",
+    "country": "Ecuador",
+    "detected": "2026-12-21 21:35 UTC",
+    "classification": "substantive",
+    "ai_triaged": false,
+    "ai_note_draft": "AI triage unavailable — routed to reviewer by default. Review the diff and the official source directly.",
+    "diff_excerpt": "--- previous\n+++ current\n@@ -97,11 +97,11 @@\n pausa\n Arcsa-sistema BMP\n-CIRAS 2026\n-700.000 nuevas experiencias laborales\n+CIERRE FISCAL\n+Centros de acopio dispuestos por el presidente Daniel Noboa\n Lotes de productos contaminados\n Encuentra información al instante de los acontecimientos importantes generados por la Arcsa\n Arcsa-sistema BMP\n-CIRAS 2026\n-700.000 nuevas experiencias laborales\n+CIERRE FISCAL\n+Centros de acopio dispuestos por el presidente Daniel Noboa\n Lotes de productos contaminados\n Encuentra información al instante de los acontecimientos importantes generados por la Arcsa",
+    "reviewed": false
+  },
+  {
+    "code": "AR",
+    "country": "Argentina",
+    "detected": "2026-12-21 21:35 UTC",
+    "classification": "substantive",
+    "ai_triaged": false,
+    "ai_note_draft": "AI triage unavailable — routed to reviewer by default. Review the diff and the official source directly.",
+    "diff_excerpt": "--- previous\n+++ current\n@@ -14,5 +14,5 @@\n Ministerio de Salud\n ANMAT\n-En la Administración Nacional de Medicamentos, Alimentos y Tecnología Médica protegemos a la población garantizando que los productos para la salud sean eficaces, seguros y de calidad.\n+Agencia Nacional de Medicamentos y Análisis de Tecnología Sanitaria. Protegemos a la población garantizando que los productos para la salud sean eficaces, seguros y de calidad.\n Información para la comunidad\n Profesionales y empresas\n@@ -20,24 +20,25 @@\n ANMAT Responde\n Alertas y retiros\n-14 de diciembre de 2026\n-Inmovilización de lotes de medicamentos por presunto desvío de calidad\n-14 de diciembre de 2026\n-ANMAT prohíbe el alcohol etílico 70° de la marca SANICOL\n-11 de diciembre de 2026\n-ANMAT dispuso la baja de habilitaciones de 95 establecimientos de productos médicos por certificados vencidos\n-10 de diciembre de 2026\n-Inmovilización de un lote de Optiray 320 de la firma laboratorio Temis Lostaló S.A.\n+17 de diciembre de 2026\n+ANMAT prohíbe productos cosméticos de las marcas ANZA y AZBA\n+17 de diciembre de 2026\n+ANMAT prohíbe el destapa cañerías de la marca ECONOR\n+17 de diciembre de 2026\n+ANMAT prohibió el tránsito interjurisdiccional de productos médicos de la firma P. K. DISTRIBUIDORA S.A.\n+16 de diciembre de 2026\n+ANMAT prohíbe distintos productos cosméticos de la marca RAGNAR\n Consultá todos los retiros\n Consultá todas las alertas\n Reportá un problema con un producto\n+Descargá la App ReportAR para Medicamentos\n Novedades\n-14 de diciembre de 2026\n-Consulta pública guía ICH S13 “Estudios de seguridad no clínicos para terapias basadas en oligonucleótidos&quot;\n-11 de diciembre de 2026\n-ANMAT encabezó la reunión de las Autoridades Regulatorias Nacionales de Referencia Regional en Washington D.C.\n-11 de diciembre de 2026\n-ANMAT dispuso la baja de habilitaciones de 95 establecimientos de productos médicos por certificados vencidos\n-10 de diciembre de 2026\n... (18 more diff lines truncated)",
+    "reviewed": false
+  },
+  {
+    "code": "PE",
+    "country": "Peru",
+    "detected": "2026-12-21 21:35 UTC",
+    "classification": "substantive",
+    "ai_triaged": false,
+    "ai_note_draft": "AI triage unavailable — routed to reviewer by default. Review the diff and the official source directly.",
+    "diff_excerpt": "--- previous\n+++ current\n@@ -289,4 +289,8 @@\n Dispositivos legales asociados\n Normas Legales, Resolución Ministerial\n+Resolución Ministerial N° 1070-2026-MINSA\n+Resolución Ministerial N.° 1070-2026/MINSA, Norma Técnica de Salud para los Preparados de Mezcla Parenterales para Terapía Oncológica (10 de diciembre...\n+11/12/2026\n+Normas Legales, Resolución Ministerial\n Resolución Ministerial N° 929-2026-MINSA\n Aprueba lista complementaria al Petitorio Nacional Único de Medicamentos Esenciales para el Sector Salud, de medicamentos para el tratamiento de...\n@@ -300,8 +304,4 @@\n Modifican el “Listado de Documentos Considerados Equivalentes al Certificado de Buenas Prácticas de Manufactura”\n 05/08/2026\n-Normas Legales, Resolución Ministerial\n-Resolución Ministerial N° 614-2026/MINSA\n-Amplían plazos establecidos en el artículo 2 de la Resolución Ministerial N° 517-2025/MINSA de 13 de julio 2026.\n-13/07/2026\n Sede Central DIGEMID\n Dirección:",
+    "reviewed": false
+  },
+  {
+    "code": "PA",
+    "country": "Panama",
+    "detected": "2026-12-21 21:35 UTC",
+    "classification": "substantive",
+    "ai_triaged": false,
+    "ai_note_draft": "AI triage unavailable — routed to reviewer by default. Review the diff and the official source directly.",
+    "diff_excerpt": "--- previous\n+++ current\n@@ -39,35 +39,35 @@\n Noticias\n Ver todas las noticias\n-Minsa insta a la población a eliminar criaderos del mosquito transmiso...\n-Lunes, 14 de Diciembre de 2026\n-Los equipos de Control de Vectores y las estrategias de promoción de la salud se mantienen activos en todas...\n+Minsa recomienda elegir juguetes seguros para proteger a los niños dur...\n+Viernes, 18 de Diciembre de 2026\n+Los padres deben escoger los juguetes de acuerdo a las habilidades y edad de los niños. Los juguetes forman...\n Leer más\n-Minsa Colón realiza jornada de salud para adultos en el Centro Matern...\n-Lunes, 14 de Diciembre de 2026\n-La Región de Salud de Colón, a través del Centro Materno Infantil Dr. Miguel Vargas, realizó una jornada de...\n+Panamá da un paso clave en el fortalecimiento de la medicina nuclear\n+Viernes, 18 de Diciembre de 2026\n+La capacitación reunió a más de 20 profesionales del sector salud y fortalece las competencias técnicas para...\n Leer más\n-Realizan reunión de coordinación para la integración entre Minsa y CS...\n-Lunes, 14 de Diciembre de 2026\n-El Ministerio de Salud (Minsa) en la región de Coclé y la Caja de Seguro Social (CSS) realizaron la primera...\n+Navidad sin dengue en Chiriquí\n+Viernes, 18 de Diciembre de 2026\n+Navidad sin dengue en Chiriquí Las principales autoridades técnico-administrativas del Ministerio de Salud en...\n Leer más\n-Minsa desplegó atención preventiva y apoyo emocional en cinco...\n-Lunes, 14 de Diciembre de 2026\n-Los resultados de esta labor fueron presentados durante una actividad que contó con la participación del...\n+Minsa realiza jornada de eliminación de criaderos del mosquito en Vill...\n+Viernes, 18 de Diciembre de 2026\n+La Región de Salud de Panamá Este acumula 1,500 casos de dengue, donde las áreas con mayores casos son Pacora...\n Leer más\n-Minsa actualiza proyecto nacional para reducir contaminantes tóxicos y...\n-Lunes, 14 de Diciembre de 2026\n-La iniciativa busca prevenir, reducir y eliminar los contaminantes orgánicos persistentes y el mercurio en...\n+Minsa advierte sobre riesgos de permanecer largas horas bajo el sol y ...\n+Jueves, 17 de Diciembre de 2026\n+La exposición prolongada al calor y la permanencia en lugares concurridos pueden favorecer la aparición de...\n Leer más\n... (31 more diff lines truncated)",
+    "reviewed": false
+  },
+  {
+    "code": "CR",
+    "country": "Costa Rica",
+    "detected": "2026-12-21 21:34 UTC",
+    "classification": "substantive",
+    "ai_triaged": false,
+    "ai_note_draft": "AI triage unavailable — routed to reviewer by default. Review the diff and the official source directly.",
+    "diff_excerpt": "--- previous\n+++ current\n@@ -33,14 +33,14 @@\n Acciones clave para una salud pública más fuerte, cercana, moderna y\n de calidad.\n+Requisitos de Vacunación de Fiebre Amarilla\n+Ver más\n Encuentro Nacional de\n Interoperabilidad en Salud 2026\n Ir al Evento\n+Cuidar nuestra salud empieza por lo cotidiano en casa\n+Es una decisión de todos los días\n+.\n Día Mundial Contra el Cáncer de Próstata\n La prevención es un acto de amor propio\n-.\n-Requisitos de Vacunación de Fiebre Amarilla\n-Ver más\n-Cuidar nuestra salud empieza por lo cotidiano en casa\n-Es una decisión de todos los días\n .\n Día Mundial de la Diabetes\n@@ -70,11 +70,12 @@\n Comunicados\n Ir a Comunicados\n-El Ministerio de Salud y Correos de Costa Rica promueven la compra segura de productos con respaldo sanitario\n-10 Diciembre 2026\n-Ministerio de Salud alerta sobre brote de chikungunya en La Carpio y hace un llamado a disfrutar las vacaciones con prevención\n-04 Diciembre 2026\n-Día Mundial de la Respuesta al VIH Salud reafirma su compromiso con una respuesta integral al VIH\n-30 Noviembre 2026\n+Ministerio de Salud investiga fallecimiento de extranjero con malaria\n+17 Diciembre 2026\n+Ministerio de Salud fortalecerá el Reglamento del Estatuto de Servicios de Enfermería para beneficio del personal y los costarricenses: Es falso que se derogará toda la ley\n+17 Diciembre 2026\n+Diego Salas asume como Viceministro de Salud para impulsar las diez prioridades estratégicas del Ministerio\n+17 Diciembre 2026\n Temas de Interés\n+Ver más\n Ver más\n... (1 more diff lines truncated)",
+    "reviewed": false
+  },
+  {
+    "code": "TR",
+    "country": "Turkey",
+    "detected": "2026-12-21 21:34 UTC",
+    "classification": "substantive",
+    "ai_triaged": false,
+    "ai_note_draft": "AI triage unavailable — routed to reviewer by default. Review the diff and the official source directly.",
+    "diff_excerpt": "--- previous\n+++ current\n@@ -153,13 +153,13 @@\n Önemli\n Tümü &raquo;\n-14.12.2026 - İlaç Ruhsatlandırma Daire Başkanlığı\n-İLAÇ FİRMALARININ DİKKATİNE\n-RD/2026/12/2 BEŞERİ TIBBİ ÜRÜNLERİN AMBALAJ BİLGİL...\n-14.12.2026 - İlaç Ruhsatlandırma Daire Başkanlığı\n-İLAÇ FİRMALARININ DİKKATİNE\n-RD/2026/12/1 DOKÜMAN YÖNETİM SİSTEMİ ÜZERİNDEN YAP...\n-11.12.2026 - Bitkisel ve Destek Ürünler Dairesi Başkanlığı\n-Kenevirden Elde Edilen Sağlık ve Destek Ürünlerinin Ruhsatlandırılmasına İlişkin Başvuru Formu’nun Yayımlanmasına Dair Duyuru\n-HAKKINDA\n+21.12.2026 - Klinik Araştırmalar Dairesi Başkanlığı\n+Etik Kurullar ve Tüm Klinik Araştırma Taraflarının Dikkatine\n+Duyuru\n+20.12.2026 - Ekonomik Değerlendirmeler ve İlaç Tedarik Yönetimi Dairesi Başkanlığı\n+Başvuru Sahibi Firmaların Dikkatine\n+Duyuru\n+15.12.2026 - Denetim Hizmetleri Başkan Yardımcılığı\n+İlaç Geri Çekme\n+Hakkında Duyuru\n 01.09.2026 - KURUM BAŞKANI\n KAMUOYUNUN DİKKATİNE\n@@ -173,11 +173,11 @@\n Geri Çekmeler\n Tümü &raquo;\n+15.12.2026 - Denetim Hizmetleri Başkan Yardımcılığı\n+İlaç Geri Çekme\n+Hakkında Duyuru\n+15.12.2026 - Denetim Hizmetleri Başkan Yardımcılığı\n+İlaç Geri Çekme\n+Hakkında Duyuru\n 23.11.2026 - Denetim Hizmetleri Başkan Yardımcılığı\n-Kamuoyunun Dikkatine\n-DUYURU\n-12.11.2026 - Denetim Hizmetleri Başkan Yardımcılığı\n-Kamuoyunun Dikkatine\n-DUYURU\n... (3 more diff lines truncated)",
+    "reviewed": false
+  },
+  {
+    "code": "HU",
+    "country": "Hungary",
+    "detected": "2026-12-21 21:34 UTC",
+    "classification": "substantive",
+    "ai_triaged": false,
+    "ai_note_draft": "AI triage unavailable — routed to reviewer by default. Review the diff and the official source directly.",
+    "diff_excerpt": "--- previous\n+++ current\n@@ -26,12 +26,7 @@\n Orvostechnikai eszköz\n Technológia-értékelés\n-Étrend-kiegészítő, tápszer\n-Kozmetikum\n Táplálkozástudomány\n Laboratórium\n Géntechnológia\n-E-cigaretta\n-COSI\n-OTÁP\n Orvostudományi kutatások\n Információk\n@@ -41,5 +36,4 @@\n Hamis gyógyszer\n Minőségi hibás gyógyszer\n-Étrend-kiegészítőkkel kapcsolatos lakossági tudnivalók\n Táplálkozással kapcsolatos prevenciós programok\n KKV-k díjkedvezménye\n@@ -120,5 +114,5 @@\n HUSTHUHB\n Elektronikus úton kiállított számlát a továbbiakban is az alábbi e-mail címen fogadjuk:\n-elektronikus.szamla@ogyei.gov.hu\n+elektronikus.szamla@ogyi.gov.hu\n Az Országos Gyógyszerészeti Intézet (OGYI) új honlapja jelenleg fejlesztés alatt áll. Az esetleges fennakadásokért szíves elnézésüket kérjük, megértésüket és türelmüket köszönjük!\n Bezárás",
+    "reviewed": false
+  },
+  {
+    "code": "HR",
+    "country": "Croatia",
+    "detected": "2026-12-21 21:34 UTC",
+    "classification": "substantive",
+    "ai_triaged": false,
+    "ai_note_draft": "AI triage unavailable — routed to reviewer by default. Review the diff and the official source directly.",
+    "diff_excerpt": "--- previous\n+++ current\n@@ -28,4 +28,16 @@\n Sve informacije i novosti\n Novosti\n+Obavijest nositeljima odobrenja o ažuriranju podataka prije početka godišnjeg izračuna cijena lijekova\n+21.12.2026.\n+opširnije\n+Objavljen Farmakognozijski rječnik u Hrvatskoj farmakopeji\n+17.12.2026.\n+opširnije\n+Radno vrijeme pisarnice HALMED-a 24. i 31. prosinca 2026. godine\n+16.12.2026.\n+opširnije\n+Pismo zdravstvenim radnicima o novim preporukama za kontracepciju u žena koje primjenjuju oralne kontraceptive tijekom primjene lijeka Mounjaro (tirzepatid)\n+16.12.2026.\n+opširnije\n Novoodobreni lijekovi - studeni 2026. godine\n 15.12.2026.\n@@ -45,16 +57,4 @@\n Objavljeno novo izdanje Hrvatske farmakopeje 8.1\n 08.12.2026.\n-opširnije\n-HALMED domaćin sastanka posvećenog nastavku suradnje s MALMED-om\n-08.12.2026.\n-opširnije\n-Radno vrijeme pisarnice HALMED-a 17. prosinca 2026. godine\n-08.12.2026.\n-opširnije\n-Obavijest o povlačenju serija lijeka Razagilin Belupo 1 mg tablete\n-03.12.2026.\n-opširnije\n-Objavljeno novo farmaceutsko zakonodavstvo Europske unije\n-03.12.2026.\n opširnije\n Ostale novosti",
+    "reviewed": false
+  },
+  {
+    "code": "CZ",
+    "country": "Czechia",
+    "detected": "2026-12-21 21:34 UTC",
+    "classification": "substantive",
+    "ai_triaged": false,
+    "ai_note_draft": "AI triage unavailable — routed to reviewer by default. Review the diff and the official source directly.",
+    "diff_excerpt": "--- previous\n+++ current\n@@ -35,14 +35,13 @@\n Důležité informace\n Zobrazit vše\n-14. 12. 2026\n-Léčivé přípravky povolené dle § 13 odst. 2 písm. m) zákona o léčivech\n-Léčivé přípravky, kterým byla umožněna distribuce, výdej, uvádění do oběhu a používání při poskytování zdravotních služeb v případě závady v jakosti, která nepředstavuje ohrožení života nebo zdraví…\n-13. 12. 2026\n-Upozornění pro provozovatele lékáren k lékařským předpisům platformy Hi…\n-Státní ústav pro kontrolu léčiv upozorňuje provozovatele lékáren na výskyt španělských lékařských předpisů, na které není možno realizovat výdej v České republice.\n-SÚKL obdržel od lékáren a…\n-12. 12. 2026\n-Podezření na kybernetický útok na systém eRecept\n-NOVÁ AKTUALIZACE: SÚKLu se podařilo s předstihem zprovoznit i Informační systém zdravotnických prostředků (ISZP). Aktuálně tak jsou od sobotní 19. hodiny již v plném běžném provozu všechny služby:…\n+21. 12. 2026\n+Informační dopis &#8211; Gaviscon Duo Efekt\n+Upozornění držitele rozhodnutí o registraci související se závadou v jakosti léčivého přípravku Gaviscon Duo Efekt\n+21. 12. 2026\n+Aktuální informace k nastavení kontrolních mechanismů množstevních a…\n+V návaznosti na množící se dotazy zdravotnických pracovníků týkající se fungování kontrolních mechanismů množstevních a úhradových omezení zdravotnických prostředků v modulu ePoukaz systému eRecept…\n+21. 12. 2026\n+Obnovení standardního režimu vydávání certifikátů o volném prodeji (FSC)\n+Státní ústav pro kontrolu léčiv (SÚKL) informuje žadatele o obnovení funkcionality přenosu dat z evropské databáze EUDAMED do Informačního systému zdravotnických prostředků (ISZP) a obnovení…\n Rychlé odkazy a informace\n Podezření na nežádoucí účinek LP\n@@ -61,4 +60,17 @@\n Nejnovější články\n Zobrazit vše\n+21. 12. 2026\n+PF 2027\n+SÚKL přeje všem klidné a příjemné prožití vánočních svátků. Do nového roku 2027 přejeme především pevné zdraví, mnoho úspěchů a spokojenosti.\n+21. 12. 2026\n+Věstník 12/2026\n+Obsah\n+Důležitá upozornění týkající se léčivých přípravků a zdravotnických prostředků\n+Závady v jakosti, padělky a odcizené přípravky\n+Dostupnost léčivých přípravků\n+Bezpečnost léčivých…\n+16. 12. 2026\n... (19 more diff lines truncated)",
+    "reviewed": false
+  },
+  {
+    "code": "DK",
+    "country": "Denmark",
+    "detected": "2026-12-21 21:34 UTC",
+    "classification": "substantive",
+    "ai_triaged": false,
+    "ai_note_draft": "AI triage unavailable — routed to reviewer by default. Review the diff and the official source directly.",
+    "diff_excerpt": "--- previous\n+++ current\n@@ -2,5 +2,4 @@\n Licensing and supervision\n New pharmaceutical legislation\n-Licensing of medicines\n Authorisation procedures\n Company authorisations and registrations\n@@ -10,4 +9,5 @@\n Report suspected illegal activities\n Falsified medicines\n+Licensing of medicines\n Medicine or not\n Export certificates\n@@ -120,5 +120,4 @@\n 2022\n 2020\n-2019\n 2018\n 2017\n@@ -126,4 +125,5 @@\n 2015\n 2014\n+2019\n 2013\n 2012\n@@ -143,5 +143,4 @@\n Licensing and supervision\n New pharmaceutical legislation\n-Licensing of medicines\n Authorisation procedures\n Company authorisations and registrations\n@@ -151,4 +150,5 @@\n Report suspected illegal activities\n Falsified medicines\n+Licensing of medicines\n Medicine or not\n Export certificates",
+    "reviewed": false
+  },
+  {
+    "code": "NO",
+    "country": "Norway",
+    "detected": "2026-12-21 21:34 UTC",
+    "classification": "substantive",
+    "ai_triaged": false,
+    "ai_note_draft": "AI triage unavailable — routed to reviewer by default. Review the diff and the official source directly.",
+    "diff_excerpt": "--- previous\n+++ current\n@@ -181,12 +181,13 @@\n 10 medisintips for ferien\n R&#xE5;d til helsepersonell\n+Desinfeksjonsmidler\n Hom&#xF8;opatiske legemiddel\n+Hormonbehandling p&#xE5; bl&#xE5; resept\n Hormonelle prevensjonsmiddel\n Legemiddelregning-app\n Legemiddelsamstemming og legemiddelgjennomgang\n Nytt om legemidler (NYL)\n-Desinfeksjonsmidler\n Plantebaserte legemiddel\n-Hormonbehandling p&#xE5; bl&#xE5; resept\n+Retinoider og graviditet\n Interaksjonsdata fra DMP\n St&#xF8;tteinformasjon i interaksjonene\n@@ -712,28 +713,25 @@\n Nyheter\n Se alle nyheter\n-Nytt om legemidler nr. 15 2026\n+Benerva 300 mg tabletter tilbakekalles\n Publisert:\n-15.12.2026\n-Zopiklon p&#xE5; negativlista fra 1. januar 2027\n+21.12.2026\n+Ny ordning for lager og distribusjon av vaksiner\n Publisert:\n-14.12.2026\n-Forh&#xE5;ndsgodkjent refusjon for kvinner med overgangsplager\n+18.12.2026\n+Oppdatert regulatorisk veileder for kliniske utpr&#xF8;vinger av medisinsk utstyr\n Publisert:\n-30.10.2026\n+18.12.2026\n+Norge bruker minst antibiotika til matproduserende dyr i Europa\n+Publisert:\n+17.12.2026\n+Utvikler du KI eller programvare som medisinsk utstyr?\n... (22 more diff lines truncated)",
+    "reviewed": false
+  },
+  {
+    "code": "IE",
+    "country": "Ireland",
+    "detected": "2026-12-21 21:34 UTC",
+    "classification": "substantive",
+    "ai_triaged": false,
+    "ai_note_draft": "AI triage unavailable — routed to reviewer by default. Review the diff and the official source directly.",
+    "diff_excerpt": "--- previous\n+++ current\n@@ -271,4 +271,8 @@\n Safety notices\n View all\n+Medicines for human use\n+Direct healthcare professional communication (DHPC)\n+Mounjaro (tirzepatide) – New contraceptive measures for women using oral contraceptives\n+16/12/26\n Medical devices\n Summary of field safety notices (FSN)\n@@ -279,10 +283,9 @@\n Cosmetic Safety Gate alerts impacting the Irish market - November 2026\n 10/12/26\n-Medicines for human use\n-Pharmacovigilance risk assessment committee (PRAC)\n-PRAC meeting highlights 23-26 November 2026\n-27/11/26\n News\n View all\n+Public health update\n+Getting festive season ready: Don't forget your medicines and medical devices\n+18/12/2026\n Public health update\n EMA Committee for Medicinal Products for Human Use – Meeting Highlights – December 2026\n@@ -291,7 +294,4 @@\n HPRA urges consumers to buy cosmetic products from trusted sources this Christmas\n 11/12/2026\n-Public health update\n-17 percent reduction in sales of veterinary antimicrobials in 2025\n-18/11/2026\n Homepage link\n My Alerts",
+    "reviewed": false
+  },
+  {
+    "code": "BE",
+    "country": "Belgium",
+    "detected": "2026-12-21 21:34 UTC",
+    "classification": "substantive",
+    "ai_triaged": false,
+    "ai_note_draft": "AI triage unavailable — routed to reviewer by default. Review the diff and the official source directly.",
+    "diff_excerpt": "--- previous\n+++ current\n@@ -23,4 +23,14 @@\n The FAMHP wishes you happy holidays and a wonderful 2027.\n News\n+Human body material donation in Belgium: declarations of explicit consent continue to decline in 2025\n+21/12/2026\n+The Orgadon annual report compiles key figures on human body material donation in Belgium since 2020. The 2025 data show that the number of deceased donors of human body material has remained stable, while the downward trend in the number of declarations of explicit consent continues.\n+Read more\n+about Human body material donation in Belgium: declarations of explicit consent continue to decline in 2025\n+Mandatory reporting of stock and sales data from 1 September 2027\n+16/12/2026\n+From 1 September 2027, the companies concerned, full-line wholesalers and pharmacies must report stock and sales data on important medicines for human use via the Stock Monitoring Tool in PharmaStatus. This will help the FAMHP to identify potential shortages sooner.\n+Read more\n+about Mandatory reporting of stock and sales data from 1 September 2027\n New EU pharmaceutical regulation and directive published on 3 December 2026\n 04/12/2026\n@@ -53,14 +63,4 @@\n Read more\n about Clinical Trial Information System: separate decision letters for clinical trial authorisations to be discontinued from 1 December 2026\n-The FAHMP contributes to the forward-looking evaluation of medicines through IncreaseNET\n-26/11/2026\n-The Federal Agency for Medicines and Health Products plays an active role in IncreaseNET, a project aimed at strengthening the capacity of the European Medicines Regulatory Network.\n-Read more\n-about The FAHMP contributes to the forward-looking evaluation of medicines through IncreaseNET\n-Karen Van Malderen elected Chair of the EMA’s Non-clinical Working Party\n-26/11/2026\n-Karen Van Malderen, a non-clinical assessor at the Federal Agency for Medicines and Health Products, has been elected Chair of the European Medicines Agency’s Non-clinical Working Party. Her term of office began on 1 November 2026.\n-Read more\n-about Karen Van Malderen elected Chair of the EMA’s Non-clinical Working Party\n All news\n Sperm donation file",
+    "reviewed": false
+  },
+  {
+    "code": "CH",
+    "country": "Switzerland",
+    "detected": "2026-12-21 21:34 UTC",
+    "classification": "substantive",
+    "ai_triaged": false,
+    "ai_note_draft": "AI triage unavailable — routed to reviewer by default. Review the diff and the official source directly.",
+    "diff_excerpt": "--- previous\n+++ current\n@@ -1,5 +1,4 @@\n Swissmedic – Swiss Agency for Therapeutic Products\n eGov portal (applications)\n-Swissmedic portal\n ElViS login\n Media\n@@ -151,4 +150,5 @@\n Simultaneous review of applications for authorisation of veterinary medicinal products by Swissmedic and the UK Veterinary Medicines Directorate (VMD)\n Marktüberwachung Tierarzneimittel\n+Swissmedic Medicines Expert Committees\n Complementary and herbal medicinal products\n Zulassung Komplementärarzneimittel\n@@ -277,5 +277,5 @@\n Questions on delimitation in veterinary health\n Focus on parenterals\n-Informationsplattform Abgrenzungsfragen Humanbereich\n+Information platform – Questions on delimitation\n Medicinal product information\n News & regulatory framework\n@@ -317,6 +317,6 @@\n Regulatory Systems Strengthening\n Tasks and responsibilities\n-Leitbild\n-Ziele\n+Guiding Principles\n+Objectives\n Organisation\n Institutsrat, Geschäftsleitung\n@@ -357,5 +357,4 @@\n Laboratories (OMCL)\n eGov portal (applications)\n-Swissmedic portal\n ElViS login\n Media\n@@ -369,54 +368,72 @@\n for therapeutic products you can trust\n What are you looking for?\n+17.12.2026\n... (119 more diff lines truncated)",
+    "reviewed": false
+  },
+  {
+    "code": "AT",
+    "country": "Austria",
+    "detected": "2026-12-21 21:34 UTC",
+    "classification": "substantive",
+    "ai_triaged": false,
+    "ai_note_draft": "AI triage unavailable — routed to reviewer by default. Review the diff and the official source directly.",
+    "diff_excerpt": "--- previous\n+++ current\n@@ -187,4 +187,24 @@\n BASG begrüßt Veröffentlichung neuer EU-Arzneimittelgesetzgebung\n Weiterlesen\n+Scottopect - Gelee\n+Neu\n+Rückruf\n+|\n+Humanarzneimittel\n+|\n+21.12.2026\n+Rückruf aufgrund Beendigung des laufenden Stabilitätsprogramms\n+Scottopect - Gelee\n+Weiterlesen\n+European Sperm Bank ApS – Spender: 45115/Sandor\n+Neu\n+Sicherheitsinformation\n+|\n+Blut & Gewebe\n+|\n+21.12.2026\n+Die Spendergameten wurden permanent gesperrt.\n+European Sperm Bank ApS – Spender: 45115/Sandor\n+Weiterlesen\n European Sperm Bank ApS – Spender: 28729/Lorentin\n Neu\n@@ -264,18 +284,4 @@\n Aktuelles aus dem Meeting vom 14.09.-17.09.2026 zu Neuzulassungen, Indikationserweiterungen, neu veröffentlichten EPAR's und kürzlich gestarteten Verfahren.\n CHMP Meeting Highlights September 2026\n-Weiterlesen\n-Hinweis zur Anmeldung im eService-Portal nach dem Portal-Update\n-Wartungsarbeiten\n-|\n-06.11.2026\n-Nach dem Update des eService-Portals kann es in Einzelfällen vorkommen, dass die Anmeldemaske nicht vollständig dargestellt wird und die Felder für Benutzername und Kennwort nicht sichtbar sind. Informationen zur Fehlerbehebung finden Sie unten.\n-Hinweis zur Anmeldung im eService-Portal nach dem Portal-Update\n-Weiterlesen\n-Aktualisierung des Q&A Dokuments zu Nitrosaminen\n-Kurzmeldungen\n... (6 more diff lines truncated)",
+    "reviewed": false
+  },
+  {
+    "code": "GR",
+    "country": "Greece",
+    "detected": "2026-12-21 21:33 UTC",
+    "classification": "substantive",
+    "ai_triaged": false,
+    "ai_note_draft": "AI triage unavailable — routed to reviewer by default. Review the diff and the official source directly.",
+    "diff_excerpt": "--- previous\n+++ current\n@@ -203,48 +203,57 @@\n Τελευταίες ενημερώσεις\n Τελευταίες ενημερώσεις\n-Απαγόρευση κυκλοφορίας του προϊόντος CENTRUM KIDS GUMMIES ΦΡΑΟΥΛΑ ΚΑΙ ΒΑΤΟΜΟΥΡΟ της εταιρείας HALEON ΕΛΛΑΣ ΜΟΝΟΠΡΟΣΩΠΗ ΑΝΩΝΥΜΗ ΕΤΑΙΡΕΙΑ\n+Ανατιμολόγηση 2026 : Διαδικτυακή Εφαρμογή – Ηλεκτρονική Υποβολή Φύλλων Έρευνας Διαδικτυακή Εφαρμογή\n+21 Δεκεμβρίου 2026\n+Ανακοινώσεις τιμολόγησης φαρμάκων\n+21 Δεκ 2026\n+Απαγόρευση διάθεσης και διακίνησης του προϊόντος BODERM CROTAMITON PLUS BODY LOTION\n+21 Δεκεμβρίου 2026\n+Καλλυντικά\n+Ανακλήσεις καλλυντικών\n+21 Δεκ 2026\n+Ανάκληση των παρτίδων 252264, 252266, 252268, 252270, 261171, 261173, 261175 του φαρμακευτικού προϊόντος EZIXIN NASPR.SOL 22MCG/DOSE FLx10 ML (225 DOSES).\n+21 Δεκεμβρίου 2026\n+Φάρμακα\n+Επαγγελματίες Υγείας\n+Φάρμακα\n+Ανακλήσεις φαρμάκων ανθρώπινης χρήσης\n+Ανακλήσεις παρτίδων φαρμάκων\n+21 Δεκ 2026\n+Ανάκληση των παρτίδων του συνημμένου πίνακα, του Ιατροτεχνολογικού προϊόντος, MDD Class IIb, Olympus-Electrosurgical Snares SD, MA, MAJ series (επαναχρησιμοποιούμενων ηλεκτροχειρουργικών βρόχων)\n+18 Δεκεμβρίου 2026\n+Επαγγελματίες Υγείας\n+Ιατροτεχνολογικά\n+Ανακλήσεις ιατροτεχνολογικών\n+18 Δεκ 2026\n+Ενημέρωση Συναλλασσομένων &#038; Εξωτερικών Φορέων\n+18 Δεκεμβρίου 2026\n+Οργανισμός\n+Ανακοινώσεις οργανισμού\n+18 Δεκ 2026\n+Mounjaro (τιρζεπατίδη) &#8211; Απευθείας επικοινωνία προς επαγγελματίες υγείας\n+16 Δεκεμβρίου 2026\n+Φαρμακοεπαγρύπνηση\n+Ανακοινώσεις Ασφάλειας\n+Επαγγελματίες Υγείας\n+Φάρμακα\n... (69 more diff lines truncated)",
+    "reviewed": false
+  },
+  {
+    "code": "PT",
+    "country": "Portugal",
+    "detected": "2026-12-21 21:33 UTC",
+    "classification": "substantive",
+    "ai_triaged": false,
+    "ai_note_draft": "AI triage unavailable — routed to reviewer by default. Review the diff and the official source directly.",
+    "diff_excerpt": "--- previous\n+++ current\n@@ -908,18 +908,21 @@\n Agenda\n Notícias\n-14 dez 2026\n-Ezmekly (mirdametinib): deferimento do pedido de avaliação de financiamento público\n-Notícias\n-11 dez 2026\n-Novas infografias sobre dispositivos médicos apoiam a compreensão de aspetos regulamentares\n-Agenda\n-03 dez 2026\n-Manhãs Informativas \"Implementação Nacional de Materiais Educacionais\": apresentação disponível\n-Notícias\n-10 dez 2026\n-Elucirem (gadopiclenol): avaliação de financiamento público\n-Notícias\n-07 dez 2026\n+21 dez 2026\n+Leqembi (Lecanemab): Indeferimento do pedido de avaliação de financiamento público\n+Notícias\n+21 dez 2026\n+Kisunla (Donanemab): Indeferimento de pedido de avaliação de financiamento público\n+Notícias\n+19 dez 2026\n+Infarmed conclui a sua primeira Avaliação Clínica Conjunta europeia como avaliador principal\n+Notícias\n+18 dez 2026\n Aceda à mais recente edição da Infarmed Newsletter\n+Notícias\n+18 dez 2026\n+Boas Festas!\n+Alertas\n+15 dez 2026\n+Levantamento da suspensão de fabrico das soluções estéreis do fabricante Sterisets Manufacturing, S.A.\n Alertas\n 03 dez 2026\n@@ -934,22 +937,19 @@\n 19 nov 2026\n Recolha de lotes do medicamento Entecavir Viatris\n... (118 more diff lines truncated)",
+    "reviewed": false
+  },
+  {
+    "code": "IT",
+    "country": "Italy",
+    "detected": "2026-12-21 21:33 UTC",
+    "classification": "substantive",
+    "ai_triaged": false,
+    "ai_note_draft": "AI triage unavailable — routed to reviewer by default. Review the diff and the official source directly.",
+    "diff_excerpt": "--- previous\n+++ current\n@@ -192,40 +192,40 @@\n Aggregatore Risorse\n In evidenza\n+21 dic 2026\n+Accesso precoce al farmaco e uso off-label\n+Accesso precoce al daraxonrasib (legge 648/1996): chiarimenti relativi al test sullo stato mutazionale RAS\n+Potrà essere effettuato anche dopo l'avvio del trattamento e consentirà l’acquisizione di ulteriori evidenze nella pratica clinica utili a migliorare nel futuro la qualità delle cure.\n+17 dic 2026\n+Comunicati Stampa\n+Il CdA AIFA approva la rimborsabilità di tre farmaci orfani, due equivalenti e nuove estensioni di indicazione terapeutica in oncologia e in diverse aree specialistiche\n+Via libera a trattamenti per tumori a polmone, mammella, testa-collo, ovaio, rinofaringe e cute, oltre a terapie per tumori rari, angioedema ereditario, patologie cardiovascolari, emofilia A, malattie respiratorie e oculari.\n 03 dic 2026\n Comunicati Stampa\n Tumore del pancreas: via libera al daraxonrasib a carico del Servizio sanitario nazionale\n Si è perfezionato, con l’inserimento del daraxonrasib nell’elenco dei medicinali erogabili ai sensi della legge 648/1996, il percorso di accesso precoce al farmaco innovativo per il trattamento dell’adenocarcinoma pancreatico metastatico.\n-02 dic 2026\n-Comunicati Stampa\n-Esiti CdA AIFA 30 novembre: revisione del Prontuario Farmaceutico Nazionale per il 2026\n-Nella seduta del 30 novembre, il Consiglio di Amministrazione dell’AIFA ha approvato l’aggiornamento del Prontuario Farmaceutico Nazionale, secondo quanto previsto dalla Legge di bilancio 2026 (Legge 30 dicembre 2025, n. 199), con efficacia dei provvedimenti dal 1° gennaio dell'anno successivo.\n 23 nov 2026\n Comunicati Stampa\n L’App AIFA Medicinali si rinnova\n Gestione dei farmaci più semplice, promemoria ancora più personalizzati, possibilità di condividere le informazioni con familiari e caregiver e accesso diretto ai contenuti ufficiali dell’Agenzia: la versione aggiornata dell’App AIFA Medicinali introduce nuove funzionalità e miglioramenti, pensati per rendere l’esperienza di utilizzo più intuitiva, completa e flessibile e semplificare la gestione dei farmaci e delle informazioni.\n+Aggregatore Risorse\n+Notizie\n 19 nov 2026\n Comunicati Stampa\n Il CdA AIFA approva la rimborsabilità di un farmaco orfano per una malattia renale, di 3 nuove molecole, di 5 estensioni di indicazione terapeutica e di 2 equivalenti\n-Via libera a trattamenti per nefropatie rare, angioedema ereditario, asma severo, sintomi correlati alle terapie oncologiche ed estensioni pediatriche e infettivologiche.\n-Aggregatore Risorse\n-Notizie\n-11 dic 2026\n-L'agenzia\n-Manutenzione Straordinaria dei Servizi Online di AIFA\n-10 dic 2026\n-Ispezioni di Farmacovigilanza\n-Pubblicato il Rapporto sull'attività ispettiva GVP 2025\n-09 dic 2026\n... (65 more diff lines truncated)",
+    "reviewed": false
+  },
+  {
+    "code": "ES",
+    "country": "Spain",
+    "detected": "2026-12-21 21:33 UTC",
+    "classification": "substantive",
+    "ai_triaged": false,
+    "ai_note_draft": "AI triage unavailable — routed to reviewer by default. Review the diff and the official source directly.",
+    "diff_excerpt": "--- previous\n+++ current\n@@ -163,4 +163,5 @@\n Encuesta bienal de la Agencia para conocer la satisfacción con nuestros servicios\n Ir a la encuesta\n+-->\n Cambios en formatos de antibióticos\n Consulta esta actualización importante\n@@ -171,20 +172,22 @@\n ¿Quiénes somos?\n Conócenos\n+La EMA nomina a María Jesús Lamas Díaz como su nueva directora ejecutiva\n+'\n Última información\n+Productos sanitarios\n+21/12/2026\n+La AEMPS informa del cese de comercialización y retirada del mercado de determinados lotes de pruebas rápidas de uso profesional Multidrog® para la detección de drogas en saliva\n+Productos sanitarios\n+21/12/2026\n+La AEMPS publica su primer Informe Anual de Vigilancia de Productos Sanitarios, con un aumento del 13 % de los incidentes notificados en 2025\n+Medicamentos de uso humano\n+18/12/2026\n+La AEMPS informa de la implementación de la primera fase de la información electrónica de producto (ePI) en la UE\n+Medicamentos de uso humano\n+22/12/2026\n+La AEMPS actualiza la HIGEA (Herramienta de Información Farmacogenómica)\n Medicamentos veterinarios\n-11/12/2026\n-Reunión del Comité de Medicamentos Veterinarios de diciembre de 2026\n-Medicamentos de uso humano\n-11/12/2026\n-Reunión del Comité de Medicamentos de Uso Humano de diciembre de 2026\n-Medicamentos de uso humano\n-10/12/2026\n-La AEMPS participa en la conferencia de clausura del proyecto CHESSMEN en Lisboa\n-Productos sanitarios\n-09/12/2026\n-El Consejo de la UE respalda el texto de compromiso para simplificar los reglamentos de productos sanitarios e impulsar la competitividad y la innovación\n-Boletines CHMP\n-09/12/2026\n... (5 more diff lines truncated)",
+    "reviewed": false
+  },
+  {
+    "code": "ID",
+    "country": "Indonesia",
+    "detected": "2026-12-21 21:33 UTC",
+    "classification": "substantive",
+    "ai_triaged": false,
+    "ai_note_draft": "AI triage unavailable — routed to reviewer by default. Review the diff and the official source directly.",
+    "diff_excerpt": "--- previous\n+++ current\n@@ -80,83 +80,83 @@\n Lihat semua\n 26-11-2026 / 18:56\n-8814 kali\n+9390 kali\n Hasil Evaluasi dan Tindak Lanjut Penolakan Merica Bubuk dan Biji Kopi Indonesia oleh Otoritas di Taiwan...\n 21-11-2026 / 00:16\n-56269 kali\n+57260 kali\n Penolakan Produk Merica Bubuk Indonesia oleh Otoritas di Taiwan...\n 03-11-2026 / 17:22\n-3954 kali\n+4236 kali\n BPOM Telusuri Dugaan Penggunaan Insektisida pada Ikan Asin, Imbau Masyarakat Waspadai Pangan yang Tidak Aman...\n 03-11-2026 / 17:17\n-8038 kali\n+8589 kali\n Produk Bahan Tambahan Pangan Pemanis Alami Stevia...\n 20-10-2026 / 01:33\n-4214 kali\n+4583 kali\n Kewaspadaan Terhadap Layanan dan Produk Terapi Sel dan Gen yang Tidak Sesuai Ketentuan...\n 26-02-2026 / 00:44\n-9305 kali\n+9558 kali\n Pemberitaan Perjanjian Perdagangan Resiprokal Indonesia-Amerika Serikat terkait Produk Farmasi...\n 30-01-2026 / 19:03\n-9095 kali\n+9365 kali\n Penipuan Permintaan Pembayaran PNBP pada Layanan IP CPPOB melalui WhatsApp...\n 14-01-2026 / 17:53\n-117843 kali\n+121399 kali\n Penarikan Produk Formula Bayi Impor...\n 07-11-2025 / 16:38\n-16052 kali\n+16406 kali\n Peredaran Hong Thai Brand Herb Inhaler Formula 2 Tanpa Izin Edar pada E Commerce dan Media Sosial...\n... (158 more diff lines truncated)",
+    "reviewed": false
+  },
+  {
+    "code": "ZA",
+    "country": "South Africa",
+    "detected": "2026-12-21 21:33 UTC",
+    "classification": "substantive",
+    "ai_triaged": false,
+    "ai_note_draft": "AI triage unavailable — routed to reviewer by default. Review the diff and the official source directly.",
+    "diff_excerpt": "--- previous\n+++ current\n@@ -1,3 +1,6 @@\n SAHPRA - South African Health Products Regulatory Authority\n+Covid-19\n+|\n+Subscribe\n Subscribe\n About us\n@@ -301,8 +304,8 @@\n Whistleblower/Non-Compliance Reporting\n Recalls Reporting\n-SAHPRA Traceability Readiness\n-Assessment Survey\n-Complete the survey today\n-Survey Invitation\n+Office Closure for the\n+Festive Season\n+Find out more\n+Notice\n Building a skilled regulatory workforce\n to help keep patients safe",
+    "reviewed": false
+  },
+  {
+    "code": "BR",
+    "country": "Brazil",
+    "detected": "2026-12-21 21:33 UTC",
+    "classification": "substantive",
+    "ai_triaged": false,
+    "ai_note_draft": "AI triage unavailable — routed to reviewer by default. Review the diff and the official source directly.",
+    "diff_excerpt": "--- previous\n+++ current\n@@ -21,21 +21,21 @@\n 2\n Português (Brasil)\n-REGISTRO\n-Anvisa aprova novo medicamento para hemofilia A\n-Produto é destinado a pacientes de todas as faixas etárias e oferece esquema flexível de aplicação subcutânea\n+FISCALIZAÇÃO\n+Produtos para limpeza irregulares são suspensos\n+Stop Mofo e Vulcão Poderoso não devem ser usados\n MEDICAMENTOS\n-Anvisa autoriza ampliação de uso de medicamentos para pacientes pediátricos\n-Agência também aprovou ampliação de uso de produto para o tratamento de mieloma múltiplo\n+Anvisa aprova ampliação de uso de medicamentos para pacientes pediátricos\n+Produtos são indicados para crianças com hemofilia e lúpus\n CHECAGEM DE FATOS\n Encontre informações oficiais para esclarecer boatos e notícias falsas sobre vigilância sanitária\n-FISCALIZAÇÃO\n-Anvisa determina apreensão de toxina botulínica falsificada\n-Lotes de ácido hialurônico sem registro também devem ser recolhidos\n-PARTICIPAÇÃO POPULAR\n-Anvisa amplia prazo para contribuições à consulta pública sobre Sandbox Regulatório\n-Prorrogação de 90 dias busca ampliar o alcance da consulta e estimular a participação social\n-REGULAÇÃO\n-Anvisa abre consulta sobre boas práticas em células humanas para uso terapêutico e pesquisa clínica\n-Ação visa coletar informações sobre impactos regulatórios das alterações propostas na revisão da RDC 836/2023\n+CUIDADO\n+O que dezembro, questões climáticas e protetor solar têm a ver com sua saúde?\n+É hora de prevenir o câncer de pele\n+ESTUDO CLÍNICO\n+Anvisa autoriza estudo de fase 3 do Elevidys para distrofia muscular de Duchenne\n+Empresa poderá recrutar até 10 pacientes no Brasil. Medicamento segue sem registro no país\n+REGULAMENTAÇÃO\n+Anvisa atualiza Agenda Regulatória e inclui 23 novos temas para 2027\n+Novos temas incluem reavaliação de agrotóxicos, prebióticos e requisitos sanitários para estabelecimento de educação infantil\n Mais notícias\n Mais serviços",
+    "reviewed": false
+  },
+  {
+    "code": "TH",
+    "country": "Thailand",
+    "detected": "2026-12-21 21:33 UTC",
+    "classification": "substantive",
+    "ai_triaged": false,
+    "ai_note_draft": "AI triage unavailable — routed to reviewer by default. Review the diff and the official source directly.",
+    "diff_excerpt": "--- previous\n+++ current\n@@ -126,15 +126,15 @@\n ค้นหา\n ข่าวสาร อย.\n-16 ต.ค. 69\n-อย. เตือนซื้อขนมออนไลน์ไม่ทราบที่มา ย้ำอ่านฉลาก เช็กเลข อย. ก่อนซื้อ\n-อย. เตือนประชาชนระวังการซื้อขนมผ่านช่องทางออนไลน์ หลังมีรายงานผู้ป่วย 3 ราย รวมเด็กวัย 2 ขวบ มีอาการผิดปกติหลังรับประทานขนมที่สงสัยว่าอาจมีส่วนผสมของกัญชา และไม่มีชื่อหรือยี่ห้อบนบรรจุภัณฑ์ ย้ำก่อนซื้อขนมทางออนไลน์ต้องตรวจสอบเลข อย. และฉลากภาษาไทย เลือกซื้อจากแหล่งที่น่าเชื่อถือ ขณะนี้เร่งตรวจสอบผลิตภัณฑ์ดังกล่าว หากพบการกระทำผิดจะดำเนินการตามกฎหมายอย่างเคร่งครัด\n-อ่านเพิ่มเติม →\n-14 ต.ค. 69\n-อย. ยกระดับความมั่นคงของยาเสพติดทางการแพทย์ ชี้แจงแผนความพร้อมใช้และความเพียงพอ “Methadone concentrate solution” ประจำปีงบประมาณ 2570 มั่นใจระบบซัพพลายเชนใหม่พร้อมส่งยาได้ต่อเนื่อง ไม่ขาดคราว\n-วันที่ 14 ตุลาคม 2569 สำนักงานคณะกรรมการอาหารและยา (อย.) เปิดฉากประชุมเร่งด่วนผ่านระบบ Zoom ร่วมกับสถาบันบำบัดรักษาและฟื้นฟูผู้ติดยาเสพติดแห่งชาติบรมราชชนนี (สบยช.) กรมการแพทย์ และสถานพยาบาลทั่วประเทศ มุ่งชี้แจงแนวทางการบริหารจัดการและเดินหน้าแผนสร้างความมั่นคง ยืนยันความพร้อมใช้และปริมาณที่เพียงพอของยา Methadone concentrate solution ตลอดปีงบประมาณ พ.ศ. 2570\n-อ่านเพิ่มเติม →\n-08 ต.ค. 69\n-อย. และสถานเอกอัครราชทูตเดนมาร์ก ประชุมแลกเปลี่ยนแนวทาง ยกระดับงานกำกับดูแลด้วยเทคโนโลยีดิจิทัล\n-อย. และสถานเอกอัครราชทูตเดนมาร์กประจำประเทศไทย ประชุมแลกเปลี่ยนมุมมองด้านการพัฒนาระบบดิจิทัล การบริหารจัดการข้อมูล เพื่อให้การพัฒนากระบวนงานดิจิทัลมีประสิทธิภาพมากยิ่งขึ้น\n+18 ธ.ค. 69\n+อย. ส่งสุขปีใหม่ 2570 “Gift of Care &quot; มอบ 4 ของขวัญแห่งความห่วงใย เพื่อคนไทยสุขภาพดี เศรษฐกิจสุขภาพก้าวไกล\n+อย. ส่งสุขปีใหม่ 2570 ภายใต้แนวคิด “Gift of Care – ส่งมอบความสุขด้วยความห่วงใย” มอบ 4 ของขวัญเพื่อประชาชนและผู้ประกอบการ เปิดบริการ “ร้านยาใกล้ฉัน” เชื่อมโยงร้านยากว่า 16,000 แห่งทั่วประเทศ เปิดตัว AI Chatbot “น้อง อย.” ถามได้ เช็กได้ 24 ชั่วโมง ชวนมอบกระเช้าของขวัญ “ทางเลือกสุขภาพ” พร้อมเปิดบริการเต็มรูปแบบศูนย์ HEX และคลินิกอินฟลูเอนเซอร์ ชี้ทาง เชื่อมโอกาส ชูศักยภาพผู้ประกอบการไทย มุ่งสร้างสุขภาพที่ดีให้ประชาชน ควบคู่การขับเคลื่อนเศรษฐกิจสุขภาพของประเทศ\n+อ่านเพิ่มเติม →\n+18 ธ.ค. 69\n+อย. อัปสกิลครู อย.น้อย กทม. ปั้นเยาวชนรู้ทัน เลือกใช้ผลิตภัณฑ์สุขภาพปลอดภัย\n+อย. เดินหน้าเสริมศักยภาพครู อย.น้อย กรุงเทพมหานคร ภายใต้แนวคิด “Stronger to Impact” มุ่งยกระดับคุณภาพการดำเนินงานโรงเรียน อย.น้อย พร้อมแลกเปลี่ยนผลงานและแนวปฏิบัติที่ดี เพื่อพัฒนาเด็กและเยาวชนให้รอบรู้ด้านผลิตภัณฑ์สุขภาพ รู้เท่าทันสื่อ เลือกใช้อย่างปลอดภัย และขยายผลความรู้สู่ครอบครัวและชุมชนอย่างยั่งยืน\n+อ่านเพิ่มเติม →\n+09 ธ.ค. 69\n+อย. จัดประชุมชี้แจงการอนุญาตโฆษณาและปรับปรุงคู่มือประชาชนด้านอาหาร เตรียมพร้อมส่วนภูมิภาค รับ พ.ร.บ. อำนวยความสะดวกฯ พ.ศ. 2569 มุ่งสู่ระบบดิจิทัลเต็มรูปแบบ\n+อย. สสจ. ร่วมเตรียมความพร้อมการอนุญาตโฆษณาและปรับปรุงคู่มือประชาชนด้านอาหาร มุ่งสู่ระบบดิจิทัลเต็มรูปแบบ ยกระดับประสิทธิภาพการให้บริการภาครัฐที่โปร่งใสไร้เทา และอำนวยความสะดวกให้แก่ผู้ประกอบการและประชาชนทั้งในส่วนกลางและส่วนภูมิภาคได้อย่างยั่งยืน\n อ่านเพิ่มเติม →\n 10 ก.ย. 69\n@@ -181,4 +181,8 @@\n ประชาสัมพันธ์/ประกาศ/รับสมัคร\n ดูทั้งหมด →\n+ประกาศสำนักงานคณะกรรมการอาหารและยา เรื่อง การบริหารแผนงาน โครงการ และงบประมาณ ประจำปีงบประมาณ พ.ศ. 2570 ของกองทุนส่งเสริมวิทยาศาสตร์ วิจัยและนวัติกรรม ประเภททุนสนับสนุนงานมูลฐาน (Fundamental Fund: FF)\n+03 ธ.ค. 2569\n+ดูเนื้อหา\n+→\n ประกาศรายชื่อบุคลากรภาครัฐผู้มีสิทธิได้รับทุนจากเงินรายได้จากการดำเนินงานของสำนักงานคณะกรรมการอาหารและยา เพื่อศึกษาต่อในระดับที่สูงขึ้น (ในประเทศ) ประจำปีงบประมาณ พ.ศ.2569 (รอบที่ 2)\n 07 ส.ค. 2569\n@@ -191,8 +195,4 @@\n ประกาศรับสมัครคัดเลือกบุคลากรภาครัฐเพื่อรับทุนจากเงินรายได้ จากการดำเนินงานของสำนักงานคณะกรรมการอาหารและยาเพื่อศึกษาในระดับที่สูงขึ้น (ในประเทศ) ประจำปีงบประมาณ พ.ศ. 2569 (รอบที่ 2)\n... (18 more diff lines truncated)",
+    "reviewed": false
+  },
+  {
+    "code": "FR",
+    "country": "France",
+    "detected": "2026-12-21 21:33 UTC",
+    "classification": "substantive",
+    "ai_triaged": false,
+    "ai_note_draft": "AI triage unavailable — routed to reviewer by default. Review the diff and the official source directly.",
+    "diff_excerpt": "--- previous\n+++ current\n@@ -146,11 +146,16 @@\n Rapports d&#039;enquêtes de vigilance\n Publications scientifiques\n+Tensions en furosémide : nouveau point sur la situation\n L’ANSM publie des recommandations pour réduire le risque de soumission chimique\n-Furosémide 20 mg et 40 mg : nouveau point de situation\n Quétiapine LP 50 mg : des mesures de gestion pour faire face aux nouvelles tensions\n Contraception à base de désogestrel et risque de méningiome : questions-réponses\n A la une\n-L’ANSM publie des recommandations pour réduire le risque de soumission chimique\n+Tensions en furosémide : nouveau point sur la situation\n Dernières actualités\n+Publié le 07/10/2026\n+- Mis à jour le 17/12/2026\n+3ᵉ rapport de pharmacovigilance sur les aGLP-1 : persistance du mésusage associé à des complications graves et mise en évidence du risque d’interactions médicamenteuses\n+Surveillance\n+Contrôles\n Publié le 14/12/2026\n Infections respiratoires en hausse, la couverture des besoins en produits de santé hivernaux reste assurée\n@@ -162,61 +167,54 @@\n Disponibilité des produits de santé\n Médicaments\n-Publié le 10/12/2026\n-- Mis à jour le 11/12/2026\n-L’ANSM actualise les données de surveillance des dispositifs médicaux du traitement des prolapsus pelviens et de l’incontinence urinaire\n-Surveillance\n-Matériovigilance\n Plus d&#039;actualités\n Informations de sécurité\n-14/12/2026\n-INFORMATION AUX UTILISATEURS\n+21/12/2026\n+INFORMATION AUX UTILISATEURS\n+Dispositifs médicaux\n+Laveur désinfecteur – Reawash – Kluge & Fielitz GmbH\n+21/12/2026\n+RAPPEL DE PRODUIT\n+Dispositifs médicaux\n... (110 more diff lines truncated)",
+    "reviewed": false
+  },
+  {
+    "code": "DE",
+    "country": "Germany",
+    "detected": "2026-12-21 21:33 UTC",
+    "classification": "substantive",
+    "ai_triaged": false,
+    "ai_note_draft": "AI triage unavailable — routed to reviewer by default. Review the diff and the official source directly.",
+    "diff_excerpt": "--- previous\n+++ current\n@@ -773,4 +773,10 @@\n Information on medicinal products\n News\n+Graduated plan officer\n+Date:\n+2026.12.18\n+Topics:\n+Pharmakovigilanz\n+The Federal Institute for Medicines and Medical Devices (BfArM) has announced that, in January 2027, it will, in collaboration with the Paul Ehrlich Institute, send out a questionnaire entitled ‘Questionnaire on risk-based pharmacovigilance inspections’ to all holders of marketing authorisations, licences and registrations.\n FAST-EU\n : Accelerated assessment of substantial modifications introduced from 10 November 2026\n@@ -793,14 +799,4 @@\n Licensing\n “Bescheidmaske” for national translations in DC/MR procedures has been updated.\n-Latest information on the allocation of\n-EU\n-procedure numbers and time slots (08.09.2026)\n-Date:\n-2026.09.08\n-Topics:\n-Licensing\n-Update on allocation of\n-DCP\n-slots\n More news on the subject\n Clinical Trials",
+    "reviewed": false
+  },
+  {
+    "code": "NG",
+    "country": "Nigeria",
     "detected": "2026-12-15 10:46 UTC",
     "classification": "substantive",
     "ai_triaged": false,
@@ -4647,356 +4997,6 @@
     "ai_triaged": false,
     "ai_note_draft": "AI triage unavailable — routed to reviewer by default. Review the diff and the official source directly.",
     "diff_excerpt": "--- previous\n+++ current\n@@ -207,4 +207,10 @@\n Aggregatore Risorse\n Notizie\n+04 set 2026\n+Sicurezza dei farmaci\n+Aggiornamenti dal PRAC: riunione del 31 agosto – 3 settembre 2026\n+01 set 2026\n+Elenchi farmaci di classe A e H\n+Tabelle farmaci di classe A e H al 30/04/2026\n 28 ago 2026\n Farmaci innovativi\n@@ -219,10 +225,4 @@\n Autorizzazione dei farmaci\n Provvedimenti di classificazione C(nn): emissione senza preventiva approvazione delle misure aggiuntive di minimizzazione del rischio\n-07 ago 2026\n-L'agenzia\n-Innovatività terapeutica: precisazioni\n-06 ago 2026\n-Sicurezza dei farmaci\n-Nota Informativa Importante di Sicurezza (NIIS) su medicinali contenenti desogestrel ed etonogestrel\n Tutte le notizie\n Banca dati dei farmaci 2024",
-    "reviewed": false
-  },
-  {
-    "code": "ES",
-    "country": "Spain",
-    "detected": "2026-09-07 18:11 UTC",
-    "classification": "substantive",
-    "ai_triaged": false,
-    "ai_note_draft": "AI triage unavailable — routed to reviewer by default. Review the diff and the official source directly.",
-    "diff_excerpt": "--- previous\n+++ current\n@@ -178,18 +178,18 @@\n Última información\n Productos sanitarios\n-27/08/2026\n-La AEMPS informa de un posible fallo en la fijación interna de la batería en determinados dispositivos de comunicación aumentativa y alternativa TD Navio Midi y TD Navio Maxi\n-Productos sanitarios\n-27/08/2026\n-La AEMPS informa de un posible defecto de fabricación en la sonda intermitente uretral hidrofílica Onli\n-Medicamentos veterinarios\n-10/08/2026\n-La AEMPS publica una guía para facilitar la solicitud de los registros simplificados especiales para medicamentos veterinarios\n-Productos sanitarios\n-05/08/2026\n-La AEMPS informa del posible fallo en un componente eléctrico interno de determinados ventiladores Astral 100 y Astral 150\n-Medicamentos veterinarios\n-05/08/2026\n-La AEMPS informa de que los lotes de las vacunas veterinarias monovalentes frente a IBR, PIF y rabia requerirán de un certificado OBPR antes de su liberación y comercialización en España\n+04/09/2026\n+La AEMPS informa de un fallo en determinados respiradores Newport HT70 Plus y piezas de recambio PCBA\n+Boletines de Farmacovigilancia\n+04/09/2026\n+Boletín sobre Seguridad de Medicamentos de Uso Humano. Julio de 2026\n+Productos sanitarios\n+03/09/2026\n+La AEMPS informa de un riesgo de acceso no autorizado en el sistema Albert e-motion M25 de accionamiento adicional para sillas de ruedas\n+Cosméticos\n+03/09/2026\n+La AEMPS informa del cese de comercialización, retirada del mercado y recuperación de varios lotes de FluorKin infantil fresa enjuague bucal por contaminación microbiológica\n+Medicamentos de uso humano\n+02/09/2026\n+La AEMPS retira varios productos adelgazantes por contener sibutramina, un principio activo no autorizado en la UE por sus efectos adversos graves\n AEMPS\n 25/10/2023",
-    "reviewed": false
-  },
-  {
-    "code": "ZA",
-    "country": "South Africa",
-    "detected": "2026-09-07 18:11 UTC",
-    "classification": "substantive",
-    "ai_triaged": false,
-    "ai_note_draft": "AI triage unavailable — routed to reviewer by default. Review the diff and the official source directly.",
-    "diff_excerpt": "--- previous\n+++ current\n@@ -1,6 +1,3 @@\n SAHPRA - South African Health Products Regulatory Authority\n-Covid-19\n-|\n-Subscribe\n Subscribe\n About us",
-    "reviewed": false
-  },
-  {
-    "code": "BR",
-    "country": "Brazil",
-    "detected": "2026-09-07 18:11 UTC",
-    "classification": "substantive",
-    "ai_triaged": false,
-    "ai_note_draft": "AI triage unavailable — routed to reviewer by default. Review the diff and the official source directly.",
-    "diff_excerpt": "--- previous\n+++ current\n@@ -21,21 +21,21 @@\n 2\n Português (Brasil)\n-REGISTRO\n-Brasil é o primeiro país a aprovar medicamento para anemia hemolítica autoimune por anticorpos quentes\n-Medicamento teve análise prioritária pela Anvisa por ser destinado ao tratamento de uma doença rara\n-REGISTRO\n-Anvisa aprova novo medicamento para câncer colorretal metastático\n-Fruzaqla é indicado para pacientes adultos com câncer colorretal metastático previamente tratados\n+DICOL\n+Anvisa aprova análise otimizada para registro de sintéticos e semissintéticos\n+Projeto-piloto visa acelerar análise de registro de medicamentos sem reduzir rigor técnico\n+PESQUISA CLÍNICA\n+Anvisa autoriza estudo clínico da Fiocruz com vacina de mRNA para Covid\n+Vacina pode ser a primeira de produção nacional com uso de RNA mensageiro\n CHECAGEM DE FATOS\n Encontre informações oficiais para esclarecer boatos e notícias falsas sobre vigilância sanitária\n-REGULAÇÃO\n-Anvisa debate avanços e desafios das novas normas para fitoterápicos\n-Seminário apresentou as principais atualizações regulatórias e os desafios para o fortalecimento do mercado nacional desses medicamentos\n-REGISTRO\n-Anvisa aprova genéricos de anestésico para intubação e de medicamento ginecológico\n-Produtos inéditos tiveram o registro publicado nesta segunda-feira (31/8) no Diário Oficial da União\n-REGISTRO\n-Novo medicamento para nefropatia primária por imunoglobulina A é aprovado pela Anvisa\n-Produto é indicado para adultos em risco de progressão da doença\n+FISCALIZAÇÃO\n+Anvisa suspende fabricação de produtos de limpeza em unidade da Unilever\n+Medida preventiva não determina o recolhimento dos produtos já disponíveis no mercado. Fiscalização não identificou contaminação em lotes já produzidos\n+COOPERAÇÃO INTERNACIONAL\n+México reconhece decisões regulatórias da Anvisa e cria procedimento simplificado para registro de medicamentos\n+Cooperação entre as agências vem sendo desenvolvida há mais de duas décadas\n+FISCALIZAÇÃO\n+Anvisa determina interdição cautelar de água mineral da marca Vitoriosa\n+Teste apresentou resultado insatisfatório, com detecção de coliformes totais\n Mais notícias\n Mais serviços",
-    "reviewed": false
-  },
-  {
-    "code": "FR",
-    "country": "France",
-    "detected": "2026-09-07 18:10 UTC",
-    "classification": "substantive",
-    "ai_triaged": false,
-    "ai_note_draft": "AI triage unavailable — routed to reviewer by default. Review the diff and the official source directly.",
-    "diff_excerpt": "--- previous\n+++ current\n@@ -160,5 +160,5 @@\n Contrôles\n Publié le 21/11/2025\n-- Mis à jour le 26/08/2026\n+- Mis à jour le 07/09/2026\n Allonger la durée de conservation des médicaments dans un objectif de réduction du gaspillage et de la pollution\n Bon usage\n@@ -170,54 +170,55 @@\n Plus d&#039;actualités\n Informations de sécurité\n-31/08/2026\n-INFORMATION AUX UTILISATEURS\n-Dispositifs médicaux\n-Ventilateur d&#039;anesthésie – Systèmes d’anesthésie Aisys et AisysCS2 – GE Healthcare / Datex-Ohmeda\n-31/08/2026\n+07/09/2026\n+RAPPEL DE PRODUIT\n+Dispositifs médicaux\n+Endoprothèse Gore Viabahn à revêtement bioactif à l’héparine / Propaten – Gore\n+07/09/2026\n INFORMATION AUX UTILISATEURS\n Dispositifs médicaux de diagnostic in vitro\n-Bactériologie – Automates DxU 840m Iris, DxU 850m Iris, IQ200 Elite, IQ200 Select, IQ200 Sprint – Beckman Coulter\n-31/08/2026\n-RAPPEL DE PRODUIT\n+Biochimie – Réactif Atellica CH Revised C-Reactive Protein (RCRP) – Siemens Healthcare Diagnostics\n+07/09/2026\n+RAPPEL DE PRODUIT\n+Dispositifs médicaux\n+Dispositif d’irrigation/aspiration StrykeFlow PS et tubulures Atho – Stryker\n+09/03/2026\n+- MIS À JOUR LE 07/09/2026\n+RAPPEL DE PRODUIT\n+Dispositifs médicaux\n+Chirurgie assistée par ordinateur – Instruments da Vinci S et Si réutilisables à mâchoires – Intuitive Surgical\n+13/01/2025\n+- MIS À JOUR LE 07/09/2026\n+RAPPEL DE PRODUIT\n... (72 more diff lines truncated)",
-    "reviewed": false
-  },
-  {
-    "code": "DE",
-    "country": "Germany",
-    "detected": "2026-09-07 18:10 UTC",
-    "classification": "substantive",
-    "ai_triaged": false,
-    "ai_note_draft": "AI triage unavailable — routed to reviewer by default. Review the diff and the official source directly.",
-    "diff_excerpt": "--- previous\n+++ current\n@@ -763,4 +763,20 @@\n Information on medicinal products\n News\n+Latest information on the allocation of\n+EU\n+procedure numbers and time slots (01.09.2026)\n+Date:\n+2026.09.01\n+Topics:\n+Licensing\n+Update on allocation of\n+DCP\n+slots\n+National Licensing Procedures\n+Date:\n+2026.09.01\n+Topics:\n+Licensing\n+Guide to the Submission of Applications for Marketing Authorisation of Medicinal Products\n Submission of Variations\n Date:\n@@ -769,28 +785,4 @@\n Licensing\n Submission of Variations\n-Pharmacovigilance Risk Assessment Committee (\n-PRAC\n-)\n-Date:\n-2026.06.18\n-Topics:\n-Arzneimittelsicherheit\n-Pharmakovigilanz\n-The European Medicines Agency's (\n-EMA\n-) Pharmacovigilance Risk Assessment Committee is responsible for assessing and monitoring safety issues for human medicines; it is the successor to the Pharmacovigilance Working Party (\n-PhVWP\n-) of the Committee for Medicinal Products for Human Use (\n-CHMP\n... (12 more diff lines truncated)",
-    "reviewed": false
-  },
-  {
-    "code": "NG",
-    "country": "Nigeria",
-    "detected": "2026-08-31 19:33 UTC",
-    "classification": "substantive",
-    "ai_triaged": false,
-    "ai_note_draft": "AI triage unavailable — routed to reviewer by default. Review the diff and the official source directly.",
-    "diff_excerpt": "--- previous\n+++ current\n@@ -130,6 +130,6 @@\n August 19, 2026\n Public Alert No. 041/2026 &#8211; Alert on Suspected Counterfeit ORACIRE+ Toothpaste\n-August 13, 2026\n-Regulatory Clarification on Deleject Disposable Needle Public Alert No. 042/2026\n+August 18, 2026\n+Public Alert No: 039/2026 – Alert on the Risk of Drug Poisoning Associated with Concurrent Use of Gabapentinoids and Other&hellip;\n See More\n Edit Content",
-    "reviewed": false
-  },
-  {
-    "code": "TZ",
-    "country": "Tanzania",
-    "detected": "2026-08-31 19:33 UTC",
-    "classification": "substantive",
-    "ai_triaged": false,
-    "ai_note_draft": "AI triage unavailable — routed to reviewer by default. Review the diff and the official source directly.",
-    "diff_excerpt": "--- previous\n+++ current\n@@ -54,5 +54,4 @@\n Guidance\n Import and Export Control\n-Registered Premises\n Promotion of Domestic Pharmaceutical Manufacturers\n List of Authorized Inspectors\n@@ -67,5 +66,4 @@\n Public GMP Inspection Reports\n Disposal of Unfit Products\n-List of TMDA Registered Importing Wholesalers for the Year 2025/26\n Clinical Trials and Pharmacovigilance\n Section Profile\n@@ -162,5 +160,4 @@\n TMDA Presentations\n 20 Years Report\n-MOU\n Whistleblowing Policy\n Weekly Surveillance Report\n@@ -195,25 +192,9 @@\n Western Zone\n Tobacco\n-A farewell ceremony for the outgoing Ministerial Advisory Board (MAB) was held on 14 August 2026 in Arusha, immediately following the conclusion of the Board’s Ordinary Meeting. The ceremony marked the end of the Board’s tenure and recognized its contribution to strengthening TMDA’s governance and regulatory mandate.\n-A farewell ceremony for the outgoing Ministerial Advisory Board (MAB) was held on 14 August 2026 in Arusha, immediately following the conclusion of the Board’s Ordinary Meeting. The ceremony marked the end of the Board’s tenure and recognized its contribution to strengthening TMDA’s governance and regulatory mandate.\n-A farewell ceremony for the outgoing Ministerial Advisory Board (MAB) was held on 14 August 2026 in Arusha, featuring memorable moments of appreciation, farewell remarks and recognition of the Board’s contribution to TMDA.\n-A farewell ceremony for the outgoing Ministerial Advisory Board (MAB) was held on 14 August 2026 in Arusha, featuring memorable moments of appreciation, farewell remarks and recognition of the Board’s contribution to TMDA.\n-The Office of the Treasury Registrar conducted a performance evaluation of the outgoing Managerial Advisory Board (MAB) at TMDA offices in Arusha on 14 August 2026, during the final day of the Board’s Ordinary Meeting.\n-The Ministerial Advisory Board (MAB) holds a regular meeting in Dar es Salaam on 13th August 2026 to discuss regulatory matters\n-The Ministerial Advisory Board (MAB) holds a regular meeting in Dar es Salaam on 13th August 2026 to discuss regulatory matters\n-On 12 August 2026 in Arusha, the Chairman of the Management Advisory Board (MAB), Mr. Eric Shitindi, handed over the Authority’s new Strategic Plan to TMDA Director General, Dr. Adam Fimbo. The Plan, covering 2026/27–2030/31, provides strategic direction for strengthening institutional performance and advancing TMDA’s regulatory mandate.\n-On 12 August 2026, TMDA held a meeting with the Danish Medicines Agency (DKMA) at TMDA’s Arusha Office to establish a strategic partnership aimed at strengthening institutional capacity, advancing regulatory cooperation, and enhancing bilateral relations between the two regulatory authorities.\n-On 12 August 2026, the TMDA held a meeting with the Danish Medicines Agency (DKMA) at Arusha Office to establish a strategic partnership aimed at strengthening institutional capacity, advancing regulatory cooperation, and enhancing bilateral relations between the two regulatory authorities.\n-On 12 August 2026, TMDA held a meeting with the Danish Medicines Agency (DKMA) at TMDA’s Arusha Office to establish a strategic partnership aimed at strengthening institutional capacity, advancing regulatory cooperation, and enhancing bilateral relations between the two regulatory authorities.\n-The MAB Technical and Legal Committee in one of its regular meetings held on 11th August, 2026 in Arusha.\n-The MAB Technical and Legal Committee in one of its regular meetings held on 11th August, 2026 in Arusha.\n-The MAB Audit and Risk Management Committee in one of its regular meetings held on 7th August, 2026 in Arusha.\n-The MAB Audit and Risk Management Committee in one of its regular meetings held on 7th August, 2026 in Arusha.\n-TMDA Director General, Dr. Adam Fimbo, on 7 August 2026 met with staff\n-from the Directorate of Medical Devices and Diagnostics to listen to\n... (111 more diff lines truncated)",
-    "reviewed": false
-  },
-  {
-    "code": "KE",
-    "country": "Kenya",
-    "detected": "2026-08-31 19:32 UTC",
-    "classification": "substantive",
-    "ai_triaged": false,
-    "ai_note_draft": "AI triage unavailable — routed to reviewer by default. Review the diff and the official source directly.",
-    "diff_excerpt": "--- previous\n+++ current\n@@ -249,5 +249,5 @@\n Accessibility Statement\n web.pharmacyboardkenya.org\n-August 24, 2026\n+August 31, 2026\n Compliance status\n We firmly believe that the internet should be available and accessible to anyone, and are committed to providing a website that is accessible to the widest possible audience,",
-    "reviewed": false
-  },
-  {
-    "code": "JO",
-    "country": "Jordan",
-    "detected": "2026-08-31 19:32 UTC",
-    "classification": "substantive",
-    "ai_triaged": false,
-    "ai_note_draft": "AI triage unavailable — routed to reviewer by default. Review the diff and the official source directly.",
-    "diff_excerpt": "--- previous\n+++ current\n@@ -264,5 +264,5 @@\n أنقر هنا\n جديد المؤسسة\n-استكمال التعيين (بدل مستنكف ) لوظيفة مهندس زراعي\n+تدعو المؤسسة العامة للغذاء والدواء، المرشحين الذين انطبقت عليهم شروط الاعلان المنشور سابقا، خلال الفترة (10/5/2026-21/5/2026)\n مسودة تعليمات إجازة تداول المستحضرات التجميلية والتجميلية الصيدلانية والمواد الداخلة في تصنيعها لسنة 2026\n عودة خدمات المواعيد و متلقي الخدمة للعمل بعد الانقطاع\n@@ -885,21 +885,21 @@\n اخر الاخبار\n عرض الكل\n-Sunday , 09 August , 2026\n-الغذاء والدواء تبحث مع ممثلي قطاع مستحضرات التجميل سبل تطوير الإجراءات...\n+Saturday , 22 August , 2026\n+مع قرب بدء العام الدراسي الغذاء والدواء: سلامة غذاء الطلبة مسؤولية مش...\n اقرأ المزيد\n-Thursday , 06 August , 2026\n-الغذاء والدواء: انطلاق فعاليات الندوة الصحية الدنماركية–الأردنية\n+Friday , 21 August , 2026\n+عبيدات: ضمان سلامة الغذاء لمرضى السيلياك مسؤولية صحية ورقابية\n اقرأ المزيد\n-Tuesday , 04 August , 2026\n-المؤسسة العامة للغذاء والدواء تشارك في الورشة الفنية الإقليمية الخاصة ...\n+Thursday , 20 August , 2026\n+وفد من المختبرات العسكرية يزور مؤسسة الغذاء والدواء\n اقرأ المزيد\n-Sunday , 09 August , 2026\n-الغذاء والدواء تبحث مع ممثلي قطاع مستحضرات التجميل سبل تطوير الإجراءات...\n+Saturday , 22 August , 2026\n+مع قرب بدء العام الدراسي الغذاء والدواء: سلامة غذاء الطلبة مسؤولية مش...\n اقرأ المزيد\n-Thursday , 06 August , 2026\n-الغذاء والدواء: انطلاق فعاليات الندوة الصحية الدنماركية–الأردنية\n+Friday , 21 August , 2026\n+عبيدات: ضمان سلامة الغذاء لمرضى السيلياك مسؤولية صحية ورقابية\n اقرأ المزيد\n-Tuesday , 04 August , 2026\n-المؤسسة العامة للغذاء والدواء تشارك في الورشة الفنية الإقليمية الخاصة ...\n+Thursday , 20 August , 2026\n... (23 more diff lines truncated)",
-    "reviewed": false
-  },
-  {
-    "code": "OM",
-    "country": "Oman",
-    "detected": "2026-08-31 19:32 UTC",
-    "classification": "substantive",
-    "ai_triaged": false,
-    "ai_note_draft": "AI triage unavailable — routed to reviewer by default. Review the diff and the official source directly.",
-    "diff_excerpt": "--- previous\n+++ current\n@@ -125,12 +125,12 @@\n &#x627;&#x644;&#x645;&#x631;&#x643;&#x632; &#x627;&#x644;&#x625;&#x639;&#x644;&#x627;&#x645;&#x64A;\n &#x627;&#x644;&#x623;&#x62E;&#x628;&#x627;&#x631;\n+28 &#x623;&#x63A;&#x633;&#x637;&#x633; 2026\n+&#x628;&#x62F;&#x621; &#x623;&#x639;&#x645;&#x627;&#x644; &#x627;&#x644;&#x645;&#x624;&#x62A;&#x645;&#x631; &#x627;&#x644;&#x639;&#x645;&#x627;&#x646;&#x64A; &#x627;&#x644;&#x62E;&#x627;&#x645;&#x633; &#x648;&#x627;&#x644;&#x639;&#x634;&#x631;&#x64A;&#x646; &#x644;&#x637;&#x628; &#x648;&#x62C;&#x631;&#x627;&#x62D;&#x629; &#x627;&#x644;&#x623;&#x630;&#x646; &#x648;&#x627;&#x644;&#x623;&#x646;&#x641; &#x648;&#x627;&#x644;&#x62D;&#x646;&#x62C;&#x631;&#x629;\n+25 &#x623;&#x63A;&#x633;&#x637;&#x633; 2026\n+&#x648;&#x632;&#x627;&#x631;&#x629; &#x627;&#x644;&#x635;&#x62D;&#x629; &#x62A;&#x648;&#x642;&#x639; &#x645;&#x630;&#x643;&#x631;&#x62A;&#x64A; &#x62A;&#x639;&#x627;&#x648;&#x646; &#x645;&#x639; &quot;&#x628;&#x646;&#x643; &#x627;&#x644;&#x62A;&#x646;&#x645;&#x64A;&#x629;&quot; &#x648;&quot;&#x635;&#x62D;&#x627;&#x631; &#x627;&#x644;&#x62F;&#x648;&#x644;&#x64A;&quot; &#x644;&#x62A;&#x645;&#x643;&#x64A;&#x646; &#x627;&#x644;&#x627;&#x633;&#x62A;&#x62B;&#x645;&#x627;&#x631; &#x641;&#x64A; &#x627;&#x644;&#x642;&#x637;&#x627;&#x639; &#x627;&#x644;&#x635;&#x62D;&#x64A;\n 23 &#x623;&#x63A;&#x633;&#x637;&#x633; 2026\n &#x648;&#x632;&#x64A;&#x631; &#x627;&#x644;&#x635;&#x62D;&#x629; &#x64A;&#x633;&#x62A;&#x642;&#x628;&#x644; &#x645;&#x62F;&#x64A;&#x631; &#x639;&#x627;&#x645; &#x645;&#x62C;&#x644;&#x633; &#x627;&#x644;&#x635;&#x62D;&#x629; &#x644;&#x62F;&#x648;&#x644; &#x645;&#x62C;&#x644;&#x633; &#x627;&#x644;&#x62A;&#x639;&#x627;&#x648;&#x646;\n 10 &#x623;&#x63A;&#x633;&#x637;&#x633; 2026\n &#x648;&#x632;&#x627;&#x631;&#x629; &#x627;&#x644;&#x635;&#x62D;&#x629; &#x62A;&#x62D;&#x635;&#x62F; &#x62A;&#x643;&#x631;&#x64A;&#x645;&#x64B;&#x627; &#x636;&#x645;&#x646; &#x627;&#x644;&#x648;&#x62D;&#x62F;&#x627;&#x62A; &#x627;&#x644;&#x62D;&#x643;&#x648;&#x645;&#x64A;&#x629; &#x627;&#x644;&#x631;&#x627;&#x626;&#x62F;&#x629; &#x641;&#x64A; &#x645;&#x624;&#x634;&#x631; &#x646;&#x633;&#x628;&#x629; &#x633;&#x644;&#x627;&#x645;&#x629; &#x62A;&#x637;&#x628;&#x64A;&#x642; &#x645;&#x646;&#x638;&#x648;&#x645;&#x629; &#x627;&#x644;&#x625;&#x62C;&#x627;&#x62F;&#x629; &#x627;&#x644;&#x641;&#x631;&#x62F;&#x64A;&#x629; &#x644;&#x639;&#x627;&#x645; 2026\n-06 &#x623;&#x63A;&#x633;&#x637;&#x633; 2026\n-&#x62D;&#x645;&#x644;&#x629; &#xAB;&#x62D;&#x64A;&#x627;&#x629; &#x628;&#x639;&#x62F; &#x62D;&#x64A;&#x627;&#x629;&#xBB;.. &#x62A;&#x641;&#x62A;&#x62D; &#x623;&#x628;&#x648;&#x627;&#x628;&#x647;&#x627; &#x631;&#x633;&#x645;&#x64A;&#x64B;&#x627; &#x628;&#x640; &#xAB;&#x623;&#x628; &#x62A;&#x627;&#x648;&#x646;&#xBB; &#x644;&#x62A;&#x631;&#x633;&#x64A;&#x62E; &#x62B;&#x642;&#x627;&#x641;&#x629; &#x627;&#x644;&#x639;&#x637;&#x627;&#x621; &#x648;&#x627;&#x644;&#x648;&#x639;&#x64A; &#x627;&#x644;&#x635;&#x62D;&#x64A; &#x641;&#x64A; &#x642;&#x644;&#x628; &#x627;&#x644;&#x645;&#x62C;&#x62A;&#x645;&#x639;\n-22 &#x64A;&#x648;&#x644;&#x64A;&#x648; 2026\n-&#x627;&#x644;&#x635;&#x62D;&#x629; &#x62A;&#x637;&#x644;&#x642; &#x645;&#x628;&#x627;&#x62F;&#x631;&#x629; &#x646;&#x642;&#x627;&#x621;\n &#x627;&#x644;&#x623;&#x62D;&#x62F;&#x627;&#x62B;\n 22 &#x623;&#x628;&#x631;&#x64A;&#x644; 2026\n@@ -179,5 +179,5 @@\n (2026&#x200F;/07&#x200F;/21)\n &#x639;&#x62F;&#x62F; &#x627;&#x644;&#x632;&#x648;&#x627;&#x631;:\n-1456110 &#x632;&#x627;&#x626;&#x631;\n+1474272 &#x632;&#x627;&#x626;&#x631;\n &#x62A;&#x627;&#x628;&#x639;&#x648;&#x646;&#x627; &#x639;&#x644;&#x649;\n &#x625;&#x63A;&#x644;&#x627;&#x642;",
-    "reviewed": false
-  },
-  {
-    "code": "SA",
-    "country": "Saudi Arabia",
-    "detected": "2026-08-31 19:31 UTC",
-    "classification": "substantive",
-    "ai_triaged": false,
-    "ai_note_draft": "AI triage unavailable — routed to reviewer by default. Review the diff and the official source directly.",
-    "diff_excerpt": "--- previous\n+++ current\n@@ -3,5 +3,5 @@\n An official government website affiliated with the Government of the Kingdom of Saudi Arabia.\n How to verify\n-Thu 20 Aug 2026\n+Wed 26 Aug 2026\n Beta version\n Official Saudi government website domains end with\n@@ -47,5 +47,4 @@\n English\n العربية\n-简体中文\n Back to old website\n Suggestions\n@@ -55,4 +54,14 @@\n الاستعلام عن المعاملات\n Saudi Food and Drug Authority\n+Vision and Mission\n+To be a globally leading science-based authority that promotes and protects public health through effective legislation and regulatory systems...\n+Individual\n+Practitioner\n+Investor\n+Vision and Mission\n+To be a globally leading science-based authority that promotes and protects public health through effective legislation and regulatory systems...\n+Individual\n+Practitioner\n+Investor\n Vision and Mission\n To be a globally leading science-based authority that promotes and protects public health through effective legislation and regulatory systems...\n@@ -164,5 +173,5 @@\n For any inquiries or comments about the government services, please fill in the required information.\n Contact Us\n-Last update date: 24/08/2026 at 09:42 AM Saudi Arabia time\n+Last update date: 19/08/2026 at 07:02 AM Saudi Arabia time\n Was this page useful?\n Yes\n@@ -204,4 +213,5 @@\n Nnjzha Request\n Careers\n... (7 more diff lines truncated)",
-    "reviewed": false
-  },
-  {
-    "code": "NZ",
-    "country": "New Zealand",
-    "detected": "2026-08-31 19:31 UTC",
-    "classification": "substantive",
-    "ai_triaged": false,
-    "ai_note_draft": "AI triage unavailable — routed to reviewer by default. Review the diff and the official source directly.",
-    "diff_excerpt": "--- previous\n+++ current\n@@ -112,4 +112,16 @@\n Type\n Title\n+28/8/2026\n+Notices\n+Updated Guidance on Clinical Trials Process for sponsors\n+28/8/2026\n+Consultation\n+Outcome of the consultation on proposed changes to the classification of vitamin D pursuant to the Medicines Regulations 1984\n+28/8/2026\n+Committees\n+Medicines Adverse Reactions Committee - vacancies for specialist clinicians\n+24/8/2026\n+Consultation\n+Outcome of the consultation on changes to clozapine blood monitoring and prescribing requirements\n 24/8/2026\n Committees\n@@ -121,10 +133,4 @@\n Notices\n Update to guideline to include extension of the types of medicine labels eligible for a general labelling exemption\n-2/7/2026\n-Notices\n-Medsafe Industry Day - 11 August 2026\n-29/6/2026\n-Notices\n-Guideline on the Regulation of Therapeutic Products in New Zealand - Verification Pathway for New Medicine Applications, Edition 1.0, July 2026\n Home\n |",
-    "reviewed": false
-  },
-  {
-    "code": "MY",
-    "country": "Malaysia",
-    "detected": "2026-08-31 19:31 UTC",
-    "classification": "substantive",
-    "ai_triaged": false,
-    "ai_note_draft": "AI triage unavailable — routed to reviewer by default. Review the diff and the official source directly.",
-    "diff_excerpt": "--- previous\n+++ current\n@@ -235,4 +235,6 @@\n Latihan Sangkutan di NPRA bagi Latihan Liberalisasi Ahli Farmasi Provisional (PRP) di bawah Bahagian Lembaga Farmasi Malaysia (BLFM): Industri Farmaseutikal Mengilang / Industri Farmaseutikal Tidak Mengilang (Sesi 01/2026)\n View All Announcements\n+Itraconazole: Risk of Pseudoaldosteronism\n+published on 2026-08-26\n Approved Clinical Trial Import License (CTIL) & Clinical Trial Exemption (CTX) Application\n published on 2026-08-14\n@@ -243,7 +245,8 @@\n New Products Approved\n published on 2026-08-11\n-Biosimilar Approved\n-published on 2026-08-11\n More Recent Updates\n+26\n+Aug\n+Kenyataan Media KKM 24 Ogos 2026- Makluman Kosmetik yang Dikesan Mengandungi Racun Berjadual\n 21\n Aug\n@@ -252,7 +255,4 @@\n Apr\n Kenyataan Media KKM 2 April 2026- Makluman Kosmetik yang Dikesan Mengandungi Racun Berjadual\n-23\n-Feb\n-Kenyataan Media KKM 9 Februari 2026- Makluman Kosmetik yang Dikesan Mengandungi Racun Berjadual\n View All Press Release\n 16\n@@ -266,4 +266,7 @@\n Direktif untuk semua produk yang mengandungi itraconazole: Pengemaskinian sisip bungkusan dan RiMUP bagi memperkukuhkan maklumat keselamatan berkaitan risiko pseudoaldosteronism\n View All Directives & Circulars\n+26\n+Aug\n+Itraconazole: Risk of Pseudoaldosteronism\n 14\n Aug\n@@ -272,7 +275,4 @@\n Jul\n GLP-1 and Dual GLP-1/GIP Receptor Agonists: Risk of Severe Acute Pancreatitis\n-06\n... (16 more diff lines truncated)",
-    "reviewed": false
-  },
-  {
-    "code": "TW",
-    "country": "Taiwan",
-    "detected": "2026-08-31 19:30 UTC",
-    "classification": "substantive",
-    "ai_triaged": false,
-    "ai_note_draft": "AI triage unavailable — routed to reviewer by default. Review the diff and the official source directly.",
-    "diff_excerpt": "--- previous\n+++ current\n@@ -21,4 +21,6 @@\n News & Events\n more News & Events\n+2026-08-26\n+Taiwan FDA hosts &#8220;2026 APEC Medical Devices & Good Registration Management Regulatory Science Center of Excellence Workshop&#8221;\n 2026-07-06\n Be careful when bringing medical devices into Taiwan for personal use\n@@ -29,6 +31,4 @@\n 2026-03-10\n Traveling to Taiwan? Make sure your food and related products are compliant with the TFDA regulations before you pack!\n-2026-02-04\n-Taiwan FDA Re-Elected as Chair of GHWP WG3, Driving Global Harmonization of Software as a Medical Device Regulations\n Inspection & Research\n -->",
-    "reviewed": false
-  },
-  {
-    "code": "UY",
-    "country": "Uruguay",
-    "detected": "2026-08-31 19:30 UTC",
-    "classification": "substantive",
-    "ai_triaged": false,
-    "ai_note_draft": "AI triage unavailable — routed to reviewer by default. Review the diff and the official source directly.",
-    "diff_excerpt": "--- previous\n+++ current\n@@ -107,10 +107,10 @@\n Consulta de centros asistenciales e ingreso al sistema para personas registradas.\n Noticias\n+28/08/2026\n+Nuevos espacios mejoran la atención pediátrica y neonatal en el…\n+26/08/2026\n+MSP avanza en la construcción de los Planes Departamentales de…\n 21/08/2026\n Relevamiento Sistema Nacional de Atención a Urgencia, Emergencia…\n-21/08/2026\n-Jornada Nacional de Vacunación contra el Meningococo tuvo una…\n-19/08/2026\n-Lustemberg destacó el enfoque de derechos ante los desafíos…\n Acceder a más noticias\n Comunicados",
-    "reviewed": false
-  },
-  {
-    "code": "AR",
-    "country": "Argentina",
-    "detected": "2026-08-31 19:30 UTC",
-    "classification": "substantive",
-    "ai_triaged": false,
-    "ai_note_draft": "AI triage unavailable — routed to reviewer by default. Review the diff and the official source directly.",
-    "diff_excerpt": "--- previous\n+++ current\n@@ -20,24 +20,24 @@\n ANMAT Responde\n Alertas y retiros\n-21 de agosto de 2026\n-ANMAT alerta sobre productos ilegítimos de alto riesgo sanitario que contienen RETATRUTIDE\n-20 de agosto de 2026\n-ANMAT prohíbe un equipo médico de la marca ALMA LASERS SOPRANO ICE\n-13 de agosto de 2026\n-ANMAT suspendió preventivamente la habilitación de Droguería Lomas S.A.\n-12 de agosto de 2026\n-ANMAT advierte sobre unidades falsificadas de SCULPTRA\n+27 de agosto de 2026\n+ANMAT prohibe un lote del producto “HESSICO / HIDROXIETILALMIDON 6 G %, SOLUCION INYECTABLE”\n+27 de agosto de 2026\n+ANMAT prohíbe productos domisanitarios de la marca Qualibest\n+27 de agosto de 2026\n+ANMAT prohíbe dos lotes del medicamento &quot;YECTAFER/HIERRO 5%”\n+27 de agosto de 2026\n+ANMAT establece una nueva Sustancia de Referencia Farmacopea Argentina\n Consultá todos los retiros\n Consultá todas las alertas\n Reportá un problema con un producto\n Novedades\n-24 de agosto de 2026\n-Incorporación al MERCOSUR del reglamento para empresas de desinfestación y desinfección\n-18 de agosto de 2026\n-ANMAT actualiza los criterios para la elaboración de Soluciones Parenterales de Gran Volumen\n-13 de agosto de 2026\n-Nuevo egreso de residentes de ANMAT\n-13 de agosto de 2026\n-ANMAT suspendió preventivamente la habilitación de Droguería Lomas S.A.\n+28 de agosto de 2026\n+Deshabilitación temporal del Sistema de Pago electrónico\n+28 de agosto de 2026\n+ANMAT adecua el esquema de aranceles y trámites para Especialidades Medicinales y Productos Médicos\n+27 de agosto de 2026\n+ANMAT establece una nueva Sustancia de Referencia Farmacopea Argentina\n+26 de agosto de 2026\n... (3 more diff lines truncated)",
-    "reviewed": false
-  },
-  {
-    "code": "PE",
-    "country": "Peru",
-    "detected": "2026-08-31 19:30 UTC",
-    "classification": "substantive",
-    "ai_triaged": false,
-    "ai_note_draft": "AI triage unavailable — routed to reviewer by default. Review the diff and the official source directly.",
-    "diff_excerpt": "--- previous\n+++ current\n@@ -201,4 +201,6 @@\n Revista Ciencia, Política y Regulación Farmacéutica\n Preguntas Frecuentes\n+Digemid incauta más de cinco toneladas de detergentes para ropa de bebé falsificados en San Juan de Miraflores\n+Más de cinco toneladas de detergentes para ropa de bebé, productos de higiene personal y cosméticos fueron incautados durante un operativo conjunto ejecutado por la Dirección General de Medicamentos, Insumos y Drogas (Digemid) del Ministerio de Salud (Minsa), el Ministerio Público y la División de Operaciones Especiales Escuadrón Verde de la Policía Nacional del Perú, en el distrito de San Juan de Miraflores.\n Digemid fortalece control sanitario internacional con 19 nuevas inspecciones a laboratorios farmacéuticos que abastecen al Perú\n El Ministerio de Salud (Minsa), a través de la Dirección General de Medicamentos, Insumos y Drogas (Digemid), desplegó una comisión de 24 inspectores especializados a la Argentina, Colombia e India. En estos países, la delegación evaluó el cumplimiento de los requisitos técnicos y sanitarios para la certificación de Buenas Prácticas de Manufactura (BPM) en 19 laboratorios farmacéuticos. Esta estrategia permite verificar las condiciones de origen de los fármacos que abastecen al país, al trasladar el control regulatorio hasta las plantas de fabricación en lugar de limitarlo al ingreso al territorio nacional.\n@@ -209,8 +211,16 @@\n Ministro de Salud supervisa Digemid para garantizar medicinas seguras y a precios justos para todos los peruanos\n Con el firme objetivo de llevar la regulación farmacéutica a un nivel superior, el ministro de Salud, Luis Dyer Fernández, lideró una visita clave a la Dirección General de Medicamentos, Insumos y Drogas (Digemid) para anunciar un plan para potenciar las capacidades técnicas y tecnológicas de la entidad, garantizar el acceso inmediato a medicamentos seguros, de calidad y a precios justos para todos los peruanos y una evaluación integral de las acciones adoptadas para erradicar definitivamente los fármacos falsificados del mercado nacional.\n-Especialistas de la Digemid fortalecen vigilancia internacional con inspecciones a laboratorios farmacéuticos en China, India y Bangladesh\n-Con el objetivo de fortalecer el control sanitario de los medicamentos importados y garantizar que estos cumplan con los más altos estándares internacionales de calidad, seguridad y eficacia, el Ministerio de Salud (Minsa), a través de la Dirección General de Medicamentos, Insumos y Drogas (Digemid), viene ejecutando un programa de inspecciones internacionales en laboratorios farmacéuticos ubicados en China, India y Bangladesh.\n Comunicados Oficiales\n Comunicados Principales emitidos por la Dirección General de Medicamentos Insumos y Drogas\n+Comunicados\n+COMUNICADO N° 013-2026: DIGEMID EXHORTA A FARMACIAS Y BOTICAS A CUMPLIR ESTRICTAMENTE EL HORARIO DE FUNCIONAMIENTO DECLARADO Y AUTORIZADO\n+La medida busca fortalecer la vigilancia sanitaria y garantizar una respuesta oportuna\n+frente a productos falsificados, adulterados, de calidad subestándar...\n+25/08/2026\n+Comunicados\n+COMUNICADO N° 012-2026: DIGEMID EXHORTA A LAS DROGUERÍAS A FORTALECER LA PERMANENCIA DEL DIRECTOR TÉCNICO PARA GARANTIZAR UNA RESPUESTA OPORTUNA ANTE ALERTAS SANITARIAS\n+La Dirección General de Medicamentos, Insumos y Drogas (DIGEMID) del Ministerio\n+de Salud en su condición de Autoridad Nacional de...\n+25/08/2026\n Comunicados\n COMUNICADO N° 011-2026\n@@ -231,12 +241,4 @@\n La Dirección General de Medicamentos, Insumos y Drogas a través de la Dirección de Dispositivos Médicos y Productos Sanitarios, invita...\n 17/06/2026\n-Comunicados\n-COMUNICADO N° 007-2026\n-La Dirección General de Medicamentos, Insumos y Drogas - DIGEMID a través de la Dirección de Productos Farmacéuticos y el...\n-02/06/2026\n-Comunicados\n-COMUNICADO N° 006-2026\n-Tema: Resumen de verificación y validación de los dispositivos médicos, declaración de conformidad y certificado de análisis de los dispositivos...\n-15/05/2026\n Información\n... (15 more diff lines truncated)",
-    "reviewed": false
-  },
-  {
-    "code": "CO",
-    "country": "Colombia",
-    "detected": "2026-08-31 19:30 UTC",
-    "classification": "substantive",
-    "ai_triaged": false,
-    "ai_note_draft": "AI triage unavailable — routed to reviewer by default. Review the diff and the official source directly.",
-    "diff_excerpt": "--- previous\n+++ current\n@@ -139,6 +139,4 @@\n Síganos\n Inicia Sesión\n-​\n-​\n Anterior\n Siguiente",
-    "reviewed": false
-  },
-  {
-    "code": "PA",
-    "country": "Panama",
-    "detected": "2026-08-31 19:29 UTC",
-    "classification": "substantive",
-    "ai_triaged": false,
-    "ai_note_draft": "AI triage unavailable — routed to reviewer by default. Review the diff and the official source directly.",
-    "diff_excerpt": "--- previous\n+++ current\n@@ -71,27 +71,27 @@\n Galería de audio\n Galería de fotos\n-Jornada de sensibilización contra el dengue en Coclé\n-El Ministerio de Salud (Minsa) en la Región de Coclé, a través de los equipos de Promoción, Control...\n-Minsa en Panamá Norte refuerza acciones contra el dengue en el día de la movilización\n-Los equipos de promoción, vectores, ambiental y personal de la Región de Salud de Panamá Norte,...\n-Gran jornada de eliminación de criaderos en San Miguelito\n-La Región de Salud del Ministerio de Salud (Minsa) en San Miguelito, junto a los gobiernos...\n-Minsa despliega amplio operativo contra el dengue en la Jornada Nacional de Eliminación de Criaderos del Mosquito Aedes aegypti\n-Estas medidas, desarrolladas de manera coordinada con otras instituciones y las...\n-La Región de Salud de Kuna Yala participa en gran jornada de limpieza y eliminación de criaderos de mosquitos\n-La Región de Salud de Kuna Yala llevó a cabo una gran jornada de limpieza, eliminación de criaderos...\n-Jornada de sensibilización contra el dengue en Coclé\n-Minsa en Panamá Norte refuerza acciones contra el dengue en el día de la movilización\n-Gran jornada de eliminación de criaderos en San Miguelito\n-Minsa despliega amplio operativo contra el dengue en la Jornada Nacional de Eliminación de Criaderos del Mosquito Aedes aegypti\n-La Región de Salud de Kuna Yala participa en gran jornada de limpieza y eliminación de criaderos de mosquitos\n+Más de 250 personas reciben atención durante jornada de salud en Belisario Frías\n+Más de 250 niños y adultos recibieron atención médica y servicios gratuitos durante una jornada de...\n+Región de Salud de Panamá Este fortalece la prevención y promoción de la salud bucal durante jornada regional\n+La Región de Salud de Panamá Este fortaleció las acciones de promoción y prevención de la salud...\n+Minsa se hace presente en caminata Sussy Thayer en Colón\n+Bajo una pertinaz lluvia, la delegación de la Región de Salud de Colón, se hizo presente este...\n+Minsa impulsa el análisis de estrategias globales para fortalecer la salud pública\n+La jornada permitió abordar el papel de Panamá en la OMS, la telemedicina, el uso de...\n+Minsa reporta descenso significativo en casos y hospitalizaciones por dengue en todo el país\n+​Los casos acumulados bajan de 9,791 en 2025 a 6,616 en 2026, lo que representa una...\n+Más de 250 personas reciben atención durante jornada de salud en Belisario Frías\n+Región de Salud de Panamá Este fortalece la prevención y promoción de la salud bucal durante jornada regional\n+Minsa se hace presente en caminata Sussy Thayer en Colón\n+Minsa impulsa el análisis de estrategias globales para fortalecer la salud pública\n+Minsa reporta descenso significativo en casos y hospitalizaciones por dengue en todo el país\n Noticias Breves\n-Jornada de sensibilización contra el dengue en Coclé\n-23 de Agosto de 2026\n-El Ministerio de Salud (Minsa) en la Región de Coclé, a través de los equipos de Promoción, Control de Vectores y Salud Pública, se trasladaron al...\n+Más de 250 personas reciben atención durante jornada de salud en Belisario Frías\n... (20 more diff lines truncated)",
-    "reviewed": false
-  },
-  {
-    "code": "CR",
-    "country": "Costa Rica",
-    "detected": "2026-08-31 19:29 UTC",
-    "classification": "substantive",
-    "ai_triaged": false,
-    "ai_note_draft": "AI triage unavailable — routed to reviewer by default. Review the diff and the official source directly.",
-    "diff_excerpt": "--- previous\n+++ current\n@@ -30,7 +30,4 @@\n Mapa de Oficinas\n Buscar\n-Oficina Virtual del Ministerio de Salud.\n-Realizar trámites y consultas en línea.\n-Ir a la Oficina Virtual\n Derechos y Deberes de\n los costarricenses.\n@@ -38,13 +35,16 @@\n usuarias de los servicios de salud.\n Ir a Auditoría Servicios de Salud\n+Boletines Epidemiológicos.\n+Vigilar, Analizar, Comunicar.\n+Ir a Boletines\n+Centro de Información Sobre Vacunas.\n+Información confiable, actualizada y científica.\n+Ir al Centro de Información\n Semana Mundial de la Lactancia Materna.\n Lactancia materna: Salud, amor y protección.\n Ir a la Comisión Nacional de Lactancia\n-Centro de Información Sobre Vacunas.\n-Información confiable, actualizada y científica.\n-Ir al Centro de Información\n-Boletines Epidemiológicos.\n-Vigilar, Analizar, Comunicar.\n-Ir a Boletines\n+Oficina Virtual del Ministerio de Salud.\n+Realizar trámites y consultas en línea.\n+Ir a la Oficina Virtual\n Servicios para la Ciudadanía\n Oficina Virtual\n@@ -68,10 +68,10 @@\n Comunicados\n Ir a Comunicados\n-Trabajo interinstitucional permite decomisar más de 6 mil productos ilícitos en San José\n-21 Agosto 2026\n-Salud llama a reforzar medidas de higiene para prevenir la hepatitis A\n-21 Agosto 2026\n... (293 more diff lines truncated)",
-    "reviewed": false
-  },
-  {
-    "code": "TR",
-    "country": "Turkey",
-    "detected": "2026-08-31 19:29 UTC",
-    "classification": "substantive",
-    "ai_triaged": false,
-    "ai_note_draft": "AI triage unavailable — routed to reviewer by default. Review the diff and the official source directly.",
-    "diff_excerpt": "--- previous\n+++ current\n@@ -1,76 +1,151 @@\n-Titck - Türkiye İlaç ve Tıbbi Cihaz Kurumu\n--->\n-Güvenlilik Uyarıları &\n+T.C. Sağlık Bakanlığı - Türkiye İlaç ve Tıbbi Cihaz Kurumu (TİTCK)\n+Ana İçeriğe Doğrudan Atla\n Geri Çekmeler\n+|\n+Veri Koruma\n+|\n+TÜFAM\n+|\n+Akılcı İlaç Kullanımı\n+|\n+Klinik Araştırmalar\n+|\n+|\n+EN\n+|\n+İçeriğe Git\n+KURUMSAL\n+Yönetim & Teşkilat\n+Bakanımız\n+Kurum Başkanımız\n+Organizasyon Şeması\n+Görev Alanları\n+Tarihçe\n+Yönetim Sistemleri & Politikalar\n+Uluslararası İş Birlikleri\n+İç Kontrol\n+Kalite Yönetim Sistemi\n+BGYS ve KVYS Politikamız\n+Raporlar & Planlama\n+Stratejik Plan\n+Faaliyet Raporu\n+Performans Programı\n+Kurumsal Mali Durum ve Beklentiler Raporu\n+Nakit Akış Tablosu\n... (499 more diff lines truncated)",
-    "reviewed": false
-  },
-  {
-    "code": "HR",
-    "country": "Croatia",
-    "detected": "2026-08-31 19:29 UTC",
-    "classification": "substantive",
-    "ai_triaged": false,
-    "ai_note_draft": "AI triage unavailable — routed to reviewer by default. Review the diff and the official source directly.",
-    "diff_excerpt": "--- previous\n+++ current\n@@ -30,4 +30,10 @@\n Sve informacije i novosti\n Novosti\n+Obavijest o povlačenju serija lijeka Tavneos tvrde kapsule 180 mg x 10 mg\n+26.08.2026.\n+opširnije\n+Obavijest o povlačenju serije lijeka Bendamustin Teva 2,5 mg/ml prašak za koncentrat za otopinu za infuziju\n+25.08.2026.\n+opširnije\n Novoodobreni lijekovi - srpanj 2026. godine\n 14.08.2026.\n@@ -53,10 +59,4 @@\n Novosti sa sjednice CMDh-a iz srpnja 2026. godine\n 31.07.2026.\n-opširnije\n-Novosti sa sjednice CHMP-a iz srpnja 2026. godine\n-30.07.2026.\n-opširnije\n-Radno vrijeme pisarnice HALMED-a 4. kolovoza 2026. godine\n-29.07.2026.\n opširnije\n Ostale novosti",
-    "reviewed": false
-  },
-  {
-    "code": "CZ",
-    "country": "Czechia",
-    "detected": "2026-08-31 19:29 UTC",
-    "classification": "substantive",
-    "ai_triaged": false,
-    "ai_note_draft": "AI triage unavailable — routed to reviewer by default. Review the diff and the official source directly.",
-    "diff_excerpt": "--- previous\n+++ current\n@@ -28,13 +28,13 @@\n Důležité informace\n Zobrazit vše\n+28. 8. 2026\n+Informace o výskytu padělku léčivého přípravku Ozempic\n+SÚKL upozorňuje na výskyt padělku léčivého přípravku Ozempic\n+26. 8. 2026\n+Informace o pozastavení povolení k distribuci léčivých přípravků – Namaku,…\n+Platnost povolení k distribuci vydaného společnosti Namaku, s.r.o., IČO 082 08 182, se sídlem Mlýnská 326/13, Trnitá, 602 00 Brno (dříve Namaku Int., s.r.o.), pod sp.zn. sukls191364/2025 ze dne 22.…\n 20. 8. 2026\n Informace o výskytu padělku léčivého přípravku Mounjaro\n SÚKL upozorňuje na výskyt padělku léčivého přípravku Mounjaro.\n-19. 8. 2026\n-Informace o výskytu padělku léčivého přípravku Trodelvy\n-SÚKL upozorňuje na výskyt padělku léčivého přípravku Trodelvy 200mg.\n-19. 8. 2026\n-Informace o výskytu padělku léčivého přípravku Dysport 500U\n-SÚKL upozorňuje na výskyt padělku léčivého přípravku Dysport 500U.\n Rychlé odkazy a informace\n Podezření na nežádoucí účinek LP\n@@ -53,6 +53,9 @@\n Nejnovější články\n Zobrazit vše\n+25. 8. 2026\n+Seznam cen a úhrad PZLÚ k 1. 9. 2026\n+Státní ústav pro kontrolu léčiv v souladu s ustanovením § 39zb odst. 1 zákona č. 48/1997 Sb. o veřejném zdravotním pojištění a o změně a doplnění některých souvisejících zákonů (dále jen „zákon“)…\n 24. 8. 2026\n-Ne každé stahování léčivého přípravku znamená, že pacient musí léčivo…\n+Stahování léčivého přípravku neznamená vždy, že pacient musí léčivo vrátit\n Léčivé přípravky jsou stahovány při závadách v jakosti z různých úrovní, rozhodující je přitom důvod stahování a především míra rizika pro pacienta. Jsou proto rozlišovány tři úrovně stahování: od…\n 20. 8. 2026\n@@ -72,7 +75,4 @@\n Uvedení cizojazyčné šarže přípravku ADEMPAS 2MG TBL FLM 42 do oběhu\n SÚKL informuje o umožnění uvedení do oběhu cizojazyčné šarže BXCEKKG LP Adempas, registrační číslo EU/1/13/907/010 v obalu, jehož údaje uvedené na obalu jsou v nizozemském a anglickém jazyce.\n-12. 8. 2026\n-Seminář č. 14 – Oddělení kontroly zdravotnických prostředků\n-TÉMA: 3D tisk v prostředí nemocnic – workshop pořádaný ve spolupráci SÚKL a České společnosti pro 3D tisk v medicíně | Datum konání: 12. 11. 2026 9:00–15:00 | prezenčně\n Databáze\n... (1 more diff lines truncated)",
-    "reviewed": false
-  },
-  {
-    "code": "NO",
-    "country": "Norway",
-    "detected": "2026-08-31 19:29 UTC",
-    "classification": "substantive",
-    "ai_triaged": false,
-    "ai_note_draft": "AI triage unavailable — routed to reviewer by default. Review the diff and the official source directly.",
-    "diff_excerpt": "--- previous\n+++ current\n@@ -716,4 +716,7 @@\n Nyheter\n Se alle nyheter\n+Trygg bruk av KI krever kunnskap og veiledning\n+Publisert:\n+26.08.2026\n &#xD8;nsker innspill til avtalemodeller for store pasientgrupper\n Publisert:\n@@ -734,7 +737,4 @@\n Oppdatert:\n 17.08.2026\n-Jasper Littmann ny omr&#xE5;dedirekt&#xF8;r i DMP\n-Publisert:\n-11.08.2026\n Abonner p&#xE5; nyhetsbrev\n Abonner p&#xE5; e-postvarsel",
-    "reviewed": false
-  },
-  {
-    "code": "BE",
-    "country": "Belgium",
-    "detected": "2026-08-31 19:28 UTC",
-    "classification": "substantive",
-    "ai_triaged": false,
-    "ai_note_draft": "AI triage unavailable — routed to reviewer by default. Review the diff and the official source directly.",
-    "diff_excerpt": "--- previous\n+++ current\n@@ -21,4 +21,9 @@\n Information for professionals\n News\n+Update of the list of essential substances for food-producing horses\n+26/08/2026\n+On 27 July 2026, Implementing Regulation (EU) 2026/1810 was published concerning the update of the list of essential substances for food-producing horses. This Regulation entered into force on the day following its publication and amends Implementing Regulation (EU) 2025/901 and Regulation (EC) No 1950/2006.\n+Read more\n+about Update of the list of essential substances for food-producing horses\n Model of veterinary prescription: new mandatory information\n 06/08/2026\n@@ -56,9 +61,4 @@\n Read more\n about Future European legislation: state of play\n-VAMREG available from 1 July 2026: start of mandatory data registration for antibiotics for animals\n-01/07/2026\n-On 1 July 2026 VAMREG is officially launched. This new FAMHP application facilitates data collection on the volume of sales, and the use and the supply of antibiotics for animals used in animals in Belgium.\n-Read more\n-about VAMREG available from 1 July 2026: start of mandatory data registration for antibiotics for animals\n All news\n Sperm donation file",
-    "reviewed": false
-  },
-  {
-    "code": "CH",
-    "country": "Switzerland",
-    "detected": "2026-08-31 19:28 UTC",
-    "classification": "substantive",
-    "ai_triaged": false,
-    "ai_note_draft": "AI triage unavailable — routed to reviewer by default. Review the diff and the official source directly.",
-    "diff_excerpt": "--- previous\n+++ current\n@@ -76,4 +76,17 @@\n Aktuelles\n Alle Updates anzeigen\n+31.08.2026\n+Jetzt online: Regulatory & Beyond 2026\n+Regulatory & Beyond 2026\n+Das vollst&auml;ndige Programm von &laquo;Regulatory & Beyond 2026&raquo; ist jetzt verf&uuml;gbar. Alle Informationen zur Veranstaltung sowie die Anmeldem&ouml;glichkeit finden Sie auf der Event-Webseite\n+31.08.2026\n+Out-of-Stock &ndash; Natulan 50 mg, Hartkapseln\n+Befristete Bewilligung zum Vertrieb in deutscher Aufmachung\n+28.08.2026\n+DHPC &ndash; Gabapentin Viatris (gabapentinum)\n+Falsche Kapselbeschriftung\n+25.08.2026\n+DHPC &ndash; Alecensa&reg; (Alectinib)\n+Empfehlungen zur Vorgehensweise bei schwerer Hypertriglyzerid&auml;mie\n 17.08.2026\n I-SMI.TI.10e Starting Material Identity Guarantee\n@@ -88,17 +101,4 @@\n Chargenr&uuml;ckruf &ndash; Movicol, Pulver zur Herstellung einer L&ouml;sung zum Einnehmen\n R&uuml;ckzug der Charge 466788 bis auf Stufe Detailhandel\n-13.08.2026\n-Swissmedic Spitalinspektionen 2025: Aufsicht zeigt Wirkung, Handlungsbedarf bleibt\n-Positive Wirkung der &Uuml;berwachung erkennbar\n-12.08.2026\n-DHPC &ndash; Bonviva 150 mg (acidum ibandronicum)\n-Veraltete Patienteninformation (Packungsbeilage, PIL)\n-10.08.2026\n-Out-of-Stock &ndash; Thiopental Inresa 0.5 g, Pulver zur Herstellung einer Injektionsl&ouml;sung / Infusionsl&ouml;sung\n-Befristete Bewilligung zum Vertrieb in deutscher Aufmachung\n-10.08.2026\n-Swissmedic Journal\n-Aktuelle Ausgabe\n-Swissmedic Journal Juli 2026\n Im Fokus\n Fillerbehandlungen",
-    "reviewed": false
-  },
-  {
-    "code": "AT",
-    "country": "Austria",
-    "detected": "2026-08-31 19:28 UTC",
-    "classification": "substantive",
-    "ai_triaged": false,
-    "ai_note_draft": "AI triage unavailable — routed to reviewer by default. Review the diff and the official source directly.",
-    "diff_excerpt": "--- previous\n+++ current\n@@ -205,22 +205,4 @@\n Rückruf aufgrund fehlerhafter Kennzeichnung\n Conoxia medizinisches Gas\n-Weiterlesen\n-Sicherheitsinformation betreffend einer möglichen Therapieunterbrechung / Astral 100/150 Beatmungsgeräte\n-Sicherheitsinformation\n-|\n-Medizinprodukte\n-|\n-10.08.2026\n-Das Bundesamt für Sicherheit im Gesundheitswesen (BASG) warnt vor möglichen Therapieunterbrechungen betreffend die Medizinprodukte des Typs Astral 100 und Astral 150.\n-Sicherheitsinformation betreffend einer möglichen Therapieunterbrechung / Astral 100/150 Beatmungsgeräte\n-Weiterlesen\n-Cryos International - Aarhus ApS– Spender: REILLY\n-Sicherheitsinformation\n-|\n-Blut & Gewebe\n-|\n-04.08.2026\n-Der Spender/die Spendergameten wurden gesperrt.\n-Cryos International - Aarhus ApS– Spender: REILLY\n Weiterlesen\n Alle Nachrichten anzeigen",
-    "reviewed": false
-  },
-  {
-    "code": "GR",
-    "country": "Greece",
-    "detected": "2026-08-31 19:28 UTC",
-    "classification": "substantive",
-    "ai_triaged": false,
-    "ai_note_draft": "AI triage unavailable — routed to reviewer by default. Review the diff and the official source directly.",
-    "diff_excerpt": "--- previous\n+++ current\n@@ -203,40 +203,48 @@\n Τελευταίες ενημερώσεις\n Τελευταίες ενημερώσεις\n-Τιμολόγηση νέων ΜΗΣΥΦΑ _2ο Τρίμηνο 2026\n-24 Αυγούστου 2026\n-Ανακοινώσεις τιμολόγησης φαρμάκων\n-24 Αυγ 2026\n-Τιμολόγηση Νέων Φαρμακευτικών Προϊόντων_Νέα 2ου Τριμήνου 2026_Ανατιμολόγηση προϊόντων αναφοράς λόγω λήξης της προστασίας δεδομένων τους_Εξέταση αιτημάτων αναπροσαρμογής τιμής μη αποζημιούμενων σκευασμάτων\n-24 Αυγούστου 2026\n-Ανακοινώσεις τιμολόγησης φαρμάκων\n-24 Αυγ 2026\n-Γενόσημα Ιουνίου 2026 _ Προτεινόμενες Τιμές προς Διαβούλευση\n-24 Αυγούστου 2026\n-Ανακοινώσεις τιμολόγησης φαρμάκων\n-24 Αυγ 2026\n-Ανάκληση παρτίδων των ιατροτεχνολογικών προϊόντων κατασκευής BALT EXTRUSION SAS που σχετίζονται με ANRYV connectors\n-21 Αυγούστου 2026\n+Ανάκληση παρτίδων των ιατροτεχνολογικών προϊόντων: Αεραγωγός Guedel Νο 00 (ISO 5.0) – Κωδικός: 1100050, Αεραγωγός Guedel Νο 000 (ISO 3.5) – Κωδικός: 1000035\n+31 Αυγούστου 2026\n Ιατροτεχνολογικά\n Ανακλήσεις ιατροτεχνολογικών\n Επαγγελματίες Υγείας\n-21 Αυγ 2026\n-Ανάκληση παρτίδων του ιατροτεχνολογικού προϊόντος “Αιμοστατικός καθετήρας BiCOAG” της εταιρείας Olympus κατηγορίας class MDD IIb\n-21 Αυγούστου 2026\n+31 Αυγ 2026\n+Ανάκληση παρτίδων του ιατροτεχνολογικού προϊόντος “Αγγειογραφικοί καθετήρες Imager II” της εταιρείας BOSTON SCIENTIFIC κατηγορίας class MDD IIa\n+27 Αυγούστου 2026\n Ιατροτεχνολογικά\n Ανακλήσεις ιατροτεχνολογικών\n Επαγγελματίες Υγείας\n-21 Αυγ 2026\n-Ανάκληση των επηρεαζόμενων σειριακών αριθμών, των αναπνευστήρων Newport HT70 και HT70 PLUS και ορισμένων σχετικών ανταλλακτικών NEWPORT.\n-17 Αυγούστου 2026\n+27 Αυγ 2026\n+Δήλωση Αποθεμάτων Φαρμάκων Ανθρώπινης Χρήσης\n+27 Αυγούστου 2026\n+Φάρμακα\n... (38 more diff lines truncated)",
-    "reviewed": false
-  },
-  {
-    "code": "PT",
-    "country": "Portugal",
-    "detected": "2026-08-31 19:28 UTC",
-    "classification": "substantive",
-    "ai_triaged": false,
-    "ai_note_draft": "AI triage unavailable — routed to reviewer by default. Review the diff and the official source directly.",
-    "diff_excerpt": "--- previous\n+++ current\n@@ -269,4 +269,5 @@\n Avaliação de Ensaios Clínicos em Portugal\n <em>Accelerating Clinical Trials in the EU</em>\n+Taxas aplicáveis a investigação clínica\n Avaliação técnico-científica\n Autorização de introdução no mercado\n@@ -710,4 +711,5 @@\n Avaliação de Ensaios Clínicos em Portugal\n <em>Accelerating Clinical Trials in the EU</em>\n+Taxas aplicáveis a investigação clínica\n Procedimentos de AIM\n Novos pedidos de AIM\n@@ -916,19 +918,22 @@\n Imprensa\n Agenda\n+Agenda\n+11 set 2026\n+Webinar \"Alertas de qualidade e alertas de falsificados de medicamentos\" | 11 de setembro | Inscrições abertas\n+Notícias\n+24 ago 2026\n+Tryngolza (Olezarsen) | Relatório de avaliação de financiamento público disponível na Infomed | Deferimento do pedido de avaliação prévia\n Notícias\n 24 ago 2026\n Piasky (Crovalimab) | Relatório de avaliação de financiamento público disponível na Infomed | Deferimento do pedido de avaliação prévia\n+Alertas\n+28 ago 2026\n+Recolha do medicamento Meropenem Aurovitas 500mg, Pó para solução injetável ou para perfusão\n Notícias\n 21 ago 2026\n Infarmed atualiza dados da atividade do setor da canábis medicinal\n-Notícias\n-21 ago 2026\n-Adcetris (brentuximab vedotina) | Relatório de avaliação de financiamento público disponível na Infomed\n-Notícias\n-21 ago 2026\n-Quadrixam (Perindopril + Indapamida + Amlodipina + Bisoprolol) | Relatório de avaliação de financiamento público disponível na Infomed | Desistência do pedido de comparticipação\n-Notícias\n-21 ago 2026\n... (112 more diff lines truncated)",
-    "reviewed": false
-  },
-  {
-    "code": "IT",
-    "country": "Italy",
-    "detected": "2026-08-31 19:28 UTC",
-    "classification": "substantive",
-    "ai_triaged": false,
-    "ai_note_draft": "AI triage unavailable — routed to reviewer by default. Review the diff and the official source directly.",
-    "diff_excerpt": "--- previous\n+++ current\n@@ -207,4 +207,7 @@\n Aggregatore Risorse\n Notizie\n+28 ago 2026\n+Farmaci innovativi\n+Aggiornamento dell’elenco dei farmaci innovativi al 31 luglio 2026\n 10 ago 2026\n Sicurezza dei farmaci\n@@ -222,7 +225,4 @@\n Sicurezza dei farmaci\n Nota Informativa Importante di Sicurezza (NIIS) su medicinali contenenti desogestrel ed etonogestrel\n-03 ago 2026\n-Sicurezza dei farmaci\n-Nota Informativa Importante di Sicurezza (NIIS) su Bendamustina Accord\n Tutte le notizie\n Banca dati dei farmaci 2024",
-    "reviewed": false
-  },
-  {
-    "code": "ES",
-    "country": "Spain",
-    "detected": "2026-08-31 19:28 UTC",
-    "classification": "substantive",
-    "ai_triaged": false,
-    "ai_note_draft": "AI triage unavailable — routed to reviewer by default. Review the diff and the official source directly.",
-    "diff_excerpt": "--- previous\n+++ current\n@@ -62,5 +62,5 @@\n Publicaciones de medicamentos veterinarios\n Investigación clínica con medicamentos veterinarios\n-Estupefacientes y psicótropos (de uso humano y veterinarios)\n+Estupefacientes y psicótropos\n Fabricación de medicamentos y principios activos\n Venta a distancia de medicamentos veterinarios\n@@ -177,4 +177,10 @@\n Conócenos\n Última información\n+Productos sanitarios\n+27/08/2026\n+La AEMPS informa de un posible fallo en la fijación interna de la batería en determinados dispositivos de comunicación aumentativa y alternativa TD Navio Midi y TD Navio Maxi\n+Productos sanitarios\n+27/08/2026\n+La AEMPS informa de un posible defecto de fabricación en la sonda intermitente uretral hidrofílica Onli\n Medicamentos veterinarios\n 10/08/2026\n@@ -186,10 +192,4 @@\n 05/08/2026\n La AEMPS informa de que los lotes de las vacunas veterinarias monovalentes frente a IBR, PIF y rabia requerirán de un certificado OBPR antes de su liberación y comercialización en España\n-Biocidas y cuidado personal\n-04/08/2026\n-La AEMPS informa sobre el uso correcto de los desinfectantes de piel sana\n-Boletines de Farmacovigilancia\n-03/08/2026\n-Boletín sobre Seguridad de Medicamentos de Uso Humano. Junio de 2026\n AEMPS\n 25/10/2023",
-    "reviewed": false
-  },
-  {
-    "code": "ZA",
-    "country": "South Africa",
-    "detected": "2026-08-31 19:28 UTC",
-    "classification": "substantive",
-    "ai_triaged": false,
-    "ai_note_draft": "AI triage unavailable — routed to reviewer by default. Review the diff and the official source directly.",
-    "diff_excerpt": "--- previous\n+++ current\n@@ -302,6 +302,6 @@\n Whistleblower/Non-Compliance Reporting\n Recalls Reporting\n-SAHPRA reaffirms the safety of\n-routine childhood vaccination\n+South Africa Maintains WHO Maturity\n+Level 3 (ML3) for Vaccine Regulation\n Find out more\n LATEST NEWS\n@@ -357,7 +357,12 @@\n Vacancies\n News and Updates\n+frank via Adobe Stock\n+South Africa Maintains WHO Maturity Level 3 (ML3) for Vaccine Regulation\n+26 August 2026 – The South African Health Products Regulatory Authority (SAHPRA) is pleased to share...\n+26 August, 2026\n+Share\n FAMILY STOCK via Adobe Stock\n-The South African Health Products Regulatory Authority reaffirms the safety of routine childhood vaccination\n-20 August 2026 – SAHPRA hereby reaffirms the safety of routine childhood vaccination used in South A...\n+SAHPRA Reaffirms the Safety of Routine Childhood Vaccination\n+20 August 2026 – The South African Health Products Regulatory Authority (SAHPRA) wishes to reaffirm ...\n 20 August, 2026\n Share\n@@ -371,9 +376,4 @@\n Pretoria, 16 August 2026 – The South African Health Products Regulatory Authority (SAHPRA) has initi...\n 16 August, 2026\n-Share\n-© SAHPRA\n-SAHPRA Inspires Rhodes Science Students to Shape the Future of Health Regulation\n-Pretoria, 20 July 2026 – Approximately 200 pharmacy and science students at Rhodes University gather...\n-20 July, 2026\n Share\n MORE NEWS & UPDATES",
-    "reviewed": false
-  },
-  {
-    "code": "BR",
-    "country": "Brazil",
-    "detected": "2026-08-31 19:28 UTC",
-    "classification": "substantive",
-    "ai_triaged": false,
-    "ai_note_draft": "AI triage unavailable — routed to reviewer by default. Review the diff and the official source directly.",
-    "diff_excerpt": "--- previous\n+++ current\n@@ -4,7 +4,4 @@\n Ir para a busca\n Ir para o rodapé\n-Serviços recomendados para você\n-Nenhum serviço recomendado disponível\n-Parece que você ainda não visitou nenhum serviço do Gov.br.\n Serviços mais acessados do Gov.br\n Serviços mais acessados do Gov.br\n@@ -14,7 +11,4 @@\n Nenhum serviço encontrado\n Previous\n-Serviços recomendados para você\n-Nenhum serviço recomendado disponível\n-Parece que você ainda não visitou nenhum serviço do Gov.br.\n Serviços mais acessados do Gov.br\n Serviços mais acessados do Gov.br\n@@ -26,22 +20,22 @@\n 1\n 2\n-3\n Português (Brasil)\n-COOPERAÇÃO INTERNACIONAL\n-Anvisa e Dinavisa assinam cooperação para ampliar fiscalização e segurança de produtos e medicamentos\n-Ações de controle sanitário, prevenção e combate à falsificação são destaques do novo Memorando de Entendimento entre as Agências do Brasil e Paraguai\n-Saúde e Vigilância Sanitária\n-Anvisa aprova duas novas canetas para tratamento de diabetes\n-Medicamentos possuem como princípio ativo a semaglutida\n+REGISTRO\n+Brasil é o primeiro país a aprovar medicamento para anemia hemolítica autoimune por anticorpos quentes\n+Medicamento teve análise prioritária pela Anvisa por ser destinado ao tratamento de uma doença rara\n+REGISTRO\n+Anvisa aprova novo medicamento para câncer colorretal metastático\n+Fruzaqla é indicado para pacientes adultos com câncer colorretal metastático previamente tratados\n CHECAGEM DE FATOS\n Encontre informações oficiais para esclarecer boatos e notícias falsas sobre vigilância sanitária\n-COMUNICADO\n-Anvisa e Roche informam o cancelamento do registro do medicamento Elevidys®  a pedido da empresa\n-FISCALIZAÇÃO\n... (16 more diff lines truncated)",
-    "reviewed": false
-  },
-  {
-    "code": "FR",
-    "country": "France",
-    "detected": "2026-08-31 19:27 UTC",
-    "classification": "substantive",
-    "ai_triaged": false,
-    "ai_note_draft": "AI triage unavailable — routed to reviewer by default. Review the diff and the official source directly.",
-    "diff_excerpt": "--- previous\n+++ current\n@@ -154,19 +154,62 @@\n Fortes chaleurs : attention avec vos médicaments et dispositifs médicaux !\n Dernières actualités\n-Publié le 24/08/2026\n-Rupture de stock de Bicafres 1000 mg, comprimé gastro-résistant : recommandation de remplacement par des préparations magistrales\n-Disponibilité des produits de santé\n-Médicaments\n-Publié le 19/08/2026\n-Retrait de l’AMM de Tavneos (avacopan) : ce médicament ne peut plus être prescrit ni délivré\n+Publié le 02/07/2026\n+- Mis à jour le 31/08/2026\n+« Peptides » vendus en ligne : ne les utilisez pas, ils peuvent être dangereux\n Surveillance\n-Retraits de lots\n-Publié le 30/04/2025\n-- Mis à jour le 19/08/2026\n-Point de situation sur les approvisionnements des produits de contraste\n-Disponibilité des produits de santé\n-Médicaments\n+Contrôles\n+Publié le 21/11/2025\n+- Mis à jour le 26/08/2026\n+Allonger la durée de conservation des médicaments dans un objectif de réduction du gaspillage et de la pollution\n+Bon usage\n+Recommandations\n+Publié le 25/08/2026\n+Confusion entre Siklos 100 mg et Siklos 1000 mg : l&#039;ANSM appelle à la vigilance lors de la délivrance en pharmacie\n+Surveillance\n+Pharmacovigilance\n Plus d&#039;actualités\n Informations de sécurité\n+31/08/2026\n+INFORMATION AUX UTILISATEURS\n+Dispositifs médicaux\n+Ventilateur d&#039;anesthésie – Systèmes d’anesthésie Aisys et AisysCS2 – GE Healthcare / Datex-Ohmeda\n+31/08/2026\n+INFORMATION AUX UTILISATEURS\n+Dispositifs médicaux de diagnostic in vitro\n... (84 more diff lines truncated)",
-    "reviewed": false
-  },
-  {
-    "code": "NG",
-    "country": "Nigeria",
-    "detected": "2026-08-24 15:27 UTC",
-    "classification": "substantive",
-    "ai_triaged": false,
-    "ai_note_draft": "AI triage unavailable — routed to reviewer by default. Review the diff and the official source directly.",
-    "diff_excerpt": "--- previous\n+++ current\n@@ -124,12 +124,12 @@\n Field Safety Notices(FSNs)\n Edit Content\n+August 19, 2026\n+Public Alert No. 043/2026-NAFDAC Places Products Marketed by Mofus Nigeria Ltd on Watchlist Pending Regulatory Investigation\n+August 19, 2026\n+Public Alert No. 042/2026-Alert on the Seizure of Suspected Substandard and Falsified BPPL Artemether/Lumefantrine 80mg/480mg\n+August 19, 2026\n+Public Alert No. 041/2026 &#8211; Alert on Suspected Counterfeit ORACIRE+ Toothpaste\n August 13, 2026\n Regulatory Clarification on Deleject Disposable Needle Public Alert No. 042/2026\n-July 18, 2026\n-Public Alert No. 037/2026 &#8211; Alert on Suspected Counterfeit Pulmicort® (Budesonide) Inhalation Suspension\n-July 18, 2026\n-Public Alert No. 036/2026 &#8211; Alert on Suspected Counterfeit Products Mimicking Forxiga® (Dapagliflozin)\n-July 18, 2026\n-Public Alert No. 035/2026 – Alert on the Marketing and Sale of Unregistered Menofix Composition\n See More\n Edit Content",
     "reviewed": false
   }
 ]

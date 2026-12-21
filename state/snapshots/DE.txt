@@ -772,6 +772,12 @@ Licensing
 Pharmacovigilance
 Information on medicinal products
 News
+Graduated plan officer
+Date:
+2026.12.18
+Topics:
+Pharmakovigilanz
+The Federal Institute for Medicines and Medical Devices (BfArM) has announced that, in January 2027, it will, in collaboration with the Paul Ehrlich Institute, send out a questionnaire entitled ‘Questionnaire on risk-based pharmacovigilance inspections’ to all holders of marketing authorisations, licences and registrations.
 FAST-EU
 : Accelerated assessment of substantial modifications introduced from 10 November 2026
 Date:
@@ -792,16 +798,6 @@ Date:
 Topics:
 Licensing
 “Bescheidmaske” for national translations in DC/MR procedures has been updated.
-Latest information on the allocation of
-EU
-procedure numbers and time slots (08.09.2026)
-Date:
-2026.09.08
-Topics:
-Licensing
-Update on allocation of
-DCP
-slots
 More news on the subject
 Clinical Trials
 Clinical trials are intended to prove the efficacy of new medicinal products and to demonstrate their safety. Clinical trials are performed before the product concerned is placed on the market and they have to be approved in Germany by the respective competent federal higher authority.

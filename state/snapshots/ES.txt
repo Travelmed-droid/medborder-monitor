@@ -162,6 +162,7 @@ English
 Agencia Española de Medicamentos y Productos Sanitarios
 Encuesta bienal de la Agencia para conocer la satisfacción con nuestros servicios
 Ir a la encuesta
+-->
 Cambios en formatos de antibióticos
 Consulta esta actualización importante
 La AEMPS y el Ministerio de Sanidad lanzan la campaña “Remedios siempre con evidencia científica”
@@ -170,22 +171,24 @@ Medidas de la AEMPS para que ningún paciente vea interrumpido su tratamiento
 Problemas de suministro
 ¿Quiénes somos?
 Conócenos
+La EMA nomina a María Jesús Lamas Díaz como su nueva directora ejecutiva
+'
 Última información
-Medicamentos veterinarios
-11/12/2026
-Reunión del Comité de Medicamentos Veterinarios de diciembre de 2026
-Medicamentos de uso humano
-11/12/2026
-Reunión del Comité de Medicamentos de Uso Humano de diciembre de 2026
-Medicamentos de uso humano
-10/12/2026
-La AEMPS participa en la conferencia de clausura del proyecto CHESSMEN en Lisboa
 Productos sanitarios
-09/12/2026
-El Consejo de la UE respalda el texto de compromiso para simplificar los reglamentos de productos sanitarios e impulsar la competitividad y la innovación
-Boletines CHMP
-09/12/2026
-Boletín del Comité de Medicamentos de Uso Humano. Noviembre de 2026
+21/12/2026
+La AEMPS informa del cese de comercialización y retirada del mercado de determinados lotes de pruebas rápidas de uso profesional Multidrog® para la detección de drogas en saliva
+Productos sanitarios
+21/12/2026
+La AEMPS publica su primer Informe Anual de Vigilancia de Productos Sanitarios, con un aumento del 13 % de los incidentes notificados en 2025
+Medicamentos de uso humano
+18/12/2026
+La AEMPS informa de la implementación de la primera fase de la información electrónica de producto (ePI) en la UE
+Medicamentos de uso humano
+22/12/2026
+La AEMPS actualiza la HIGEA (Herramienta de Información Farmacogenómica)
+Medicamentos veterinarios
+17/12/2026
+La AEMPS prepara la campaña ESUAvet 2026 con mejoras para facilitar la declaración de antimicrobianos veterinarios
 AEMPS
 25/10/2023
 La AEMPS publica la Memoria 2022, un año marcado por el impulso a la autonomía estratégica

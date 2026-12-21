@@ -160,9 +160,8 @@ images/2026/banner/reliance-banner-1750x400-v2.jpg
 images/2026/banner/MedSafetyWeek-2026-homepage-banner-ENG-1750-x-400-px.png
 images/2026/banner/gmp_1750.png
 images/2026/banner/MADRAC-Bulletin_62-website-banner-1750-x-400-px.png
-Penutupanakhir2.png
 images/2026/banner/Tamat_token_3.png
-Maintenance10dec.png
+Penutupanakhir3.png
 MedSafetyWeek-2025-mobile-banner-600-x-600-px.png
 E-labelling_.jpg
 images/2026/banner/Borang_600x600.png
@@ -183,8 +182,7 @@ images/2026/banner/reliance-banner-600x600-v2.jpg
 images/2026/banner/MedSafetyWeek-2026-mobile-banner-600-x-600-px.png
 images/2026/banner/GMP_600-x-600.png
 images/2026/banner/MADRAC-Bulletin_62_-mobile-banner-600-x-600-px.png
-Penutupanakhirmobile.png
-Maintenance10DECmob.png
+Penutupanakhir3mob.png
 Consumers
 ConSERF, AEFI Reporting, RiMUP, Product Cancellation & etc
 Health Professionals
@@ -230,16 +228,16 @@ Implementation of the new PIC/S Guide to Good Manufacturing Practice for Medicin
 Sep
 Latihan Sangkutan di NPRA bagi Latihan Liberalisasi Ahli Farmasi Provisional (PRP) di bawah Bahagian Lembaga Farmasi Malaysia (BLFM): Industri Farmaseutikal Mengilang / Industri Farmaseutikal Tidak Mengilang (Sesi 02/2026)
 View All Announcements
+Pekeliling Berkenaan Pengemaskinian Garis Panduan Malaysian Variation Guideline for Natural Products and Health Supplements (MVG TMHS)
+published on 2026-12-10
+Pekeliling Berkenaan Pengecualian Vaksin Terapeutik daripada Skop Keperluan Lot Release Biologik di Malaysia
+published on 2026-12-10
 List of Renewal Approved Veterinary Products
 published on 2026-12-08
 New Products Approved
 published on 2026-12-08
 Additional Indications Approved
 published on 2026-12-08
-Pekeliling Berkenaan Peluasan Skop Permohonan Pertukaran Tapak Pengilang/Change of Manufacturing Site (COS) Bagi Kategori Produk Suplemen Kesihatan dan Semula Jadi
-published on 2026-11-20
-NPRA–INDUSTRY FORUM 2026: Strengthening Pharmacovigilance in Malaysia
-published on 2026-11-19
 More Recent Updates
 24
 Nov
@@ -251,15 +249,15 @@ Kenyataan Media KKM 31 Oktober 2026- Makluman Kosmetik yang Dikesan Mengandungi 
 Oct
 Kenyataan Media KKM 1 Oktober 2026- Makluman Kosmetik yang Dikesan Mengandungi Racun Berjadual
 View All Press Release
+10
+Dec
+Pekeliling Berkenaan Pengemaskinian Garis Panduan Malaysian Variation Guideline for Natural Products and Health Supplements (MVG TMHS)
+10
+Dec
+Pekeliling Berkenaan Pengecualian Vaksin Terapeutik daripada Skop Keperluan Lot Release Biologik di Malaysia
 20
 Nov
 Pekeliling Berkenaan Peluasan Skop Permohonan Pertukaran Tapak Pengilang/Change of Manufacturing Site (COS) Bagi Kategori Produk Suplemen Kesihatan dan Semula Jadi
-20
-Oct
-Direktif untuk semua produk yang mengandungi non-vitamin K antagonist oral anticoagulants (NOACs) [dabigatran, rivaroxaban, apixaban dan edoxaban]: Pengemaskinian sisip bungkusan dan RiMUP dengan maklumat keselamatan berkaitan risiko anticoagulant-related nephropathy (ARN)
-18
-Sep
-Direktif Pelaksanaan dan Pengendalian Label Keselamatan
 View All Directives & Circulars
 05
 Nov
@@ -294,7 +292,7 @@ DISCLAIMER
 The Government of Malaysia and the National Pharmaceutical Regulatory Agency are not responsible for any loss or damage caused by the usage of any information obtained from this website.
 Daily PopUp By YannickTanguy.com
 Site Last Modified
-Last Modified: Monday 14 December 2026, 11:31:53.
+Last Modified: Monday 21 December 2026, 12:40:40.
 Online Services
 QUEST3+ System
 NPRA Support System
@@ -440,4 +438,4 @@ Choose Your Language
 Bahasa Melayu
 English (UK)
 Home
-Tuesday, 15 Dec 2026
+Monday, 21 Dec 2026

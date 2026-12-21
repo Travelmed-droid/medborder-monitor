@@ -25,14 +25,9 @@ Gyógyszerészeti módszertan
 Kábítószerügy
 Orvostechnikai eszköz
 Technológia-értékelés
-Étrend-kiegészítő, tápszer
-Kozmetikum
 Táplálkozástudomány
 Laboratórium
 Géntechnológia
-E-cigaretta
-COSI
-OTÁP
 Orvostudományi kutatások
 Információk
 Mellékhatás-bejelentések
@@ -40,7 +35,6 @@ Gyógyszerhez való hozzájutás speciális esetei
 Gyógyszerrel kapcsolatos lakossági tudnivalók
 Hamis gyógyszer
 Minőségi hibás gyógyszer
-Étrend-kiegészítőkkel kapcsolatos lakossági tudnivalók
 Táplálkozással kapcsolatos prevenciós programok
 KKV-k díjkedvezménye
 Ipari összeférhetetlenség
@@ -119,7 +113,7 @@ HU74 1003 2000 0001 0159 0601 0012
 BIC (SWIFT) kód:
 HUSTHUHB
 Elektronikus úton kiállított számlát a továbbiakban is az alábbi e-mail címen fogadjuk:
-elektronikus.szamla@ogyei.gov.hu
+elektronikus.szamla@ogyi.gov.hu
 Az Országos Gyógyszerészeti Intézet (OGYI) új honlapja jelenleg fejlesztés alatt áll. Az esetleges fennakadásokért szíves elnézésüket kérjük, megértésüket és türelmüket köszönjük!
 Bezárás
 A weboldalunk sütiket használ!

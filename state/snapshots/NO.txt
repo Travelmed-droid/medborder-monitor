@@ -180,14 +180,15 @@ Jodtabletter til bruk ved atomhendelser
 CBD og cannabis - import, omsetning og medisinsk bruk
 10 medisintips for ferien
 R&#xE5;d til helsepersonell
+Desinfeksjonsmidler
 Hom&#xF8;opatiske legemiddel
+Hormonbehandling p&#xE5; bl&#xE5; resept
 Hormonelle prevensjonsmiddel
 Legemiddelregning-app
 Legemiddelsamstemming og legemiddelgjennomgang
 Nytt om legemidler (NYL)
-Desinfeksjonsmidler
 Plantebaserte legemiddel
-Hormonbehandling p&#xE5; bl&#xE5; resept
+Retinoider og graviditet
 Interaksjonsdata fra DMP
 St&#xF8;tteinformasjon i interaksjonene
 Prinsipper for s&#xF8;k i interaksjonsdatabasen
@@ -711,30 +712,27 @@ Alvorlige hendelser og sikkerhetstiltak
 Registrering og EUDAMED
 Nyheter
 Se alle nyheter
-Nytt om legemidler nr. 15 2026
+Benerva 300 mg tabletter tilbakekalles
 Publisert:
-15.12.2026
-Zopiklon p&#xE5; negativlista fra 1. januar 2027
+21.12.2026
+Ny ordning for lager og distribusjon av vaksiner
 Publisert:
-14.12.2026
-Forh&#xE5;ndsgodkjent refusjon for kvinner med overgangsplager
+18.12.2026
+Oppdatert regulatorisk veileder for kliniske utpr&#xF8;vinger av medisinsk utstyr
 Publisert:
-30.10.2026
+18.12.2026
+Norge bruker minst antibiotika til matproduserende dyr i Europa
+Publisert:
+17.12.2026
+Utvikler du KI eller programvare som medisinsk utstyr?
+Publisert:
+11.11.2026
 |
 Oppdatert:
-10.12.2026
-Rasjonering av Soluvit
+16.12.2026
+Nye anbefalinger for prevensjon ved bruk av &#x25BC;Mounjaro
 Publisert:
-22.10.2026
-|
-Oppdatert:
-10.12.2026
-Nytt om legemidler nr. 14 2026
-Publisert:
-24.11.2026
-Kosmetiske klinikkers ansvar
-Publisert:
-18.11.2026
+16.12.2026
 Abonner p&#xE5; nyhetsbrev
 Abonner p&#xE5; e-postvarsel
 Facebook

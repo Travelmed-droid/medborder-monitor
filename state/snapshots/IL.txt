@@ -1,0 +1,6 @@
+from the URL culture segment before first paint.
+Must stay dependency-free: this runs before the bundle loads.
+The culture list is duplicated in every app's index.html and in
+libs/react-libs/main-search-box/src/lib/advanced-search.tsx - keep in sync.
+is deliberately not set here: RTL is applied on
+by the header-footer app. -->

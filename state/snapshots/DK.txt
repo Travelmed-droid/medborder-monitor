@@ -1,7 +1,6 @@
 Frontpage - Danish Medicines Agency
 Licensing and supervision
 New pharmaceutical legislation
-Licensing of medicines
 Authorisation procedures
 Company authorisations and registrations
 Clinical trials
@@ -9,6 +8,7 @@ How to evaluate evidence of the efficacy of medicines
 Evaluation of reviews
 Report suspected illegal activities
 Falsified medicines
+Licensing of medicines
 Medicine or not
 Export certificates
 Fees
@@ -119,12 +119,12 @@ Order publications
 2023
 2022
 2020
-2019
 2018
 2017
 2016
 2015
 2014
+2019
 2013
 2012
 2011
@@ -142,7 +142,6 @@ Cookies
 Licensing and supervision
 Licensing and supervision
 New pharmaceutical legislation
-Licensing of medicines
 Authorisation procedures
 Company authorisations and registrations
 Clinical trials
@@ -150,6 +149,7 @@ How to evaluate evidence of the efficacy of medicines
 Evaluation of reviews
 Report suspected illegal activities
 Falsified medicines
+Licensing of medicines
 Medicine or not
 Export certificates
 Fees

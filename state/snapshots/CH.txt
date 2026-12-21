@@ -1,6 +1,5 @@
 Swissmedic – Swiss Agency for Therapeutic Products
 eGov portal (applications)
-Swissmedic portal
 ElViS login
 Media
 Job vacancies
@@ -150,6 +149,7 @@ Combination products
 Veterinary medicinal products
 Simultaneous review of applications for authorisation of veterinary medicinal products by Swissmedic and the UK Veterinary Medicines Directorate (VMD)
 Marktüberwachung Tierarzneimittel
+Swissmedic Medicines Expert Committees
 Complementary and herbal medicinal products
 Zulassung Komplementärarzneimittel
 Homeopathic and anthroposophic medicinal products
@@ -276,7 +276,7 @@ Questions on delimitation
 Human health
 Questions on delimitation in veterinary health
 Focus on parenterals
-Informationsplattform Abgrenzungsfragen Humanbereich
+Information platform – Questions on delimitation
 Medicinal product information
 News & regulatory framework
 Latest news
@@ -316,8 +316,8 @@ International collaboration
 Zusammenarbeit mit Partnerbehörden und internationalen Organisationen, Regulatory Systems Strengthening
 Regulatory Systems Strengthening
 Tasks and responsibilities
-Leitbild
-Ziele
+Guiding Principles
+Objectives
 Organisation
 Institutsrat, Geschäftsleitung
 Jobs
@@ -356,7 +356,6 @@ Swissmedic Marketing Authorisation Procedure for Global Health Products (MAGHP)
 Swissmedic training courses
 Laboratories (OMCL)
 eGov portal (applications)
-Swissmedic portal
 ElViS login
 Media
 Job vacancies
@@ -368,56 +367,74 @@ EN
 Swissmedic –
 for therapeutic products you can trust
 What are you looking for?
+17.12.2026
+Vigilance & safety
+Marketing authorisations & regulatory procedur...
+ElViS 2.0 goes live on 21 December 2026
+The new platform (Electronic Vigilance System, ElViS) for reporting suspected adverse drug reactions will be available from 21 December 2026
+21.12.2026
+Public consultation for ICH Guideline S13 “Guideline for Non-clinical Safety Evaluation of Oligonucleotide-based Therapeutics” launched in Switzerland
+Swissmedic launches the public consultation on Guideline S13 of the International Council for Harmonisation of Technical Requirements for Pharmaceuticals for Human Use (ICH Guidelines), with a deadline of 31 March 2027 for comments
+21.12.2026
+Marketing authorisations & regulatory procedur...
+Assembly Meeting of the International Council for Harmonisation of Technical Requirements for Pharmaceuticals for Human Use (ICH) in Prague
+Key outcomes
+21.12.2026
+Marketing authorisations & regulatory procedur...
+Veterinary medicines
+Complementary/Herbal medicines
+Human medicines
+Labelling obligation for fluorinated greenhouse gases for human and veterinary medicinal products
+Swissmedic now specifies how greenhouse gases must be labelled on packaging and in the medicinal product information.
+21.12.2026
+Marketing authorisations & regulatory procedur...
+Human medicines
+Complementary/Herbal medicines
+Change to the storage instruction requirements for human medicinal products
+Swissmedic is harmonising the storage instruction requirements for human medicinal products with the EU requirements
+21.12.2026
+Marketing authorisations & regulatory procedur...
+Revision of the Therapeutic Products Licensing Requirements Ordinance (TPLRO): New labelling and medicinal product information requirements for human medicinal products
+A revision of the Therapeutic Products Licensing Requirements Ordinance (TPLRO) enters into force on 21 December 2026. The revision solely concerns human medicinal products and its objective is to increase patient safety through improved access to medicinal product information and optimised labelling of medicinal product packaging.
+21.12.2026
+Human medicines
+Market surveillance
+Out-of-Stock
+Out-of-Stock – NaCl 0.9% B. Braun, Infusionslösung Ecobag 500ml / 1000ml
+Befristete Bewilligung in ausländischer Aufmachung
+21.12.2026
+Human medicines
+Market surveillance
+Out-of-Stock
+Out-of-Stock – Ringerfundin B. Braun, Infusionslösung
+Befristete Bewilligung in ausländischer Aufmachung
+17.12.2026
+Human medicines
+Vigilance & safety
+Market surveillance
+Marketing authorisations & regulatory procedur...
+Updating of the information sheet Guidance for Industry on the electronic exchange of ICSRs through ElViS
+The amendments take into account changes associated with the launch of the fundamentally redesigned reporting platform ElViS 2.0
+16.12.2026
+Human medicines
+Market surveillance
+Out-of-Stock
+Out-of-Stock – Velbe 10 mg, Pulver zur Herstellung einer Injektionslösung
+Befristete Bewilligung in ausländischer Aufmachung
+16.12.2026
+Human medicines
+Market surveillance
+Batch recalls
+Batch recall – Benerva 300 mg Tabletten, Packung zu 100
+Batch recall down to patient level
+16.12.2026
+DHPC/HPC
+DHPC – Azacitidin Viatris, Pulver zur Herstellung einer Injektionssuspension (azacitidinum)
+Korrektur sicherheitsrelevanter Informationen in der Fachinformation
 15.12.2026
 Marketing authorisations & regulatory procedur...
 Changes to the Project Orbis guidance document
 New: Japan as a partner authority in Project Orbis
-15.12.2026
-DHPC/HPC
-DHPC – Azacitidin Accord, Pulver zur Herstellung einer Injektionssuspension (azacitidinum)
-Fehler im Abschnitt «Dosierung/Anwendung» und in weiteren Abschnitten der Arzneimittelfachinformation
-14.12.2026
-DHPC/HPC
-DHPC – Azacitidin Sandoz, Pulver zur Herstellung einer Injektionssuspension (azacitidinum)
-Fehler Angaben in der Fachinformation
-11.12.2026
-Marketing authorisations & regulatory procedur...
-Annual levy for marketing authorisation holders
-Please submit the 2026 self-declaration form by 22 January 2027
-10.12.2026
-DHPC/HPC
-DHPC – Aripiprazol Spirig HC 5 mg, Tabletten (aripiprazolum)
-Fehler in der GTIN und im Data-Matrix-Code
-09.12.2026
-DHPC/HPC
-DHPC – Azacitidin Stada, Pulver zur Herstellung einer Injektionssuspension (azacitidinum)
-Fehler in der Fachinformation (FI)
-09.12.2026
-DHPC/HPC
-DHPC – Vidaza, Lyophilisat zur Herstellung einer Injektionssuspension (azacitidinum)
-Fehler im Abschnitt “Dosierung/Anwendung” und in weiteren Abschnitten der Arzneimittelfachinformation
-08.12.2026
-Medical devices
-New in swissdamed: Chatbot for logged-in users
-08.12.2026
-Human medicines
-Market surveillance
-Out-of-Stock
-Surmontil 4% Tropfen, 30ml
-Befristete Bewilligung zum Vertrieb in deutscher Aufmachung
-07.12.2026
-Veterinary medicines
-Supply of medicinal products from Wholesalers: Self-declaration for veterinarians without a retail license under Art. 30 TPA
-Self-declaration form and authorization for the procurement of veterinary medicinal products in the context of professional practice
-07.12.2026
-Human medicines
-Market surveillance
-Out-of-Stock
-Extencilline, 2 400 000 UI und 1 200 000 Ul, Pulver Lösungsmittel zur Herstellung einer Injektionssuspension
-Befristete Bewilligung zum Vertrieb in französischer Aufmachung
-02.12.2026
-Job vacancies
-Software Engineer Java / Spring Boot (80-100%)
 All announcements
 Contact, Support & Help
 Do you have a general question, need support or aren&#039;t sure who to contact?
@@ -431,3 +448,4 @@ Subscribe to our newsletter
 Sign up now
 © Swissmedic 2026
 Accessibility
+Terms and conditions
