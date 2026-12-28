@@ -138,6 +138,7 @@ Lot 36, Jalan Universiti (Jalan Prof Diraja Ungku Aziz), 46200 Petaling Jaya, Se
 Phone: +603-7883 5400
 images/2026/banner/Pemakluman_Pengarah.png
 Slide
+Maintenance24dec.png
 banner-trustid.png
 E-labelling_.jpg
 npra product search.png
@@ -183,6 +184,7 @@ images/2026/banner/MedSafetyWeek-2026-mobile-banner-600-x-600-px.png
 images/2026/banner/GMP_600-x-600.png
 images/2026/banner/MADRAC-Bulletin_62_-mobile-banner-600-x-600-px.png
 Penutupanakhir3mob.png
+Maintenance24decMOB.png
 Consumers
 ConSERF, AEFI Reporting, RiMUP, Product Cancellation & etc
 Health Professionals
@@ -228,6 +230,8 @@ Implementation of the new PIC/S Guide to Good Manufacturing Practice for Medicin
 Sep
 Latihan Sangkutan di NPRA bagi Latihan Liberalisasi Ahli Farmasi Provisional (PRP) di bawah Bahagian Lembaga Farmasi Malaysia (BLFM): Industri Farmaseutikal Mengilang / Industri Farmaseutikal Tidak Mengilang (Sesi 02/2026)
 View All Announcements
+Biosimilar Approved
+published on 2026-12-22
 Pekeliling Berkenaan Pengemaskinian Garis Panduan Malaysian Variation Guideline for Natural Products and Health Supplements (MVG TMHS)
 published on 2026-12-10
 Pekeliling Berkenaan Pengecualian Vaksin Terapeutik daripada Skop Keperluan Lot Release Biologik di Malaysia
@@ -236,18 +240,16 @@ List of Renewal Approved Veterinary Products
 published on 2026-12-08
 New Products Approved
 published on 2026-12-08
-Additional Indications Approved
-published on 2026-12-08
 More Recent Updates
+22
+Dec
+Kenyataan Media KKM 18 Disember 2026- Makluman Kosmetik yang Dikesan Mengandungi Racun Berjadual
 24
 Nov
 Kenyataan Media KKM 23 November 2026- Makluman Kosmetik yang Dikesan Mengandungi Racun Berjadual
 02
 Nov
 Kenyataan Media KKM 31 Oktober 2026- Makluman Kosmetik yang Dikesan Mengandungi Racun Berjadual
-05
-Oct
-Kenyataan Media KKM 1 Oktober 2026- Makluman Kosmetik yang Dikesan Mengandungi Racun Berjadual
 View All Press Release
 10
 Dec
@@ -292,7 +294,7 @@ DISCLAIMER
 The Government of Malaysia and the National Pharmaceutical Regulatory Agency are not responsible for any loss or damage caused by the usage of any information obtained from this website.
 Daily PopUp By YannickTanguy.com
 Site Last Modified
-Last Modified: Monday 21 December 2026, 12:40:40.
+Last Modified: Monday 28 December 2026, 10:27:21.
 Online Services
 QUEST3+ System
 NPRA Support System
@@ -438,4 +440,4 @@ Choose Your Language
 Bahasa Melayu
 English (UK)
 Home
-Monday, 21 Dec 2026
+Monday, 28 Dec 2026

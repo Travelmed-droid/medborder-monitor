@@ -1,6 +1,7 @@
 Swissmedic – Swiss Agency for Therapeutic Products
 eGov portal (applications)
 ElViS login
+swissdamed
 Media
 Job vacancies
 Contact
@@ -66,7 +67,7 @@ Safety Update – product information updates
 Identification of blue safety information
 Market surveillance of medicinal products
 (Direct) Healthcare Professional Communications
-Aktuelle Fälle aus der Pharmacovigilance
+Recent Pharmacovigilance Cases
 Vigilance News
 Vaccinovigilance
 Haemovigilance
@@ -118,18 +119,19 @@ Veterinary medicinal products
 Specific marketing authorisation procedures and regulatory requirements
 Complementary and herbal medicinal products
 Marketing authorisation and notification procedures and specific regulatory requirements
-Arzneimittel für neuartige Therapien (ATMP)
+Advanced Therapy Medicinal Products (ATMPs)
 Medical device regulation
 Regulatory requirements, conformity assessment and registration
 Clinical trials
 Submission of applications
 Clinical trials on medicinal products
-Klinische Versuche mit Medizinprodukten und kombinierte Studien
+Clinical trials of Medical Devices and combined studies
 Good Clinical Practice (GCP) and Good Pharmacovigilance Practices (GVP) inspections
 Licences and authorisations
 Establishment licences
 Ein und Ausfuhr-Bewilligungen
 Sonderbewilligungen
+Special authorization
 Microbiological Laboratories
 Inspectorates
 Certificates
@@ -160,12 +162,12 @@ Herbal medicinal products
 Other authorisation procedures
 Frequently asked questions about herbal and complementary medicines – FAQ CHM
 New authorisations of complementary and herbal medicines
-Arzneimittel für neuartige Therapien (ATMP)
+Advanced Therapy Medicinal Products (ATMPs)
 Informationen
 Betriebsbewilligungen TpP, GT, GVO
 Regelung von Transplantaten (Organen, Gewebe und Zellen)
 Publikationen
-Gesetze, Verordnungen
+Laws, ordinances
 FAQ
 Medical device regulation
 Forschung und Entwicklung
@@ -257,7 +259,7 @@ Submission of accompanying documentation for applications for authorisation and 
 Identification of Medicinal Products (IDMP)
 ICH call for vendor participation now open
 Documents & Forms
-Humanarzneimittel
+Human medicines
 Veterinary medicinal product
 Complementary medicinal product
 Phytoarzneimittel
@@ -269,7 +271,7 @@ Blood, blood products and immunological medicinal products
 Klinische Versuche
 Market surveillance
 Mikrobiologische Laboratorien
-Produktzertifikate (CPP)
+Product certificates (CPP)
 Frequently Asked Questions Fees Ordinance
 Medical devices
 Questions on delimitation
@@ -346,7 +348,6 @@ Archive: Summary of the working group meetings 2014–2019
 International collaboration
 Collaboration with partner authorities
 Zusammenarbeit mit internationalen Organisationen
-Regulatory Systems Strengthening
 International Medical Device Regulators Forum (IMDRF)
 Multilateral co-operation with international organisations / initiatives
 International authorisation procedures
@@ -357,6 +358,7 @@ Swissmedic training courses
 Laboratories (OMCL)
 eGov portal (applications)
 ElViS login
+swissdamed
 Media
 Job vacancies
 Contact
@@ -367,11 +369,34 @@ EN
 Swissmedic –
 for therapeutic products you can trust
 What are you looking for?
-17.12.2026
+28.12.2026
+Job vacancies
+Fachexpert/in Stakeholder Engagement 80-100%
+Stellenausschreibung – Stakeholder Engagement
+24.12.2026
+DHPC/HPC
+Human medicines
+DHPC - Diflucan, Pulver zur Herstellung einer Suspension zum Einnehmen (50mg/5ml und 200mg/5ml) (fluconazolum)
+Eine falsche Markierung zur Zubereitung auf dem Flaschetikett kann zu einer übermässigen Verdünnung und einer verringerten Fluconazol Konzentration führen
+22.12.2026
+Job vacancies
+Application-Manager 80-100%
+Job vacancy – IT application environment
+22.12.2026
 Vigilance & safety
 Marketing authorisations & regulatory procedur...
-ElViS 2.0 goes live on 21 December 2026
-The new platform (Electronic Vigilance System, ElViS) for reporting suspected adverse drug reactions will be available from 21 December 2026
+Nitrosamine impurities in medicinal products: updated requirements based on the new EMA recommendations in its Q&A November 2026
+Swissmedic takes into account the updated EMA recommendations
+22.12.2026
+KLV-News
+ClinO; SR 810.305): Expiry of the deadlines pursuant to Art. 72 para. 1 ClinO (transitional provisions)
+The revision of the Clinical Trials Ordinance (ClinO), which entered into force on 1 November 2024, introduced new deadlines for the authorisation and conduct of clinical trials.
+22.12.2026
+Human medicines
+Market surveillance
+Batch recalls
+Chargenrückruf – Zeller Feigen mit Senna Classic, Sirup 200ml
+Rückruf der Charge 260020 bis auf Stufe Detailhandel
 21.12.2026
 Public consultation for ICH Guideline S13 “Guideline for Non-clinical Safety Evaluation of Oligonucleotide-based Therapeutics” launched in Switzerland
 Swissmedic launches the public consultation on Guideline S13 of the International Council for Harmonisation of Technical Requirements for Pharmaceuticals for Human Use (ICH Guidelines), with a deadline of 31 March 2027 for comments
@@ -402,39 +427,6 @@ Market surveillance
 Out-of-Stock
 Out-of-Stock – NaCl 0.9% B. Braun, Infusionslösung Ecobag 500ml / 1000ml
 Befristete Bewilligung in ausländischer Aufmachung
-21.12.2026
-Human medicines
-Market surveillance
-Out-of-Stock
-Out-of-Stock – Ringerfundin B. Braun, Infusionslösung
-Befristete Bewilligung in ausländischer Aufmachung
-17.12.2026
-Human medicines
-Vigilance & safety
-Market surveillance
-Marketing authorisations & regulatory procedur...
-Updating of the information sheet Guidance for Industry on the electronic exchange of ICSRs through ElViS
-The amendments take into account changes associated with the launch of the fundamentally redesigned reporting platform ElViS 2.0
-16.12.2026
-Human medicines
-Market surveillance
-Out-of-Stock
-Out-of-Stock – Velbe 10 mg, Pulver zur Herstellung einer Injektionslösung
-Befristete Bewilligung in ausländischer Aufmachung
-16.12.2026
-Human medicines
-Market surveillance
-Batch recalls
-Batch recall – Benerva 300 mg Tabletten, Packung zu 100
-Batch recall down to patient level
-16.12.2026
-DHPC/HPC
-DHPC – Azacitidin Viatris, Pulver zur Herstellung einer Injektionssuspension (azacitidinum)
-Korrektur sicherheitsrelevanter Informationen in der Fachinformation
-15.12.2026
-Marketing authorisations & regulatory procedur...
-Changes to the Project Orbis guidance document
-New: Japan as a partner authority in Project Orbis
 All announcements
 Contact, Support & Help
 Do you have a general question, need support or aren&#039;t sure who to contact?

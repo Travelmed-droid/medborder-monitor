@@ -91,19 +91,6 @@ Ctrl + K
 Arama
 ESC
 Kapat
-Dünya Antimikrobiyal Direnç Farkındalık Haftası
-Tarayıcınız video oynatmayı desteklemiyor.
-Detaylı Bilgi İçin Tıklayınız...
-Afişe Dön
-T.C. Sağlık Bakanlığı
-Türkiye İlaç ve Tıbbi Cihaz Kurumu (TİTCK)
-Dış Bağlantı ve Resmi Hizmet Bilgilendirmesi
-Değerli Ziyaretçimiz, ilgili resmi işlem/bilgi sayfasına yönlendiriliyorsunuz. Hedef adrese güvenle devam etmek için lütfen onaylayınız.
-Hedef Bağlantı:
-https://akilciilac.titck.gov.tr/
-Vazgeç / Sayfada Kal
-Sayfaya Devam Et
-Bağlantı yeni bir sekmede açılacaktır. Popup 1 hafta boyunca size tekrar gösterilmeyecektir.
 T.C. Sağlık Bakanlığı Türkiye İlaç ve Tıbbi Cihaz Kurumu (TİTCK)
 T.C. Sağlık Bakanlığı Türkiye İlaç ve Tıbbi Cihaz Kurumu (TİTCK) Resmî Web Portalı. İlaç, tıbbi cihaz, kozmetik ve biyosidal ürünlerin ruhsatlandırma, piyasa gözetimi ve denetimi, klinik araştırmalar, mevzuat kütüphanesi, güncel duyurular, İlaç Takip Sistemi (İTS), Ürün Takip Sistemi (ÜTS) ve Elektronik Başvuru Sistemi (EBS) e-hizmetler merkezi.
 Beşeri Tıbbi Ürünlerin Fiyatlandırılmasına İlişkin Kılavuz Hakkında Duyuru
@@ -152,15 +139,15 @@ Duyurular
 /
 Önemli
 Tümü &raquo;
-21.12.2026 - Klinik Araştırmalar Dairesi Başkanlığı
-Etik Kurullar ve Tüm Klinik Araştırma Taraflarının Dikkatine
+27.12.2026 - Strateji Geliştirme Daire Başkanlığı
+2026 Ekim Ayına Ait Mali Tablolar
+Hakkında Duyuru
+25.12.2026 - Denetim Hizmetleri Başkan Yardımcılığı
+Kamuoyunun Dikkatine
 Duyuru
-20.12.2026 - Ekonomik Değerlendirmeler ve İlaç Tedarik Yönetimi Dairesi Başkanlığı
+22.12.2026 - Ekonomik Değerlendirmeler ve İlaç Tedarik Yönetimi Dairesi Başkanlığı
 Başvuru Sahibi Firmaların Dikkatine
 Duyuru
-15.12.2026 - Denetim Hizmetleri Başkan Yardımcılığı
-İlaç Geri Çekme
-Hakkında Duyuru
 01.09.2026 - KURUM BAŞKANI
 KAMUOYUNUN DİKKATİNE
 Hakkında
@@ -172,15 +159,15 @@ Ecza Ticarethanesi Haricinde Yapılacak İhracat Koşullarına İlişkin Kılavu
 Hakkında Duyuru
 Geri Çekmeler
 Tümü &raquo;
-15.12.2026 - Denetim Hizmetleri Başkan Yardımcılığı
-İlaç Geri Çekme
-Hakkında Duyuru
-15.12.2026 - Denetim Hizmetleri Başkan Yardımcılığı
-İlaç Geri Çekme
-Hakkında Duyuru
-23.11.2026 - Denetim Hizmetleri Başkan Yardımcılığı
+25.12.2026 - Denetim Hizmetleri Başkan Yardımcılığı
 Kamuoyunun Dikkatine
-DUYURU
+Duyuru
+15.12.2026 - Denetim Hizmetleri Başkan Yardımcılığı
+İlaç Geri Çekme
+Hakkında Duyuru
+15.12.2026 - Denetim Hizmetleri Başkan Yardımcılığı
+İlaç Geri Çekme
+Hakkında Duyuru
 TİTCK DİJİTAL SİSTEMLER
 İlaç Takip Sistemi (İTS)
 Türkiye’de üretilen ve ithal edilen tüm ilaçların, üretimden hastaya ulaşana kadar her aşamada güvenli ve tekil olarak takip edilmesini sağlar.
